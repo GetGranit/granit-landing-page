@@ -6,16 +6,23 @@ import { Reveal } from "@/components/Reveal";
 import { useLanguage } from "@/lib/i18n";
 import { SITE_URL, organizationLd } from "@/lib/seo";
 import { calcomDemoUrl } from "@/lib/calcom";
-import { chiffres, content, equipe, type Lang, type Membre } from "@/lib/aProposCopy";
+import {
+  chiffres,
+  citations,
+  content,
+  equipe,
+  histoire,
+  type Lang,
+  type Membre,
+} from "@/lib/aProposCopy";
 
 // Structure inspirée de vocca.com/fr/a-propos : hero, chiffres, problème → réponse, convictions,
 // équipe, FAQ, CTA (histoire et cap retirés : boîte jeune). Textes et données dans src/lib/aProposCopy.ts.
-// TODO Paul : date de création légale de Granit introuvable dans le repo ; l'ajouter dans le hero
-// (heroDateTodo) et en `foundingDate` ci-dessous une fois confirmée.
+// ⚠ Contient la levée de fonds : ne pas fusionner ni déployer avant l'annonce du 5 novembre 2026.
 
 const TITRE = "À propos de Granit : l'équipe et la mission - Granit";
 const DESCRIPTION =
-  "Granit conçoit des agents IA pour le back-office des professionnels de santé, dans leurs outils. Fondé par Jenny Mansour (CEO) et Corneille Marechal (CTO).";
+  "Granit conçoit des agents IA pour le back-office des professionnels de santé, dans leurs outils. Fondée en 2026 par Jenny Mansour et Corneille Maréchal, 250+ structures équipées.";
 
 export const Route = createFileRoute("/a-propos")({
   head: () => ({
@@ -43,6 +50,12 @@ const ldPage = {
     ...organizationLd,
     "@context": undefined,
     description: content.fr.lead,
+    foundingDate: "2026",
+    foundingLocation: { "@type": "Place", name: "Paris, France" },
+    funder: [
+      { "@type": "Organization", name: "Seedcamp" },
+      { "@type": "Organization", name: "Bpifrance" },
+    ],
     founder: equipe
       .filter((m) => m.fondateur)
       .map((m) => ({
@@ -88,9 +101,7 @@ function AProposPage() {
           <h1 className="h1-hero max-w-5xl" style={{ fontSize: "clamp(36px,4.6vw,68px)" }}>
             {t.title}
           </h1>
-          <p className="body-lg mt-8 max-w-3xl">
-            {t.heroAvant} <Todo>{t.heroDateTodo}</Todo> {t.heroApres}
-          </p>
+          <p className="body-lg mt-8 max-w-3xl">{t.hero}</p>
         </Reveal>
         <Reveal delay={0.1}>
           <img
@@ -103,7 +114,7 @@ function AProposPage() {
         </Reveal>
       </section>
 
-      {/* 2. Bandeau de chiffres : valeurs à fournir, jamais inventées */}
+      {/* 2. Bandeau de chiffres (communiqué de presse de la levée) */}
       <section className="mx-auto max-w-[1280px] px-6 pb-20">
         <h2 className="sr-only">{t.chiffresTitre}</h2>
         <div
@@ -113,12 +124,11 @@ function AProposPage() {
           {chiffres.map((c) => (
             <div key={c.libelle.fr}>
               <div className="text-[36px]" style={{ fontFamily: "var(--font-mono)" }}>
-                {c.valeur ?? "—"}
+                {c.valeur}
               </div>
               <div className="mt-1 text-[13px]" style={{ color: "var(--text-muted)" }}>
                 {c.libelle[lang]}
               </div>
-              {c.valeur === null && <Todo>{lang === "fr" ? "chiffre" : "number"}</Todo>}
             </div>
           ))}
         </div>
@@ -152,7 +162,56 @@ function AProposPage() {
         </div>
       </Section>
 
-      {/* 5. L'équipe : ajouter un membre = une ligne dans `equipe` (aProposCopy.ts) */}
+      {/* 5. Notre histoire */}
+      <Section titre={t.histoireTitre}>
+        <ol className="max-w-3xl border-l-2 pl-8" style={{ borderColor: "var(--border)" }}>
+          {histoire.map((h) => (
+            <li key={h.titre.fr} className="relative pb-10 last:pb-0">
+              <span
+                aria-hidden
+                className="absolute -left-[41px] top-1 h-4 w-4 rounded-full"
+                style={{ background: "var(--terra)", border: "2px solid var(--terra)" }}
+              />
+              <div
+                className="text-[13px]"
+                style={{ fontFamily: "var(--font-mono)", color: "var(--terra)" }}
+              >
+                {h.quand[lang]}
+              </div>
+              <h3 className="mt-1 text-[17px]" style={{ fontWeight: 500 }}>
+                {h.titre[lang]}
+              </h3>
+              <p className="mt-1 text-[15px] leading-[1.7]" style={{ color: "var(--text-soft)" }}>
+                {h.texte[lang]}
+              </p>
+            </li>
+          ))}
+        </ol>
+      </Section>
+
+      {/* 6. Citations (communiqué de presse) */}
+      <Section titre={t.citationsTitre}>
+        <div className="grid gap-4 md:grid-cols-2">
+          {citations.map((c, i) => (
+            <Reveal key={c.auteur} delay={i * 0.05}>
+              <figure
+                className="h-full rounded-[8px] border bg-white/40 p-8"
+                style={{ borderColor: "var(--border)" }}
+              >
+                <blockquote className="font-serif text-[19px] leading-[1.55]">
+                  « {c.texte[lang]} »
+                </blockquote>
+                <figcaption className="mt-5 text-[14px]" style={{ color: "var(--text-muted)" }}>
+                  <span style={{ color: "var(--text)", fontWeight: 500 }}>{c.auteur}</span>,{" "}
+                  {c.role[lang]}
+                </figcaption>
+              </figure>
+            </Reveal>
+          ))}
+        </div>
+      </Section>
+
+      {/* 7. L'équipe : ajouter un membre = une ligne dans `equipe` (aProposCopy.ts) */}
       <Section titre={t.equipeTitre} intro={t.equipeIntro}>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {equipe.map((m, i) => (
@@ -196,7 +255,7 @@ function AProposPage() {
         </div>
       </Section>
 
-      {/* 7. CTA final : même bouton démo Cal.com que la page d'accueil */}
+      {/* 8. CTA final : même bouton démo Cal.com que la page d'accueil */}
       <section className="mx-auto max-w-[1280px] px-6 pb-28">
         <Reveal>
           <div
@@ -257,18 +316,6 @@ function Section({
       </Reveal>
       <div className="mt-10">{children}</div>
     </section>
-  );
-}
-
-/** Repère TODO visible : contenu manquant que Paul doit fournir avant mise en ligne. */
-function Todo({ children }: { children: ReactNode }) {
-  return (
-    <span
-      className="inline-flex items-center gap-1 rounded-[4px] border border-dashed px-1.5 py-0.5 align-middle text-[11px] uppercase tracking-[0.04em]"
-      style={{ borderColor: "var(--terra)", color: "var(--terra)", fontFamily: "var(--font-mono)" }}
-    >
-      TODO · {children}
-    </span>
   );
 }
 

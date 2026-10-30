@@ -1,9 +1,9 @@
 /**
  * Données et textes de la page /a-propos, FR et EN.
  *
- * Règle : faits sur les personnes = uniquement leurs profils LinkedIn (export PDF d'octobre 2026).
- * Aucun chiffre, aucun client, aucune date absents des sources. Tout manque est une valeur
- * `null` (affichée comme un TODO visible sur la page) ou un commentaire « TODO Paul : ».
+ * Sources : profils LinkedIn des fondateurs (export PDF d'octobre 2026) et communiqué de presse
+ * de la levée de fonds (annonce du 5 novembre 2026). Aucun chiffre ni client hors de ces sources.
+ * ⚠ Ne pas fusionner ni déployer avant l'annonce publique de la levée (jeudi 5 novembre 2026).
  */
 
 export type Lang = "fr" | "en";
@@ -52,7 +52,7 @@ export const equipe: Membre[] = [
     },
   },
   {
-    nom: "Corneille Marechal",
+    nom: "Corneille Maréchal",
     initiales: "CM",
     role: { fr: "CTO et cofondateur", en: "CTO and co-founder" },
     poste: "CTO",
@@ -74,68 +74,126 @@ export const equipe: Membre[] = [
 ];
 
 /* ============================================================
-   CHIFFRES : `valeur: null` = TODO visible sur la page. Aucun chiffre sans source.
+   CHIFFRES : tirés du communiqué de presse de la levée (novembre 2026).
    ============================================================ */
-// TODO Paul : remplir les 4 chiffres (et leur source) ou retirer la ligne.
-export const chiffres: { valeur: string | null; libelle: Txt }[] = [
+export const chiffres: { valeur: string; libelle: Txt }[] = [
   {
-    valeur: null,
-    libelle: { fr: "tâches traitées par les agents", en: "tasks handled by the agents" },
+    valeur: "250+",
+    libelle: { fr: "structures de santé équipées", en: "healthcare organisations equipped" },
   },
-  { valeur: null, libelle: { fr: "établissements équipés", en: "sites equipped" } },
   {
-    valeur: null,
-    libelle: { fr: "outils et portails connectés", en: "tools and portals connected" },
+    valeur: "90 %",
+    libelle: { fr: "de temps administratif en moins, jusqu'à", en: "less admin time, up to" },
   },
-  { valeur: null, libelle: { fr: "métiers de santé", en: "healthcare professions" } },
+  {
+    valeur: "5 M€",
+    libelle: { fr: "levés en 2026, menés par Seedcamp", en: "raised in 2026, led by Seedcamp" },
+  },
+  {
+    valeur: "Quelques jours",
+    libelle: {
+      fr: "pour démarrer, sans intégration lourde",
+      en: "to go live, no heavy integration",
+    },
+  },
+];
+
+/* ============================================================
+   HISTOIRE : étapes publiques uniquement.
+   ============================================================ */
+export const histoire: { quand: Txt; titre: Txt; texte: Txt }[] = [
+  {
+    quand: { fr: "T1 2026", en: "Q1 2026" },
+    titre: { fr: "Création de Granit", en: "Granit is founded" },
+    texte: {
+      fr: "Jenny Mansour et Corneille Maréchal fondent Granit à Paris pour libérer les professionnels de santé de l'administratif.",
+      en: "Jenny Mansour and Corneille Maréchal found Granit in Paris to free healthcare professionals from admin work.",
+    },
+  },
+  {
+    quand: { fr: "2026", en: "2026" },
+    titre: { fr: "Plus de 250 structures de santé", en: "More than 250 healthcare organisations" },
+    texte: {
+      fr: "Les agents Granit sont déployés auprès de plus de 250 structures de santé en France.",
+      en: "Granit agents are deployed in more than 250 healthcare organisations in France.",
+    },
+  },
+  {
+    quand: { fr: "Novembre 2026", en: "November 2026" },
+    titre: { fr: "Levée de 5 M€", en: "€5M raised" },
+    texte: {
+      fr: "3,5 M€ en fonds propres menés par Seedcamp et un pool d'investisseurs, et 1,5 M€ de financement non dilutif avec Bpifrance et un partenaire bancaire. Objectif : de nouvelles verticales de santé et l'expansion en Europe.",
+      en: "€3.5M in equity led by Seedcamp with a pool of investors, plus €1.5M in non-dilutive funding with Bpifrance and a banking partner. Next: new healthcare verticals and expansion across Europe.",
+    },
+  },
+];
+
+/* ============================================================
+   CITATIONS : extraites du communiqué de presse.
+   ============================================================ */
+export const citations: { texte: Txt; auteur: string; role: Txt }[] = [
+  {
+    texte: {
+      fr: "Nous ne voulons pas ajouter un logiciel de plus dans le quotidien déjà saturé des professionnels de santé. Nous voulons que les outils qu'ils utilisent déjà travaillent pour eux, et non l'inverse.",
+      en: "We don't want to add yet another piece of software to healthcare professionals' already overloaded days. We want the tools they already use to work for them, not the other way around.",
+    },
+    auteur: "Jenny Mansour",
+    role: { fr: "Cofondatrice de Granit", en: "Co-founder, Granit" },
+  },
+  {
+    texte: {
+      fr: "Les tâches administratives répétitives et fragmentées prennent beaucoup trop de temps à des soignants déjà surchargés. Les agents de Granit prennent ce travail en charge directement dans les outils que les équipes utilisent déjà, et libèrent du temps pour le soin des patients.",
+      en: "Repetitive, fragmented admin tasks take far too much time from already overstretched clinicians. Granit's agents take on that work directly inside the tools teams already use, freeing up time for patient care.",
+    },
+    auteur: "Felix Martinez",
+    role: { fr: "Partner chez Seedcamp", en: "Partner, Seedcamp" },
+  },
 ];
 
 export const content = {
   fr: {
     eyebrow: "À propos de Granit",
     title: "Les agents IA qui prennent en charge l'administratif des professionnels de santé.",
-    // Phrase « façon Vocca » : la date de création est un TODO (affichée à part).
-    heroAvant: "Fondée en",
-    heroApres:
-      "par Jenny Mansour et Corneille Marechal, Granit conçoit des agents IA qui gèrent le back-office des professionnels de santé, directement dans leurs outils du quotidien.",
-    heroDateTodo: "date",
+    hero: "Fondée au premier trimestre 2026 par Jenny Mansour et Corneille Maréchal, Granit développe des agents IA qui font le travail administratif des professionnels de santé, directement dans leurs outils. Déjà déployée auprès de plus de 250 structures de santé.",
     photoAlt: "L'équipe Granit dans ses bureaux à Paris",
     // Réponse citable à « Qu'est-ce que Granit ? » (40-60 mots) : sert aux données structurées.
-    lead: "Granit est une entreprise basée à Paris qui conçoit des agents IA pour le back-office des professionnels de santé. Les agents prennent en charge les tâches administratives du quotidien : tiers payant, facturation, commandes fournisseurs, relances, rapprochement des paiements. Ils travaillent dans les outils déjà en place. Granit a commencé par l'optique et s'étend aux autres métiers de santé.",
+    lead: "Granit est une start-up française, fondée en 2026 à Paris, qui développe des agents IA pour l'administratif des professionnels de santé. Connectés aux logiciels métier et aux plateformes externes, ils font la facturation, les relances, les corrections de rejets et les vérifications de prises en charge. Granit est déployée auprès de plus de 250 structures de santé.",
     chiffresTitre: "Granit en chiffres",
     problemeTitre: "Pourquoi Granit",
     probleme: [
-      "Les professionnels de santé passent des heures chaque jour sur l'administratif : prises en charge, facturation, commandes aux fournisseurs, rejets, relances, rapprochement des paiements. Ce temps, ils ne le passent pas avec leurs patients.",
-      "Granit déploie des agents IA qui prennent ces tâches en charge, depuis les outils que les équipes utilisent déjà : logiciel métier, portails, navigateur. Pas de projet informatique, pas de nouvel outil à apprendre.",
+      "Les professionnels de santé se forment pendant des années pour soigner, mais une part croissante de leur temps part dans l'administratif. Dans une étude menée auprès de plus de 1 000 soignants dans cinq pays européens, 82 % estiment que ces tâches réduisent le temps consacré aux patients, et 65 % y passent plus d'une heure par jour (étude Time to Care, Tandem Health).",
+      "Les agents Granit se connectent aux logiciels métier existants (DPI, logiciels de spécialité) et aux plateformes externes (mutuelles, Sécurité sociale, comptabilité). Ils font à la place des équipes le travail qu'elles feraient elles-mêmes : facturation, relances, corrections de rejets, vérifications de prises en charge. Le temps libéré revient au soin et à l'accueil des patients.",
     ],
     convictionsTitre: "Nos convictions",
     convictions: [
       {
-        t: "Dans vos outils, pas à côté",
-        d: "Les agents travaillent là où l'équipe travaille déjà : logiciel métier, portails, navigateur. Pas de projet d'intégration, pas de nouvel outil à apprendre.",
+        t: "Pas un logiciel de plus",
+        d: "Les outils que les équipes utilisent déjà doivent travailler pour elles. Les agents s'y connectent : mise en place en quelques jours, sans intégration technique lourde.",
       },
       {
         t: "Spécialisés métier",
-        d: "Chaque métier a ses règles, ses interlocuteurs et ses outils. Les agents sont construits pour ces règles, métier par métier, en commençant par l'optique.",
+        d: "Chaque métier a ses règles, ses interlocuteurs et ses outils. Les agents sont construits pour ces règles, verticale de santé par verticale de santé.",
       },
       {
         t: "L'agent prépare, l'humain valide",
         d: "Les agents font le travail répétitif et préparent les dossiers. L'équipe garde la main et valide ce qui part.",
       },
     ],
+    histoireTitre: "Notre histoire",
+    citationsTitre: "Ils en parlent",
     equipeTitre: "L'équipe",
     equipeIntro:
-      "Granit a été cofondé par Jenny Mansour et Corneille Marechal, tous deux diplômés de l'École polytechnique et du MSc X-HEC Entrepreneurs.",
+      "Granit a été cofondé par Jenny Mansour et Corneille Maréchal, tous deux diplômés de l'École polytechnique et du MSc X-HEC Entrepreneurs.",
     linkedin: "LinkedIn",
     faqTitle: "Questions fréquentes",
     faq: [
       {
         q: "Que font les agents Granit ?",
-        a: "Ils prennent en charge les tâches administratives répétitives des professionnels de santé : tiers payant et prises en charge, facturation, commandes fournisseurs, traitement des rejets, relances et rapprochement des paiements. L'équipe garde la main et valide ce qui part.",
+        a: "Ils font le travail administratif des professionnels de santé, directement dans leurs logiciels métier et sur les plateformes externes (mutuelles, Sécurité sociale, comptabilité) : facturation, relances, corrections de rejets, vérifications de prises en charge. Granit permet de réduire jusqu'à 90 % du temps consacré à ces tâches.",
       },
       {
         q: "Qui est derrière Granit ?",
-        a: "Granit a été cofondé par Jenny Mansour, CEO, et Corneille Marechal, CTO. Jenny Mansour a travaillé au Boston Consulting Group, au ministère des Solidarités et de la Santé et chez Galileo Global Education. Corneille Marechal a été le premier salarié et founding engineer d'apiday.",
+        a: "Granit a été cofondé par Jenny Mansour, CEO, et Corneille Maréchal, CTO. Jenny Mansour a travaillé au Boston Consulting Group, au ministère des Solidarités et de la Santé et chez Galileo Global Education. Corneille Maréchal a été le premier salarié et founding engineer d'apiday.",
       },
       {
         q: "Où sont hébergées les données ?",
@@ -143,12 +201,16 @@ export const content = {
         lien: { to: "/securite" as const, label: "Voir la page Sécurité" },
       },
       {
-        q: "Pour quels métiers de santé ?",
-        a: "Granit a commencé par les magasins d'optique. Les agents s'étendent aux autres professionnels de santé qui veulent alléger leur back-office.",
+        q: "Granit a-t-elle levé des fonds ?",
+        a: "Oui. En novembre 2026, Granit a levé 5 M€ : 3,5 M€ en fonds propres menés par le fonds britannique Seedcamp et un pool d'investisseurs, et 1,5 M€ de financement non dilutif, avec notamment Bpifrance. Cette levée finance de nouvelles verticales de santé, les équipes techniques et commerciales, et l'expansion en Europe.",
+      },
+      {
+        q: "Combien de structures utilisent Granit ?",
+        a: "Granit est déployée auprès de plus de 250 structures de santé en France. La mise en place prend quelques jours, sans intégration technique lourde.",
       },
       {
         q: "Depuis quand Granit existe-t-il ?",
-        a: "Jenny Mansour et Corneille Marechal se consacrent à Granit depuis mars 2026.",
+        a: "Granit a été fondée au premier trimestre 2026 par Jenny Mansour et Corneille Maréchal.",
       },
     ],
     ctaTitre: "Parlons de votre back-office",
@@ -158,46 +220,45 @@ export const content = {
   en: {
     eyebrow: "About Granit",
     title: "AI agents that take over the admin work of healthcare professionals.",
-    heroAvant: "Founded in",
-    heroApres:
-      "by Jenny Mansour and Corneille Marechal, Granit builds AI agents that run the back office of healthcare professionals, directly inside their everyday tools.",
-    heroDateTodo: "date",
+    hero: "Founded in Q1 2026 by Jenny Mansour and Corneille Maréchal, Granit builds AI agents that do the admin work of healthcare professionals, directly inside their tools. Already deployed in more than 250 healthcare organisations.",
     photoAlt: "The Granit team in its Paris office",
-    lead: "Granit is a Paris-based company building AI agents for the back office of healthcare professionals. The agents take over everyday admin work: third-party payment, billing, supplier orders, follow-ups, payment reconciliation. They work inside the tools already in place. Granit started with optical stores and is expanding to other healthcare professions.",
+    lead: "Granit is a French start-up, founded in 2026 in Paris, building AI agents for the admin work of healthcare professionals. Connected to business software and external platforms, they handle billing, follow-ups, rejection fixes and coverage checks. Granit is deployed in more than 250 healthcare organisations.",
     chiffresTitre: "Granit in numbers",
     problemeTitre: "Why Granit",
     probleme: [
-      "Healthcare professionals spend hours every day on admin: coverage requests, billing, supplier orders, rejections, follow-ups, payment reconciliation. That is time they don't spend with patients.",
-      "Granit deploys AI agents that take over these tasks, from the tools teams already use: business software, portals, browser. No IT project, no new tool to learn.",
+      "Healthcare professionals train for years to provide care, yet a growing share of their time goes to admin. In a study of more than 1,000 clinicians across five European countries, 82% say these tasks reduce the time spent with patients, and 65% spend more than an hour a day on them (Time to Care study, Tandem Health).",
+      "Granit agents connect to existing business software (EHR, specialty software) and external platforms (insurers, social security, accounting). They do the work teams would otherwise do themselves: billing, follow-ups, rejection fixes, coverage checks. The time saved goes back to patient care.",
     ],
     convictionsTitre: "What we believe",
     convictions: [
       {
-        t: "Inside your tools, not next to them",
-        d: "The agents work where the team already works: business software, portals, browser. No integration project, no new tool to learn.",
+        t: "Not one more piece of software",
+        d: "The tools teams already use should work for them. The agents connect to them: live in a few days, with no heavy technical integration.",
       },
       {
         t: "Built for each profession",
-        d: "Every profession has its own rules, counterparts and tools. The agents are built for those rules, profession by profession, starting with optical.",
+        d: "Every profession has its own rules, counterparts and tools. The agents are built for those rules, one healthcare vertical at a time.",
       },
       {
         t: "The agent prepares, people approve",
         d: "The agents do the repetitive work and prepare the files. The team stays in control and approves what goes out.",
       },
     ],
+    histoireTitre: "Our story",
+    citationsTitre: "In their words",
     equipeTitre: "The team",
     equipeIntro:
-      "Granit was co-founded by Jenny Mansour and Corneille Marechal, both graduates of École polytechnique and the MSc X-HEC Entrepreneurs.",
+      "Granit was co-founded by Jenny Mansour and Corneille Maréchal, both graduates of École polytechnique and the MSc X-HEC Entrepreneurs.",
     linkedin: "LinkedIn",
     faqTitle: "Frequently asked questions",
     faq: [
       {
         q: "What do Granit agents do?",
-        a: "They take over the repetitive admin work of healthcare professionals: third-party payment and coverage requests, billing, supplier orders, rejections, follow-ups and payment reconciliation. The team stays in control and approves what goes out.",
+        a: "They do the admin work of healthcare professionals, directly inside their business software and on external platforms (insurers, social security, accounting): billing, follow-ups, rejection fixes, coverage checks. Granit cuts the time spent on these tasks by up to 90%.",
       },
       {
         q: "Who is behind Granit?",
-        a: "Granit was co-founded by Jenny Mansour, CEO, and Corneille Marechal, CTO. Jenny Mansour worked at Boston Consulting Group, the French Ministry of Health and Galileo Global Education. Corneille Marechal was the first employee and founding engineer at apiday.",
+        a: "Granit was co-founded by Jenny Mansour, CEO, and Corneille Maréchal, CTO. Jenny Mansour worked at Boston Consulting Group, the French Ministry of Health and Galileo Global Education. Corneille Maréchal was the first employee and founding engineer at apiday.",
       },
       {
         q: "Where is the data hosted?",
@@ -205,12 +266,16 @@ export const content = {
         lien: { to: "/securite" as const, label: "See the Security page" },
       },
       {
-        q: "Which healthcare professions?",
-        a: "Granit started with optical stores. The agents are expanding to other healthcare professionals who want a lighter back office.",
+        q: "Has Granit raised funding?",
+        a: "Yes. In November 2026, Granit raised €5M: €3.5M in equity led by the UK fund Seedcamp with a pool of investors, and €1.5M in non-dilutive funding, notably from Bpifrance. The round funds new healthcare verticals, the tech and sales teams, and expansion across Europe.",
+      },
+      {
+        q: "How many organisations use Granit?",
+        a: "Granit is deployed in more than 250 healthcare organisations in France. Setup takes a few days, with no heavy technical integration.",
       },
       {
         q: "How long has Granit been around?",
-        a: "Jenny Mansour and Corneille Marechal have been working on Granit since March 2026.",
+        a: "Granit was founded in Q1 2026 by Jenny Mansour and Corneille Maréchal.",
       },
     ],
     ctaTitre: "Let's talk about your back office",
