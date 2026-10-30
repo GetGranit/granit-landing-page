@@ -107,10 +107,10 @@ function AProposPage() {
         <section className="mx-auto max-w-[1280px] px-6 pt-24 pb-16">
           <Reveal>
             <div className="eyebrow mb-5">{t.eyebrow}</div>
-            <h1 className="h1-hero max-w-5xl" style={{ fontSize: "clamp(36px,4.6vw,68px)" }}>
+            <h1 className="h1-hero" style={{ fontSize: "clamp(34px,4.2vw,64px)" }}>
               {t.title}
             </h1>
-            <p className="body-lg mt-8 max-w-3xl">{t.hero}</p>
+            <p className="body-lg mt-8 max-w-4xl">{t.hero}</p>
           </Reveal>
           <Reveal delay={0.1}>
             <img
