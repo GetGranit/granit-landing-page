@@ -1,0 +1,89 @@
+/* ── Marque Galets (GetGranit/internal, marque/DESIGN.md, 30/10/2026) ──
+   Appliquée seulement aux pages enveloppées dans .marque-galets (pour l'instant : /a-propos).
+   Redéfinit les variables du site dans ce périmètre ; Nav et Footer gardent l'ancienne marque.
+   Polices : STK Bureau, repli Roboto Serif + Geist (chargées par la route). */
+.marque-galets {
+  --encre: #1f3530;
+  --encre-halo: #24413a;
+  --profond: #2f7a64;
+  --menthe: #a8dccb;
+  --ciel: #cfe3f6;
+  --blush: #faeaef;
+  --rose: #faf0f2;
+  --papier: #fffdfd;
+  --lavis: #f4eef0;
+  --galets-serif: "Bureau Serif", "Roboto Serif", Georgia, "Times New Roman", serif;
+  --galets-sans: "Bureau Sans", "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --bg: var(--rose);
+  --bg2: var(--lavis);
+  --bg3: var(--blush);
+  --surface: var(--papier);
+  --border: rgba(31, 53, 48, 0.12);
+  --border2: rgba(31, 53, 48, 0.22);
+  --text: var(--encre);
+  --text-soft: rgba(31, 53, 48, 0.82);
+  --text-muted: rgba(31, 53, 48, 0.7);
+  --terra: var(--profond);
+  --terra-hover: #1d5646;
+  --sage: var(--profond);
+  --font-sans: var(--galets-sans);
+  --font-serif: var(--galets-serif);
+  --font-mono: var(--galets-sans);
+
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--galets-sans);
+}
+.marque-galets ::selection {
+  background: var(--menthe);
+  color: var(--encre);
+}
+
+/* Titres : serif Light, approche serrée, jamais d'italique ni de gras. */
+.marque-galets .font-serif,
+.marque-galets .h1-hero,
+.marque-galets .h2-section {
+  font-family: var(--galets-serif);
+  font-weight: 300;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.marque-galets .h1-hero {
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+}
+.marque-galets .eyebrow {
+  font-family: var(--galets-sans);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--profond);
+}
+.marque-galets .body-lg {
+  color: var(--text-soft);
+}
+
+/* Cartes : papier, filet encre 12 %, rayon 14 px. */
+.marque-galets .bg-white\/40 {
+  background: var(--papier);
+}
+.marque-galets .rounded-\[8px\].border {
+  border-radius: 14px;
+}
+
+/* Boutons : pilule encre, texte menthe. */
+.marque-galets .btn-primary {
+  background: var(--encre);
+  color: var(--menthe);
+  font-size: 15px;
+  padding: 12px 22px;
+  box-shadow: 0 18px 40px -22px rgba(31, 53, 48, 0.55);
+}
+.marque-galets .btn-primary:hover {
+  background: var(--encre-halo);
+  filter: none;
+}
+.marque-galets :focus-visible {
+  outline: 2px solid var(--profond);
+  outline-offset: 2px;
+}

@@ -32,6 +32,13 @@ export const Route = createFileRoute("/a-propos")({
       { property: "og:title", content: TITRE },
       { property: "og:description", content: DESCRIPTION },
     ],
+    // Polices de repli de la marque Galets (Bureau sous licence), chargées sur cette page seulement.
+    links: [
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Roboto+Serif:opsz,wdth,wght@20,94,300..400&display=swap",
+      },
+    ],
   }),
   component: AProposPage,
 });
@@ -78,7 +85,7 @@ const ldFaq = {
   })),
 };
 
-const h2Style = { fontSize: "clamp(28px,3vw,40px)", lineHeight: 1.15, fontWeight: 700 } as const;
+const h2Style = { fontSize: "clamp(30px,3.6vw,44px)", lineHeight: 1.08 } as const;
 
 function AProposPage() {
   const { lang } = useLanguage();
@@ -86,205 +93,212 @@ function AProposPage() {
   const t = content[lang];
   return (
     <SiteLayout>
-      {[ldPage, ldFaq].map((ld, i) => (
-        <script
-          key={i}
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }}
-        />
-      ))}
-
-      {/* 1. Hero : ce qu'on est, une phrase factuelle, photo d'équipe */}
-      <section className="mx-auto max-w-[1280px] px-6 pt-24 pb-16">
-        <Reveal>
-          <div className="eyebrow mb-5">{t.eyebrow}</div>
-          <h1 className="h1-hero max-w-5xl" style={{ fontSize: "clamp(36px,4.6vw,68px)" }}>
-            {t.title}
-          </h1>
-          <p className="body-lg mt-8 max-w-3xl">{t.hero}</p>
-        </Reveal>
-        <Reveal delay={0.1}>
-          <img
-            src="/equipe/equipe-granit.jpg"
-            alt={t.photoAlt}
-            width={1280}
-            height={854}
-            className="mt-12 aspect-[3/2] w-full rounded-[16px] object-cover"
+      {/* Nouvelle charte (marque Galets), appliquée à cette page seulement : voir src/marque-galets.css */}
+      <div className="marque-galets">
+        {[ldPage, ldFaq].map((ld, i) => (
+          <script
+            key={i}
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }}
           />
-        </Reveal>
-      </section>
+        ))}
 
-      {/* 2. Bandeau de chiffres (communiqué de presse de la levée) */}
-      <section className="mx-auto max-w-[1280px] px-6 pb-20">
-        <h2 className="sr-only">{t.chiffresTitre}</h2>
-        <div
-          className="grid grid-cols-2 gap-6 rounded-[12px] border p-8 md:grid-cols-4"
-          style={{ borderColor: "var(--border)", background: "var(--bg2)" }}
-        >
-          {chiffres.map((c) => (
-            <div key={c.libelle.fr}>
-              <div className="text-[36px]" style={{ fontFamily: "var(--font-mono)" }}>
-                {c.valeur}
-              </div>
-              <div className="mt-1 text-[13px]" style={{ color: "var(--text-muted)" }}>
-                {c.libelle[lang]}
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
+        {/* 1. Hero : ce qu'on est, une phrase factuelle, photo d'équipe */}
+        <section className="mx-auto max-w-[1280px] px-6 pt-24 pb-16">
+          <Reveal>
+            <div className="eyebrow mb-5">{t.eyebrow}</div>
+            <h1 className="h1-hero max-w-5xl" style={{ fontSize: "clamp(36px,4.6vw,68px)" }}>
+              {t.title}
+            </h1>
+            <p className="body-lg mt-8 max-w-3xl">{t.hero}</p>
+          </Reveal>
+          <Reveal delay={0.1}>
+            <img
+              src="/equipe/equipe-granit.jpg"
+              alt={t.photoAlt}
+              width={1280}
+              height={854}
+              className="mt-12 aspect-[3/2] w-full rounded-[16px] object-cover"
+            />
+          </Reveal>
+        </section>
 
-      {/* 3. Problème → réponse */}
-      <section className="mx-auto max-w-[1280px] px-6 pb-20">
-        <Reveal>
-          <h2 className="font-serif" style={h2Style}>
-            {t.problemeTitre}
-          </h2>
+        {/* 2. Bandeau de chiffres (communiqué de presse de la levée) */}
+        <section className="mx-auto max-w-[1280px] px-6 pb-20">
+          <h2 className="sr-only">{t.chiffresTitre}</h2>
           <div
-            className="mt-6 max-w-3xl space-y-5 text-[16px] leading-[1.75]"
-            style={{ color: "var(--text-soft)" }}
-          >
-            {t.probleme.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
-          </div>
-        </Reveal>
-      </section>
-
-      {/* 4. Nos convictions */}
-      <Section titre={t.convictionsTitre}>
-        <div className="grid gap-4 md:grid-cols-3">
-          {t.convictions.map((c, i) => (
-            <Reveal key={c.t} delay={i * 0.04}>
-              <Bloc numero={i + 1} titre={c.t} texte={c.d} />
-            </Reveal>
-          ))}
-        </div>
-      </Section>
-
-      {/* 5. Notre histoire */}
-      <Section titre={t.histoireTitre}>
-        <ol className="max-w-3xl border-l-2 pl-8" style={{ borderColor: "var(--border)" }}>
-          {histoire.map((h) => (
-            <li key={h.titre.fr} className="relative pb-10 last:pb-0">
-              <span
-                aria-hidden
-                className="absolute -left-[41px] top-1 h-4 w-4 rounded-full"
-                style={{ background: "var(--terra)", border: "2px solid var(--terra)" }}
-              />
-              <div
-                className="text-[13px]"
-                style={{ fontFamily: "var(--font-mono)", color: "var(--terra)" }}
-              >
-                {h.quand[lang]}
-              </div>
-              <h3 className="mt-1 text-[17px]" style={{ fontWeight: 500 }}>
-                {h.titre[lang]}
-              </h3>
-              <p className="mt-1 text-[15px] leading-[1.7]" style={{ color: "var(--text-soft)" }}>
-                {h.texte[lang]}
-              </p>
-            </li>
-          ))}
-        </ol>
-      </Section>
-
-      {/* 6. Citations (communiqué de presse) */}
-      <Section titre={t.citationsTitre}>
-        <div className="grid gap-4 md:grid-cols-2">
-          {citations.map((c, i) => (
-            <Reveal key={c.auteur} delay={i * 0.05}>
-              <figure
-                className="h-full rounded-[8px] border bg-white/40 p-8"
-                style={{ borderColor: "var(--border)" }}
-              >
-                <blockquote className="font-serif text-[19px] leading-[1.55]">
-                  « {c.texte[lang]} »
-                </blockquote>
-                <figcaption className="mt-5 text-[14px]" style={{ color: "var(--text-muted)" }}>
-                  <span style={{ color: "var(--text)", fontWeight: 500 }}>{c.auteur}</span>,{" "}
-                  {c.role[lang]}
-                </figcaption>
-              </figure>
-            </Reveal>
-          ))}
-        </div>
-      </Section>
-
-      {/* 7. L'équipe : ajouter un membre = une ligne dans `equipe` (aProposCopy.ts) */}
-      <Section titre={t.equipeTitre} intro={t.equipeIntro}>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {equipe.map((m, i) => (
-            <Reveal key={m.nom} delay={i * 0.05}>
-              <CarteMembre m={m} lang={lang} lienLabel={t.linkedin} />
-            </Reveal>
-          ))}
-        </div>
-      </Section>
-
-      {/* FAQ en accordéon natif (<details>) : les réponses restent dans le HTML serveur, lisibles par les moteurs */}
-      <Section titre={t.faqTitle}>
-        <div className="max-w-3xl border-b" style={{ borderColor: "var(--border)" }}>
-          {t.faq.map((f) => (
-            <details key={f.q} className="group border-t" style={{ borderColor: "var(--border)" }}>
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-6 [&::-webkit-details-marker]:hidden">
-                <h3 className="text-[17px]" style={{ fontWeight: 500 }}>
-                  {f.q}
-                </h3>
-                <span
-                  aria-hidden
-                  className="text-[22px] leading-none transition-transform group-open:rotate-45"
-                  style={{ color: "var(--terra)" }}
-                >
-                  +
-                </span>
-              </summary>
-              <p className="pb-6 text-[15px] leading-[1.7]" style={{ color: "var(--text-soft)" }}>
-                {f.a}
-                {"lien" in f && f.lien && (
-                  <>
-                    {" "}
-                    <Link to={f.lien.to} className="underline" style={{ color: "var(--terra)" }}>
-                      {f.lien.label} →
-                    </Link>
-                  </>
-                )}
-              </p>
-            </details>
-          ))}
-        </div>
-      </Section>
-
-      {/* 8. CTA final : même bouton démo Cal.com que la page d'accueil */}
-      <section className="mx-auto max-w-[1280px] px-6 pb-28">
-        <Reveal>
-          <div
-            className="rounded-[12px] border p-10 text-center"
+            className="grid grid-cols-2 gap-6 rounded-[12px] border p-8 md:grid-cols-4"
             style={{ borderColor: "var(--border)", background: "var(--bg2)" }}
           >
+            {chiffres.map((c) => (
+              <div key={c.libelle.fr}>
+                <div className="text-[36px]" style={{ fontFamily: "var(--font-mono)" }}>
+                  {c.valeur}
+                </div>
+                <div className="mt-1 text-[13px]" style={{ color: "var(--text-muted)" }}>
+                  {c.libelle[lang]}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* 3. Problème → réponse */}
+        <section className="mx-auto max-w-[1280px] px-6 pb-20">
+          <Reveal>
             <h2 className="font-serif" style={h2Style}>
-              {t.ctaTitre}
+              {t.problemeTitre}
             </h2>
-            <p
-              className="mx-auto mt-4 max-w-2xl text-[15px] leading-[1.7]"
+            <div
+              className="mt-6 max-w-3xl space-y-5 text-[16px] leading-[1.75]"
               style={{ color: "var(--text-soft)" }}
             >
-              {t.ctaTexte}
-            </p>
-            <a
-              href={calcomDemoUrl("a_propos_cta", undefined, "a_propos")}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-primary mt-8 inline-flex"
-              onClick={() =>
-                posthog?.capture("demo_booking_clicked", { placement: "a_propos_cta" })
-              }
-            >
-              {t.ctaBouton} <span className="arrow">↗</span>
-            </a>
+              {t.probleme.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+            </div>
+          </Reveal>
+        </section>
+
+        {/* 4. Nos convictions */}
+        <Section titre={t.convictionsTitre}>
+          <div className="grid gap-4 md:grid-cols-3">
+            {t.convictions.map((c, i) => (
+              <Reveal key={c.t} delay={i * 0.04}>
+                <Bloc numero={i + 1} titre={c.t} texte={c.d} />
+              </Reveal>
+            ))}
           </div>
-        </Reveal>
-      </section>
+        </Section>
+
+        {/* 5. Notre histoire */}
+        <Section titre={t.histoireTitre}>
+          <ol className="max-w-3xl border-l-2 pl-8" style={{ borderColor: "var(--border)" }}>
+            {histoire.map((h) => (
+              <li key={h.titre.fr} className="relative pb-10 last:pb-0">
+                <span
+                  aria-hidden
+                  className="absolute -left-[41px] top-1 h-4 w-4 rounded-full"
+                  style={{ background: "var(--terra)", border: "2px solid var(--terra)" }}
+                />
+                <div
+                  className="text-[13px]"
+                  style={{ fontFamily: "var(--font-mono)", color: "var(--terra)" }}
+                >
+                  {h.quand[lang]}
+                </div>
+                <h3 className="mt-1 text-[17px]" style={{ fontWeight: 500 }}>
+                  {h.titre[lang]}
+                </h3>
+                <p className="mt-1 text-[15px] leading-[1.7]" style={{ color: "var(--text-soft)" }}>
+                  {h.texte[lang]}
+                </p>
+              </li>
+            ))}
+          </ol>
+        </Section>
+
+        {/* 6. Citations (communiqué de presse) */}
+        <Section titre={t.citationsTitre}>
+          <div className="grid gap-4 md:grid-cols-2">
+            {citations.map((c, i) => (
+              <Reveal key={c.auteur} delay={i * 0.05}>
+                <figure
+                  className="h-full rounded-[8px] border bg-white/40 p-8"
+                  style={{ borderColor: "var(--border)" }}
+                >
+                  <blockquote className="font-serif text-[19px] leading-[1.55]">
+                    « {c.texte[lang]} »
+                  </blockquote>
+                  <figcaption className="mt-5 text-[14px]" style={{ color: "var(--text-muted)" }}>
+                    <span style={{ color: "var(--text)", fontWeight: 500 }}>{c.auteur}</span>,{" "}
+                    {c.role[lang]}
+                  </figcaption>
+                </figure>
+              </Reveal>
+            ))}
+          </div>
+        </Section>
+
+        {/* 7. L'équipe : ajouter un membre = une ligne dans `equipe` (aProposCopy.ts) */}
+        <Section titre={t.equipeTitre} intro={t.equipeIntro}>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {equipe.map((m, i) => (
+              <Reveal key={m.nom} delay={i * 0.05}>
+                <CarteMembre m={m} lang={lang} lienLabel={t.linkedin} />
+              </Reveal>
+            ))}
+          </div>
+        </Section>
+
+        {/* FAQ en accordéon natif (<details>) : les réponses restent dans le HTML serveur, lisibles par les moteurs */}
+        <Section titre={t.faqTitle}>
+          <div className="max-w-3xl border-b" style={{ borderColor: "var(--border)" }}>
+            {t.faq.map((f) => (
+              <details
+                key={f.q}
+                className="group border-t"
+                style={{ borderColor: "var(--border)" }}
+              >
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-6 [&::-webkit-details-marker]:hidden">
+                  <h3 className="text-[17px]" style={{ fontWeight: 500 }}>
+                    {f.q}
+                  </h3>
+                  <span
+                    aria-hidden
+                    className="text-[22px] leading-none transition-transform group-open:rotate-45"
+                    style={{ color: "var(--terra)" }}
+                  >
+                    +
+                  </span>
+                </summary>
+                <p className="pb-6 text-[15px] leading-[1.7]" style={{ color: "var(--text-soft)" }}>
+                  {f.a}
+                  {"lien" in f && f.lien && (
+                    <>
+                      {" "}
+                      <Link to={f.lien.to} className="underline" style={{ color: "var(--terra)" }}>
+                        {f.lien.label} →
+                      </Link>
+                    </>
+                  )}
+                </p>
+              </details>
+            ))}
+          </div>
+        </Section>
+
+        {/* 8. CTA final : même bouton démo Cal.com que la page d'accueil */}
+        <section className="mx-auto max-w-[1280px] px-6 pb-28">
+          <Reveal>
+            <div
+              className="rounded-[12px] border p-10 text-center"
+              style={{ borderColor: "var(--border)", background: "var(--bg2)" }}
+            >
+              <h2 className="font-serif" style={h2Style}>
+                {t.ctaTitre}
+              </h2>
+              <p
+                className="mx-auto mt-4 max-w-2xl text-[15px] leading-[1.7]"
+                style={{ color: "var(--text-soft)" }}
+              >
+                {t.ctaTexte}
+              </p>
+              <a
+                href={calcomDemoUrl("a_propos_cta", undefined, "a_propos")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary mt-8 inline-flex"
+                onClick={() =>
+                  posthog?.capture("demo_booking_clicked", { placement: "a_propos_cta" })
+                }
+              >
+                {t.ctaBouton} <span className="arrow">↗</span>
+              </a>
+            </div>
+          </Reveal>
+        </section>
+      </div>
     </SiteLayout>
   );
 }
