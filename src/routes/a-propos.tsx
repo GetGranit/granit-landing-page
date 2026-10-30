@@ -110,7 +110,7 @@ function AProposPage() {
             <h1 className="h1-hero" style={{ fontSize: "clamp(34px,4.2vw,64px)" }}>
               {t.title}
             </h1>
-            <p className="body-lg mt-8 max-w-4xl">{t.hero}</p>
+            <p className="body-lg mt-8">{t.hero}</p>
           </Reveal>
           <Reveal delay={0.1}>
             <img
@@ -150,7 +150,7 @@ function AProposPage() {
               {t.problemeTitre}
             </h2>
             <div
-              className="mt-6 max-w-3xl space-y-5 text-[16px] leading-[1.75]"
+              className="mt-6 space-y-5 text-[16px] leading-[1.75]"
               style={{ color: "var(--text-soft)" }}
             >
               {t.probleme.map((p) => (
@@ -173,7 +173,7 @@ function AProposPage() {
 
         {/* 5. Notre histoire */}
         <Section titre={t.histoireTitre}>
-          <ol className="max-w-3xl border-l-2 pl-8" style={{ borderColor: "var(--border)" }}>
+          <ol className="border-l-2 pl-8" style={{ borderColor: "var(--border)" }}>
             {histoire.map((h) => (
               <li key={h.titre.fr} className="relative pb-10 last:pb-0">
                 <span
@@ -233,7 +233,7 @@ function AProposPage() {
 
         {/* FAQ en accordéon natif (<details>) : les réponses restent dans le HTML serveur, lisibles par les moteurs */}
         <Section titre={t.faqTitle}>
-          <div className="max-w-3xl border-b" style={{ borderColor: "var(--border)" }}>
+          <div className="border-b" style={{ borderColor: "var(--border)" }}>
             {t.faq.map((f) => (
               <details
                 key={f.q}
@@ -321,7 +321,7 @@ function Section({
         </h2>
         {intro && (
           <p
-            className="mt-4 max-w-3xl text-[15px] leading-[1.7]"
+            className="mt-4 text-[15px] leading-[1.7]"
             style={{ color: "var(--text-soft)" }}
           >
             {intro}

@@ -83,7 +83,7 @@ export const chiffres: { valeur: string; libelle: Txt }[] = [
   },
   {
     valeur: "90 %",
-    libelle: { fr: "de temps administratif en moins, jusqu'à", en: "less admin time, up to" },
+    libelle: { fr: "de temps administratif en moins, au maximum", en: "less admin time, at most" },
   },
   {
     valeur: "5 M€",
