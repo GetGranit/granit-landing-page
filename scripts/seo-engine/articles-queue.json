@@ -3323,7 +3323,7 @@
       "sécurité accès portails tiers payant"
     ],
     "searchVolume": 0,
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": "tiers-payant-professionnels-de-sante",
@@ -3363,7 +3363,8 @@
     "verticales": [
       "pharmacie"
     ],
-    "unsplashQuery": "computer security desk"
+    "unsplashQuery": "computer security desk",
+    "publishedAt": "2026-11-30"
   },
   {
     "id": "Y11",

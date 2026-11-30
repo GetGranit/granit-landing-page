@@ -154,7 +154,13 @@
       "type": "transverse"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "cyberattaque-officine-reflexes-72-heures",
+      "anchor": "Cyberattaque en officine : les réflexes des 72 premières heures",
+      "type": "soeur"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "pharmacie"

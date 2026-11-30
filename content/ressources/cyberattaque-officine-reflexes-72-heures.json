@@ -1,0 +1,193 @@
+{
+  "slug": "cyberattaque-officine-reflexes-72-heures",
+  "id": "V3",
+  "category": "conformite",
+  "categoryName": "Conformité",
+  "type": "standard",
+  "plateforme": null,
+  "title": "Cyberattaque en officine : les réflexes des 72 premières heures",
+  "seoTitle": "Cyberattaque en pharmacie : réflexes des 72 premières heures",
+  "primaryKeyword": "cyberattaque pharmacie",
+  "keywordCluster": [
+    "cyberattaque pharmacie",
+    "piratage officine données patients",
+    "fuite de données pharmacie CNIL",
+    "notification CNIL 72 heures",
+    "faux mail mutuelle remboursement en attente",
+    "sécurité accès portails tiers payant"
+  ],
+  "parentSlug": "tiers-payant-professionnels-de-sante",
+  "level": "Fille",
+  "author": null,
+  "reviewer": null,
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "checkedOn": null,
+  "wordCount": 2169,
+  "readTime": 9,
+  "metaDescription": "Votre pharmacie subit une cyberattaque ? L'ordre pour isoler les postes, couper les accès aux portails et notifier la CNIL, sans arrêter la facturation.",
+  "contentHtml": "<p><strong>Après une cyberattaque, l'officine a trois priorités. Isoler les postes sans les éteindre. Couper les accès compromis (LGO, messagerie, portails). Décider sous 72 heures si la violation doit être notifiée à la CNIL.</strong> Face à une cyberattaque en pharmacie, voici l'ordre des gestes, heure par heure, pour le titulaire et le référent tiers payant qui gère les accès. Dans l'urgence, on oublie aussi les lots de FSE (feuilles de soins électroniques) en attente, les ARL manquants et les faux mails qui suivent une fuite.</p><p>Une officine détient des données de santé : un incident informatique se gère comme une crise, avec un ordre précis.</p><div class=\"key-takeaways\"><strong>L'essentiel</strong><ul><li>Débranchez les postes du réseau, mais ne les éteignez pas et ne réinstallez rien : les traces de l'attaque servent à l'enquête et à la notification.</li><li>Selon la CNIL, une violation de données personnelles se notifie dans les 72 heures après en avoir pris connaissance. La seule exception : une violation qui ne présente pas de risque pour les personnes.</li><li>Changez les mots de passe de chaque compte nommé sur les portails de tiers payant, depuis un poste sain. Supprimez ensuite les comptes partagés ou d'anciens salariés.</li><li>Les FSE et leurs ARL se conservent 90 jours au moins (article R161-47 du Code de la sécurité sociale). Vérifiez les lots transmis avant et après l'attaque.</li><li>Un mail « remboursement en attente » qui vous fait vous connecter par un lien est suspect : passez toujours par l'adresse du portail enregistrée dans vos favoris.</li></ul></div><h2 id=\"premiere-heure-cyberattaque\">Que faire dans l'heure qui suit une cyberattaque ?</h2><p><strong>Dans la première heure, on isole, on ne répare pas.</strong> Le réflexe naturel est d'éteindre l'ordinateur ou de relancer le LGO. C'est une erreur : un poste éteint perd une partie des traces qui permettront de comprendre par où l'attaque est entrée.</p><p>Les signes d'alerte peuvent être visibles au comptoir : fichiers renommés, message de rançon à l'écran, LGO qui ne répond plus, connexions inconnues sur un portail. Dès le premier signe, la consigne est la même pour toute l'équipe.</p><ol class=\"steps\"><li><strong>Débrancher le câble réseau et couper le Wi-Fi des postes touchés.</strong> Laissez-les allumés, sans y toucher.</li><li><strong>Prévenir le titulaire et le prestataire informatique.</strong> Un seul interlocuteur centralise les décisions pour éviter que chacun teste quelque chose de son côté.</li><li><strong>Ne pas payer de rançon et ne pas répondre aux pirates.</strong> Rien ne garantit la restitution des données, et l'échange peut gêner l'enquête.</li><li><strong>Noter l'heure et ce qui a été vu.</strong> Prenez une photo de l'écran avec un téléphone : message affiché, nom des fichiers, heure.</li><li><strong>Ouvrir un journal de crise.</strong> Une feuille papier suffit : qui a fait quoi, à quelle heure, sur quel poste.</li></ol><p>Ce journal n'est pas de la paperasse. Il servira pour la déclaration à votre assureur, si votre contrat couvre le risque cyber, et pour la notification à la CNIL. C'est la logique attendue de tout outil qui touche des données de santé : <a href=\"/ressources/logs-agent-sante\">tracer ce qui a été fait, quand et par qui</a>.</p><div data-figure=\"reflexes-72-heures\"></div><h2 id=\"continuer-delivrer-sans-lgo\">Comment continuer à délivrer sans le LGO ?</h2><p><strong>L'officine peut continuer à servir les patients en mode dégradé, à condition de tout noter pour facturer plus tard.</strong> L'objectif des premières heures n'est pas de remettre le LGO en route coûte que coûte. Il est de ne pas réintroduire l'attaque dans un système restauré trop vite.</p><p>Concrètement, le mode dégradé repose sur le papier. Pour chaque délivrance, on garde l'ordonnance, l'identité du patient, sa situation d'ouverture de droits et les produits délivrés. Ces dossiers seront ressaisis une fois le LGO restauré et vérifié.</p><p>La remise en route se décide avec le prestataire informatique et l'éditeur du LGO, jamais seul. Elle passe par une restauration à partir d'une sauvegarde saine, c'est-à-dire antérieure à l'intrusion. Une sauvegarde restée branchée en permanence au réseau a pu être chiffrée elle aussi : c'est la première chose à vérifier.</p><div class=\"callout callout--warn\"><p><strong>Le piège :</strong> restaurer le LGO, puis se reconnecter aussitôt aux portails avec les anciens mots de passe. Si ces identifiants ont été volés, l'intrus revient par la même porte. Les mots de passe se changent avant la reconnexion, depuis un poste sain.</p></div><h2 id=\"notification-cnil-72-heures\">Faut-il notifier la CNIL sous 72 heures ?</h2><p><strong>Oui, dès que des données personnelles ont pu être lues, copiées, modifiées ou rendues indisponibles, et que cela présente un risque pour les personnes.</strong> Le règlement général sur la protection des données (RGPD) fixe le délai. <a href=\"https://www.cnil.fr/fr/notifier-une-violation-de-donnees-personnelles\">Selon la CNIL</a>, la notification se fait dans les 72 heures après la prise de connaissance de la violation.</p><p>Une violation de données personnelles est un incident de sécurité qui compromet la confidentialité, l'intégrité ou la disponibilité de données sur des personnes. En officine, les données concernées comprennent des données de santé : historiques de délivrance, ordonnances numérisées, numéros de sécurité sociale, coordonnées de mutuelle. Un rançongiciel qui chiffre le LGO est une violation de disponibilité, même si rien n'a été copié.</p><p>Le délai court à partir du moment où vous savez, pas à partir du moment où vous avez tout compris. Si l'enquête n'est pas terminée, la CNIL permet une notification en plusieurs temps : une première déclaration avec ce que vous savez, complétée ensuite. Attendre d'avoir toutes les réponses fait dépasser le délai.</p><h3>Ce qu'il faut avoir sous la main pour notifier</h3><ul><li>La date et l'heure de découverte, et la date probable de l'intrusion si elle est connue.</li><li>La nature de l'incident : chiffrement, vol de données, accès non autorisé à un compte.</li><li>Les catégories de données et de personnes touchées : patients, salariés, prescripteurs.</li><li>Le nombre approximatif de personnes concernées, même en fourchette.</li><li>Les mesures déjà prises : isolement, changement des mots de passe.</li></ul><p>Le journal de crise ouvert dans la première heure fournit l'essentiel de ces réponses.</p><h2 id=\"prevenir-patients-exposes\">Faut-il prévenir les patients dont les données ont fuité ?</h2><p><strong>Oui, quand la violation présente un risque élevé pour leurs droits, un risque à évaluer avec attention pour des données de santé.</strong> La CNIL distingue deux obligations : notifier l'autorité, et informer directement les personnes concernées lorsque le risque est élevé.</p><p>L'information des patients se fait en termes simples. Elle dit ce qui s'est passé, quelles données ont pu être exposées et ce que l'officine a fait. Elle dit aussi ce que le patient peut faire de son côté. Conseillez-leur de se méfier des appels, SMS ou mails qui se présentent comme venant de la pharmacie, de leur caisse ou de leur mutuelle. Ces messages peuvent citer des informations exactes sur eux.</p><p>Préparez un message unique, validé par le titulaire, que toute l'équipe utilise au comptoir et au téléphone. Des versions différentes selon la personne qui répond créent de l'inquiétude et des erreurs. Le message ne promet rien qu'on ne sait pas encore. On ne dit pas « aucune donnée n'a été volée » tant que l'enquête ne l'a pas établi.</p><h2 id=\"acces-portails-tiers-payant\">Qui a accès à vos portails de tiers payant ?</h2><p><strong>Si vous ne pouvez pas répondre tout de suite, commencez par l'inventaire des comptes.</strong> Pensez aux identifiants d'un préparateur parti, à un compte partagé noté sur un post-it, à un mot de passe identique sur plusieurs portails. Ce sont des portes que l'on découvre le jour d'une attaque.</p><p>La sécurité des accès aux portails de tiers payant tient en un inventaire. Listez chaque portail : complémentaires, opérateurs de tiers payant, services en ligne de l'Assurance maladie. Pour chacun, notez qui a un compte, à son nom ou partagé, et la date du dernier changement de mot de passe.</p><div class=\"tbl\"><table><tr><th>Type d'accès</th><th>Risque</th><th>Action après l'attaque</th></tr><tr><td>Compte nommé d'un membre présent</td><td>Mot de passe peut-être volé</td><td>Changer le mot de passe depuis un poste sain</td></tr><tr><td>Compte partagé par l'équipe</td><td>Impossible de savoir qui s'est connecté</td><td>Changer le mot de passe, puis créer des comptes nommés</td></tr><tr><td>Compte d'un ancien salarié</td><td>Accès qui ne devrait plus exister</td><td>Demander la suppression au portail</td></tr><tr><td>Compte d'un prestataire externe</td><td>Accès hors de l'officine</td><td>Vérifier qu'il est encore utile, sinon le couper</td></tr></table></div><h3>Couper un accès sans arrêter la facturation</h3><p>Couper un accès ne veut pas dire tout bloquer. La télétransmission des FSE vers l'Assurance maladie passe par le LGO et la carte du professionnel de santé, pas par les portails des complémentaires. Changer le mot de passe d'un portail mutuelle n'interrompt donc pas les lots envoyés à la caisse.</p><p>La méthode la plus sûre est de garder au moins deux comptes nommés actifs par portail, par exemple le titulaire et le référent tiers payant. On peut alors couper ou réinitialiser l'un sans perdre l'accès. Activez la double authentification partout où le portail la propose : un mot de passe volé ne suffit plus à se connecter.</p><h2 id=\"reperer-faux-mail-mutuelle\">Comment repérer un faux mail de mutuelle ?</h2><p><strong>Un faux mail de mutuelle peut chercher à vous faire saisir vos identifiants sur une fausse page de connexion.</strong> Après une fuite, ces mails deviennent plus crédibles : ils peuvent citer le nom de l'officine, un vrai nom de patient ou une vraie mutuelle.</p><p>Le faux mail « remboursement en attente » annonce un paiement bloqué, un virement à valider ou un RIB à mettre à jour. Un bouton ouvre alors une page qui imite le portail. Les signes qui doivent vous arrêter :</p><ul><li>L'adresse de l'expéditeur ne correspond pas au domaine habituel de la complémentaire, même si le nom affiché est le bon.</li><li>Le message presse : « sous 24 h », « dernier rappel », « compte suspendu ».</li><li>Il demande un mot de passe, un code reçu par SMS ou un changement de RIB.</li><li>La pièce jointe est une archive, un fichier à activer ou un lien de téléchargement.</li><li>Le lien, survolé à la souris sans cliquer, mène vers une adresse sans rapport avec le portail.</li></ul><div class=\"callout callout--tip\"><p><strong>Le bon réflexe :</strong> ne jamais se connecter à un portail depuis un lien reçu par mail. Ouvrez le portail depuis l'adresse enregistrée dans vos favoris et vérifiez si le paiement annoncé y apparaît. S'il n'y est pas, le mail est faux.</p></div><p>Le même raisonnement vaut pour un changement de RIB demandé par un fournisseur ou un grossiste : rappelez au numéro connu, jamais à celui du mail. Affichez cette consigne au back-office, pour toute l'équipe.</p><h2 id=\"verifier-tiers-payant-apres-attaque\">Que vérifier sur le tiers payant après l'attaque ?</h2><p><strong>Une fois le LGO restauré, le risque change de nature : ce ne sont plus les données, ce sont les créances.</strong> Des lots peuvent être partis sans ARL, d'autres ne sont jamais partis, et des délivrances faites en mode dégradé restent à facturer.</p><p>L'article <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783\">R161-47 du Code de la sécurité sociale</a> impose de transmettre les FSE dans les 3 jours ouvrés en cas de dispense d'avance de frais. Il impose aussi de conserver les FSE et les ARL 90 jours au moins. Une restauration à partir d'une sauvegarde ancienne peut faire disparaître des FSE récentes ou des ARL : c'est le premier point à contrôler.</p><ol class=\"steps\"><li><strong>Lister les lots de la période de l'attaque.</strong> Comparez ce que le LGO restauré affiche avec ce qui a réellement été transmis.</li><li><strong>Contrôler les ARL.</strong> L'ARL (accusé de réception logique) confirme que la caisse a reçu le lot. Un lot sans ARL est à vérifier, un ARL négatif impose de réémettre, comme l'explique la <a href=\"https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi\">page d'ameli.fr sur la télétransmission des FSE</a>.</li><li><strong>Ressaisir les délivrances notées sur papier.</strong> Une par une, avec l'ordonnance, en respectant le délai de transmission.</li><li><strong>Pointer les retours NOEMIE et les virements.</strong> Les retours de la période peuvent manquer dans le LGO restauré.</li><li><strong>Surveiller la balance âgée.</strong> Les créances de la période de crise vieillissent vite si personne ne les suit.</li></ol><p>Le pointage des retours et des paiements suit la même méthode qu'en temps normal : <a href=\"/ressources/rapprochement-noemie\">rapprocher flux NOEMIE et virements bancaires</a>, ligne par ligne. Pour les créances qui restent ouvertes plusieurs semaines après, la méthode pour <a href=\"/ressources/officine-balance-agee-tiers-payant\">solder le stock de créances de tiers payant</a> s'applique telle quelle.</p><p>L'équipe a rattrapé le comptoir, mais les rejets de la période de crise peuvent s'empiler. <a href=\"/metiers\">Granit</a> peut reprendre ces rejets et ces retours de tiers payant : lecture du motif, correction, nouvel envoi, pendant que l'équipe se recentre sur les patients.</p><h2 id=\"preparer-officine-cyberattaque\">Cyberattaque en pharmacie : que préparer dès maintenant ?</h2><p><strong>La réponse à une cyberattaque se prépare un jour calme, avec trois documents.</strong> Le jour de l'incident, personne n'a le temps de chercher le numéro du prestataire ou la liste des comptes.</p><ul><li><strong>Une fiche réflexe affichée au back-office</strong> : débrancher sans éteindre, prévenir le titulaire, ne rien payer, noter l'heure. Avec les numéros du prestataire informatique, de l'éditeur du LGO et de l'assureur.</li><li><strong>L'inventaire des accès</strong> : chaque portail, chaque compte, son titulaire, la date du dernier changement de mot de passe. Mis à jour à chaque arrivée et à chaque départ.</li><li><strong>Une sauvegarde déconnectée</strong> : une copie qui n'est pas branchée en permanence au réseau, testée en restaurant au moins un fichier de temps en temps.</li></ul><p>Le tiers payant d'une officine repose sur plusieurs circuits menés en parallèle, que décrit l'article sur <a href=\"/ressources/trois-boucles-pharmacie\">les trois boucles du tiers payant en pharmacie</a>. Pour chacun, posez-vous la même question : si ce circuit s'arrête demain, qui sait le relancer, et avec quels accès ? Les évolutions du système de télétransmission, détaillées dans <a href=\"/ressources/sesam-vitale-evolutions-2025\">les évolutions SESAM-Vitale 2025</a>, sont aussi l'occasion de revoir qui détient les cartes et les identifiants.</p><p>Enfin, testez une fois par an. Faites comme si le LGO était tombé un mardi matin : qui débranche, qui appelle, où est la fiche. Les trous apparaissent vite, et se corrigent avant d'en avoir besoin.</p>",
+  "tocItems": [
+    {
+      "id": "premiere-heure-cyberattaque",
+      "label": "La première heure après l'attaque"
+    },
+    {
+      "id": "continuer-delivrer-sans-lgo",
+      "label": "Délivrer en mode dégradé sans LGO"
+    },
+    {
+      "id": "notification-cnil-72-heures",
+      "label": "Notifier la CNIL sous 72 heures"
+    },
+    {
+      "id": "prevenir-patients-exposes",
+      "label": "Prévenir les patients exposés"
+    },
+    {
+      "id": "acces-portails-tiers-payant",
+      "label": "Qui a accès à vos portails"
+    },
+    {
+      "id": "reperer-faux-mail-mutuelle",
+      "label": "Repérer un faux mail de mutuelle"
+    },
+    {
+      "id": "verifier-tiers-payant-apres-attaque",
+      "label": "Lots, ARL et créances après l'attaque"
+    },
+    {
+      "id": "preparer-officine-cyberattaque",
+      "label": "Ce qu'il faut préparer dès maintenant"
+    }
+  ],
+  "faqItems": [
+    {
+      "question": "Que faire dans les premières heures après une cyberattaque en officine ?",
+      "answer": "Débranchez les postes touchés du réseau sans les éteindre, puis prévenez le titulaire et le prestataire informatique. Ne payez pas de rançon et ne réinstallez rien. Notez l'heure, photographiez les écrans et ouvrez un journal de crise qui servira pour la notification à la CNIL."
+    },
+    {
+      "question": "Dans quel délai faut-il notifier la CNIL en cas de fuite de données de santé ?",
+      "answer": "Selon la CNIL, une violation de données personnelles se notifie dans les 72 heures après en avoir pris connaissance. La seule exception : une violation qui ne présente pas de risque pour les personnes. Le délai court dès que l'officine sait, pas quand l'enquête est terminée. Une première notification peut être complétée ensuite."
+    },
+    {
+      "question": "Faut-il prévenir les patients dont les données ont pu être exposées ?",
+      "answer": "Oui, lorsque la violation présente un risque élevé pour leurs droits, un risque à évaluer avec attention pour des données de santé. L'information dit ce qui s'est passé, quelles données ont pu être exposées et ce que l'officine a fait. Elle conseille aussi de se méfier des messages qui se présentent comme venant de la pharmacie, de la caisse ou de la mutuelle."
+    },
+    {
+      "question": "Comment repérer un faux mail de mutuelle ou de remboursement en attente ?",
+      "answer": "Un faux mail presse, demande un mot de passe, un code ou un changement de RIB, et renvoie vers une fausse page de connexion. L'adresse de l'expéditeur ou celle du lien ne correspond pas au domaine habituel de la complémentaire. Ouvrez toujours le portail depuis vos favoris pour vérifier si le paiement annoncé existe."
+    },
+    {
+      "question": "Qui a accès à vos portails de tiers payant, et comment couper un accès sans arrêter la facturation ?",
+      "answer": "Dressez la liste des comptes de chaque portail : comptes nommés, comptes partagés, anciens salariés, prestataires. Gardez au moins deux comptes nommés actifs par portail pour en réinitialiser un sans perdre l'accès. La télétransmission des FSE à l'Assurance maladie passe par le LGO. Changer un mot de passe de portail mutuelle n'arrête donc pas les lots envoyés à la caisse."
+    }
+  ],
+  "sources": [
+    {
+      "label": "cnil.fr · Notifier une violation de données personnelles",
+      "url": "https://www.cnil.fr/fr/notifier-une-violation-de-donnees-personnelles"
+    },
+    {
+      "label": "legifrance.gouv.fr · Article R161-47 du Code de la sécurité sociale",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783"
+    },
+    {
+      "label": "ameli.fr · Télétransmission des FSE : mode d'emploi",
+      "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi"
+    }
+  ],
+  "figures": [
+    {
+      "id": "reflexes-72-heures",
+      "type": "etapes",
+      "titre": "Les réflexes après une cyberattaque, dans l'ordre",
+      "legende": "La notification à la CNIL arrive vite : préparez-la dès la première heure avec le journal de crise.",
+      "colonnes": [],
+      "elements": [
+        {
+          "label": "Isoler les postes",
+          "detail": "Débrancher du réseau, sans éteindre",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Couper les accès",
+          "detail": "Mots de passe changés depuis un poste sain",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Tenir le journal",
+          "detail": "Heures, photos d'écran, actions de chacun",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Notifier la CNIL",
+          "detail": "Sous 72 heures après la prise de connaissance",
+          "valeurs": [],
+          "focus": true
+        },
+        {
+          "label": "Informer les patients",
+          "detail": "Si le risque est élevé, un message unique",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Contrôler lots et ARL",
+          "detail": "FSE, retours NOEMIE, créances de la période",
+          "valeurs": [],
+          "focus": false
+        }
+      ]
+    }
+  ],
+  "internalLinks": [
+    {
+      "id": "R6",
+      "slug": "trois-boucles-pharmacie",
+      "anchor": "les trois boucles du tiers payant en pharmacie",
+      "type": "transverse"
+    },
+    {
+      "id": "A0",
+      "slug": "portails-tiers-payant",
+      "anchor": "portails de tiers payant",
+      "type": "transverse"
+    }
+  ],
+  "liensEntrants": [],
+  "remplace": [],
+  "verticales": [
+    "pharmacie"
+  ],
+  "encart": {
+    "titre": "Vos rejets et vos prises en charge, repris pour vous",
+    "fin": "Les rejets et les demandes de prise en charge de l'officine, Granit peut s'en occuper.",
+    "texteFin": "Votre équipe garde le comptoir. Granit peut reprendre vos rejets, envoyer vos demandes de prise en charge et suivre les réponses.",
+    "etapes": [
+      "Vous nous montrez vos rejets et votre balance âgée",
+      "On regarde ensemble ce qui peut être repris",
+      "Vous décidez de ce que Granit prend en charge"
+    ],
+    "rassure": "Démo de 20 min · sans engagement"
+  },
+  "moteur": {
+    "model": "claude-opus-5-5",
+    "genereLe": "2026-11-30T19:32:49.960Z",
+    "avertissements": [
+      "TON.md : « assureur » ou « payeur » (préférer la mutuelle, l'AMC) : « assureur »",
+      "aucune citation (facultative)",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783",
+      "source non vérifiable (403) : https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi"
+    ],
+    "relecture": {
+      "verdict": "humain",
+      "tours": 2,
+      "model": "claude-opus-5-5",
+      "le": "2026-11-30T19:38:55.769Z"
+    }
+  }
+}
