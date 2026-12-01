@@ -3722,6 +3722,72 @@
     "unsplashQuery": "hearing aid audiologist"
   },
   {
+    "id": "Y12",
+    "slug": "patient-change-mutuelle-janvier-verifier-droits",
+    "category": "guide-tiers-payant",
+    "title": "Patient qui change de mutuelle en janvier : les 5 vérifications avant de lancer le tiers payant",
+    "primaryKeyword": "patient a changé de mutuelle tiers payant",
+    "keywordCluster": [
+      "changement de mutuelle tiers payant",
+      "carte tiers payant périmée",
+      "droits mutuelle non ouverts",
+      "rejet tiers payant janvier",
+      "vérifier droits mutuelle patient"
+    ],
+    "searchVolume": 0,
+    "status": "pending",
+    "wave": 4,
+    "level": "Fille",
+    "parentSlug": null,
+    "reader": "Gérant ou personnel d'accueil d'un magasin d'optique, d'un centre dentaire, d'un centre de santé, d'une pharmacie ou d'une clinique, qui lance le tiers payant au comptoir",
+    "role": "Trafic",
+    "granitData": "—",
+    "cta": "Parlons de votre tiers payant",
+    "toValidate": "Actualité issue de la veille : https://app.notion.com/429ba273162f810fb545db503075508b — source : https://rmc.bfmtv.com/conso/banque-et-assurance/habitation-auto-les-prix-des-assurances-devraient-encore-augmenter-en-2027-voici-de-combien_AN-202611300443.html. Date d'effet : 1er janvier 2027 (hausses de cotisations annoncées, baromètre Addactis, à écrire au conditionnel). À vérifier : fourchettes de hausse (5 à 10,8 % en individuel, 7 à 8 % en collectif) citées par la presse, pas par un texte officiel ; suppression de la taxe de 2,05 % sur les Ocam encore suspendue au budget de la Sécu ; règle de résiliation à tout moment après un an en individuel. Ne rien promettre sur ce que Granit détecte sans validation.",
+    "primaryKeywordMeasured": false,
+    "faqQuestions": [
+      "Que faire quand un patient a changé de mutuelle et que sa carte de tiers payant est périmée ?",
+      "Comment vérifier que les droits sont ouverts chez le nouvel organisme ?",
+      "Pourquoi les rejets augmentent-ils en début d'année ?",
+      "Peut-on faire du tiers payant sur la part mutuelle sans attestation à jour ?",
+      "Comment relancer un patient dont la prise en charge est refusée ?"
+    ],
+    "internalLinks": [
+      {
+        "id": "Y12a",
+        "slug": "rejet-tiers-payant",
+        "anchor": "rejet de tiers payant",
+        "type": "transverse"
+      },
+      {
+        "id": "Y12b",
+        "slug": "rejet-beneficiaire-inconnu",
+        "anchor": "rejet « bénéficiaire inconnu »",
+        "type": "transverse"
+      },
+      {
+        "id": "Y12c",
+        "slug": "mutuelle-quel-portail",
+        "anchor": "retrouver le portail d'une mutuelle",
+        "type": "transverse"
+      },
+      {
+        "id": "Y12d",
+        "slug": "quand-relancer-mutuelle",
+        "anchor": "quand relancer une mutuelle",
+        "type": "transverse"
+      }
+    ],
+    "verticales": [
+      "optique",
+      "dentaire",
+      "centres",
+      "pharmacie",
+      "cliniques"
+    ],
+    "unsplashQuery": "pharmacy counter"
+  },
+  {
     "id": "T0",
     "slug": "tiers-payant-professionnels-de-sante",
     "category": "guide-tiers-payant",
