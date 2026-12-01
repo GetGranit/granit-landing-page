@@ -3380,7 +3380,7 @@
       "indu tiers payant optique"
     ],
     "searchVolume": 0,
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": "tiers-payant-opticien",
@@ -3426,7 +3426,8 @@
     "verticales": [
       "optique"
     ],
-    "unsplashQuery": "smart glasses optician"
+    "unsplashQuery": "smart glasses optician",
+    "publishedAt": "2026-12-01"
   },
   {
     "id": "Y5",

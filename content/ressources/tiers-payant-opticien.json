@@ -232,6 +232,11 @@
       "slug": "part-des-reseaux-de-soins-optique-tresorerie",
       "anchor": "Réseaux de soins en optique : ce que pèse la prise en charge dans votre trésorerie",
       "type": "enfant"
+    },
+    {
+      "slug": "lunettes-connectees-tiers-payant-facturation-opticien",
+      "anchor": "Lunettes connectées : ce que vous pouvez facturer en tiers payant, et ce que vous dites au client",
+      "type": "enfant"
     }
   ],
   "remplace": [
