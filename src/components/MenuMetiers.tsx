@@ -4,7 +4,12 @@ import { METIERS, PUBLIES, SLUGS_METIERS } from "@/components/agents/metiers";
 import type { Lang } from "@/lib/i18n";
 
 const textes = {
-  fr: { metiers: "Métiers", tous: "Tous les métiers", bientot: "Bientôt", liste: "Voir la liste des métiers" },
+  fr: {
+    metiers: "Métiers",
+    tous: "Tous les métiers",
+    bientot: "Bientôt",
+    liste: "Voir la liste des métiers",
+  },
   en: { metiers: "Trades", tous: "All trades", bientot: "Soon", liste: "Show the list of trades" },
 };
 
@@ -53,7 +58,7 @@ export function MenuMetiers({ lang }: { lang: Lang }) {
         <Link
           to="/metiers"
           onClick={() => setOuvert(false)}
-          className="rounded-l-full py-2 pl-3.5 pr-1 text-[15px] font-medium"
+          className="rounded-l-full py-2 pl-2.5 pr-1 text-[14px] font-medium xl:pl-3.5 xl:text-[15px]"
           style={{ color: "var(--text)" }}
         >
           {t.metiers}
@@ -67,8 +72,20 @@ export function MenuMetiers({ lang }: { lang: Lang }) {
           className="rounded-r-full py-2 pl-1 pr-3"
           style={{ color: "var(--text)" }}
         >
-          <svg viewBox="0 0 12 12" className="size-3 transition-transform duration-200" style={{ transform: ouvert ? "rotate(180deg)" : "none" }} aria-hidden>
-            <path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+          <svg
+            viewBox="0 0 12 12"
+            className="size-3 transition-transform duration-200"
+            style={{ transform: ouvert ? "rotate(180deg)" : "none" }}
+            aria-hidden
+          >
+            <path
+              d="M3 4.5l3 3 3-3"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.4"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
           </svg>
         </button>
       </div>
@@ -77,7 +94,14 @@ export function MenuMetiers({ lang }: { lang: Lang }) {
         hidden={!ouvert}
         className="absolute top-full left-1/2 w-[300px] -translate-x-1/2 pt-3"
       >
-        <ul className="rounded-[14px] border p-2" style={{ background: "var(--papier)", borderColor: "var(--filet)", boxShadow: "var(--ombre-carte)" }}>
+        <ul
+          className="rounded-[14px] border p-2"
+          style={{
+            background: "var(--papier)",
+            borderColor: "var(--filet)",
+            boxShadow: "var(--ombre-carte)",
+          }}
+        >
           {SLUGS_METIERS.map((slug) => {
             const nom = METIERS[lang][slug].nom;
             return (
@@ -92,9 +116,15 @@ export function MenuMetiers({ lang }: { lang: Lang }) {
                     {nom}
                   </Link>
                 ) : (
-                  <span className="flex items-center justify-between gap-3 px-3 py-2.5 text-[14px]" style={{ color: "var(--texte-secondaire)" }}>
+                  <span
+                    className="flex items-center justify-between gap-3 px-3 py-2.5 text-[14px]"
+                    style={{ color: "var(--texte-secondaire)" }}
+                  >
                     {nom}
-                    <span className="rounded-full px-2 py-0.5 text-[11px]" style={{ background: "var(--lavis)" }}>
+                    <span
+                      className="rounded-full px-2 py-0.5 text-[11px]"
+                      style={{ background: "var(--lavis)" }}
+                    >
                       {t.bientot}
                     </span>
                   </span>

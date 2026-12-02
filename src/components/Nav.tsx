@@ -7,8 +7,28 @@ import logoMonogram from "@/assets/logo.svg";
 import { MenuMetiers } from "./MenuMetiers";
 
 const labels = {
-  fr: { security: "Sécurité", pricing: "Tarifs", resources: "Ressources", news: "Actualités", login: "Se connecter", demo: "Demander une démo", demoCourt: "Démo", switch: "EN" },
-  en: { security: "Security", pricing: "Pricing", resources: "Resources", news: "News", login: "Sign in", demo: "Book a demo", demoCourt: "Demo", switch: "FR" },
+  fr: {
+    security: "Sécurité",
+    pricing: "Tarifs",
+    resources: "Ressources",
+    news: "Actualités",
+    about: "Qui sommes-nous",
+    login: "Se connecter",
+    demo: "Demander une démo",
+    demoCourt: "Démo",
+    switch: "EN",
+  },
+  en: {
+    security: "Security",
+    pricing: "Pricing",
+    resources: "Resources",
+    news: "News",
+    about: "About us",
+    login: "Sign in",
+    demo: "Book a demo",
+    demoCourt: "Demo",
+    switch: "FR",
+  },
 };
 
 export function Nav() {
@@ -29,6 +49,7 @@ export function Nav() {
     { to: "/ressources", label: t.resources },
     // Le lien n'existe que si une édition est en ligne.
     ...(rubriqueOuverte ? ([{ to: "/actualites", label: t.news }] as const) : []),
+    { to: "/a-propos", label: t.about },
   ] as const;
 
   return (
@@ -59,13 +80,13 @@ export function Nav() {
           <img src={logoMonogram} alt="Granit" className="h-7 w-auto min-[400px]:h-8 sm:h-9" />
         </Link>
 
-        <nav className="hidden items-center gap-1 lg:flex xl:absolute xl:left-1/2 xl:-translate-x-1/2">
+        <nav className="hidden items-center gap-0.5 lg:flex xl:gap-1">
           <MenuMetiers lang={lang} />
           {links.map((l) => (
             <Link
               key={l.to}
               to={l.to}
-              className="rounded-full px-3.5 py-2 text-[15px] font-medium transition-colors hover:bg-[color:var(--lavis)]"
+              className="whitespace-nowrap rounded-full px-2.5 py-2 text-[14px] font-medium transition-colors hover:bg-[color:var(--lavis)] xl:px-3.5 xl:text-[15px]"
               style={{ color: "var(--text)" }}
               activeProps={{ className: "bg-[color:var(--lavis)]" }}
             >
@@ -92,23 +113,31 @@ export function Nav() {
               toggleLang();
             }}
             className="inline-flex h-8 items-center rounded-full border px-2.5 text-[11px] transition-colors hover:border-[color:var(--text)]"
-            style={{ borderColor: "var(--border)", color: "var(--text-muted)", fontFamily: "var(--font-mono)" }}
+            style={{
+              borderColor: "var(--border)",
+              color: "var(--text-muted)",
+              fontFamily: "var(--font-mono)",
+            }}
             aria-label={lang === "fr" ? "Passer en anglais" : "Switch to French"}
           >
             {t.switch}
           </button>
           <a
             href="https://app.getgranit.ai"
-            className="hidden text-[15px] font-medium sm:inline-block sm:px-2"
+            className="hidden whitespace-nowrap text-[15px] font-medium sm:inline-block sm:px-2"
             style={{ color: "var(--text)" }}
             onClick={() => posthog.capture("sign_in_clicked", { location: "navigation" })}
           >
             {t.login}
           </a>
-          <Link to="/" hash="demo" className="btn-primary whitespace-nowrap px-3.5 py-[11px] text-[14px] sm:px-[18px]">
-            {/* Sur petit écran, « Démo » laisse la place au logo et à « Métiers ». */}
-            <span className="sm:hidden">{t.demoCourt}</span>
-            <span className="hidden sm:inline">{t.demo}</span> <span className="arrow">↗</span>
+          <Link
+            to="/"
+            hash="demo"
+            className="btn-primary whitespace-nowrap px-3.5 py-[11px] text-[14px] sm:px-[18px]"
+          >
+            {/* « Démo » court sur petit écran et entre lg et xl, où le menu complet prend la place. */}
+            <span className="sm:hidden lg:inline xl:hidden">{t.demoCourt}</span>
+            <span className="hidden sm:inline lg:hidden xl:inline">{t.demo}</span> <span className="arrow">↗</span>
           </Link>
         </div>
       </div>
