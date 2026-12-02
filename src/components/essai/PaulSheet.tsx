@@ -1,6 +1,7 @@
 import { useCallback, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 
+import { getAttributionParams, lienCalcomAttribue } from "@/lib/attribution";
 import { useLanguage } from "@/lib/i18n";
 import {
   markPaulSheetShown,
@@ -296,7 +297,7 @@ function SheetBody({
             const mail = emailSaisi();
             if (mail === null) return;
             // Le calendrier s'ouvre dans le geste du clic (sinon le navigateur le bloque).
-            window.open(CALCOM, "_blank", "noopener,noreferrer");
+            window.open(lienCalcomAttribue(CALCOM, getAttributionParams()), "_blank", "noopener,noreferrer");
             void send({ type: "creneau", phone: knownPhone ?? undefined, email: mail });
           }}
           disabled={status === "sending"}
