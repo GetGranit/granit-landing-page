@@ -10,7 +10,7 @@ import { useEffect, type ReactNode } from "react";
 import { PostHogProvider, usePostHog } from "posthog-js/react";
 import { LanguageProvider } from "@/lib/i18n";
 import { Seo } from "@/components/Seo";
-import { getAttributionParams, rememberAttribution } from "@/lib/attribution";
+import { getAttributionParams, installerLiensCalcom, rememberAttribution } from "@/lib/attribution";
 
 import appCss from "../styles.css?url";
 
@@ -147,6 +147,8 @@ function RootComponent() {
     const params = getAttributionParams();
     if (Object.keys(params).length) posthog?.register(params);
   }, [posthog]);
+  // Chaque lien cal.com du site emporte la provenance du visiteur au moment du clic.
+  useEffect(() => installerLiensCalcom(), []);
 
   return (
     <LanguageProvider>
