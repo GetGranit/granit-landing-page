@@ -3789,6 +3789,61 @@
     "unsplashQuery": "pharmacy counter"
   },
   {
+    "id": "Y10",
+    "slug": "location-fauteuil-roulant-rejet-complementaire-officine",
+    "category": "rejets",
+    "title": "Location de fauteuil roulant : que faire quand la complémentaire rejette la part mutuelle ?",
+    "primaryKeyword": "location fauteuil roulant tiers payant pharmacie",
+    "keywordCluster": [
+      "fauteuil roulant location pharmacie mutuelle",
+      "rejet complémentaire fauteuil roulant",
+      "fauteuil roulant 100 % pris en charge officine",
+      "avance de frais fauteuil roulant pharmacie"
+    ],
+    "searchVolume": 0,
+    "status": "pending",
+    "wave": 4,
+    "level": "Fille",
+    "parentSlug": "tiers-payant-professionnels-de-sante",
+    "reader": "Titulaire ou préparateur d'officine qui délivre et facture les locations de fauteuils roulants",
+    "role": "Trafic",
+    "granitData": "—",
+    "cta": "Parlons de votre tiers payant",
+    "toValidate": "Actualité issue de la veille : https://app.notion.com/p/42bba273162f81a79792cc031e11db5c — source : https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/fauteuils-roulants-475-000-patients-beneficiaires-des-pharmaciens-toujours-dans-limpasse. Réforme du 1er décembre 2025 (prise en charge intégrale des fauteuils roulants) ; à l'achat le guichet unique Assurance maladie fonctionne, à la location les complémentaires ne reçoivent pas encore les flux. Date d'effet : 2 décembre 2026 (article de presse). À vérifier : chiffres de la source (475 000 patients, 138 000 achats, 220 M€, plus de 180 000 locations) à reprendre seulement de la source primaire ; position de la FSPF sur l'avance de frais ; pièces exigées à la délivrance. Écrire pour le professionnel. Ne rien promettre sur Granit sans validation.",
+    "primaryKeywordMeasured": false,
+    "faqQuestions": [
+      "Pourquoi la complémentaire rejette-t-elle la location d'un fauteuil roulant ?",
+      "Quelles pièces vérifier avant la délivrance ?",
+      "Faut-il faire avancer les frais au patient ?",
+      "Que faire en cas de rejet de la part complémentaire ?",
+      "Comment relancer une complémentaire sur une location ?"
+    ],
+    "internalLinks": [
+      {
+        "id": "Y10a",
+        "slug": "trois-boucles-pharmacie",
+        "anchor": "les trois boucles à automatiser en officine",
+        "type": "sœur"
+      },
+      {
+        "id": "Y10b",
+        "slug": "rejet-tiers-payant",
+        "anchor": "rejet de tiers payant",
+        "type": "transverse"
+      },
+      {
+        "id": "Y10c",
+        "slug": "officine-balance-agee-tiers-payant",
+        "anchor": "balance âgée de l'officine",
+        "type": "sœur"
+      }
+    ],
+    "verticales": [
+      "pharmacie"
+    ],
+    "unsplashQuery": "pharmacy counter"
+  },
+  {
     "id": "T0",
     "slug": "tiers-payant-professionnels-de-sante",
     "category": "guide-tiers-payant",
