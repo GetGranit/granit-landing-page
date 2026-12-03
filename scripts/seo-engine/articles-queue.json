@@ -3442,7 +3442,7 @@
       "conventionnement réseau opticien grille de décision"
     ],
     "searchVolume": 0,
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": "tiers-payant-professionnels-de-sante",
@@ -3488,7 +3488,8 @@
     "verticales": [
       "optique"
     ],
-    "unsplashQuery": "optician shop"
+    "unsplashQuery": "optician shop",
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "Y6",
