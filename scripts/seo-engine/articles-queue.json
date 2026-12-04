@@ -3504,7 +3504,7 @@
       "tiers payant optique Ocam"
     ],
     "searchVolume": 0,
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": "tiers-payant-professionnels-de-sante",
@@ -3543,7 +3543,8 @@
     "verticales": [
       "optique"
     ],
-    "unsplashQuery": "optician paperwork"
+    "unsplashQuery": "optician paperwork",
+    "publishedAt": "2026-12-04"
   },
   {
     "id": "Y7",

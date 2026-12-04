@@ -161,7 +161,13 @@
       "type": "transverse"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "optique-remboursee-100-complementaires-rapport",
+      "anchor": "Optique remboursée à 100 % par les complémentaires : ce que le rapport changerait pour votre tiers payant",
+      "type": "soeur"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "optique"
