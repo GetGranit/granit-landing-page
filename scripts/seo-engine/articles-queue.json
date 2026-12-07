@@ -3559,7 +3559,7 @@
       "rejet tiers payant code LPP"
     ],
     "searchVolume": 0,
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": "tiers-payant-professionnels-de-sante",
@@ -3605,7 +3605,8 @@
     "verticales": [
       "optique"
     ],
-    "unsplashQuery": "optician computer"
+    "unsplashQuery": "optician computer",
+    "publishedAt": "2026-12-07"
   },
   {
     "id": "Y8",

@@ -195,7 +195,13 @@
       "type": "transverse"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "codes-lpp-individuels-2027-eviter-rejets",
+      "anchor": "Codes LPP individuels en optique : les 5 vérifications pour éviter les rejets en 2027",
+      "type": "soeur"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "optique"
