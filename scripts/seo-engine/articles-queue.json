@@ -3846,6 +3846,68 @@
     "unsplashQuery": "pharmacy counter"
   },
   {
+    "id": "Y13",
+    "slug": "taux-medicaments-1er-janvier-2027-rejets-officine",
+    "category": "guide-tiers-payant",
+    "title": "1er janvier 2027 : le plan anti-rejet de l'officine face aux nouveaux taux de remboursement",
+    "primaryKeyword": "taux remboursement médicaments 1er janvier 2027 pharmacie",
+    "keywordCluster": [
+      "rejet montant erroné tiers payant pharmacie",
+      "changement taux remboursement médicaments officine",
+      "tiers payant complémentaire janvier 2027",
+      "rejets massifs tiers payant pharmacie",
+      "USPO tiers payant 1er janvier"
+    ],
+    "searchVolume": 0,
+    "status": "pending",
+    "wave": 4,
+    "level": "Fille",
+    "parentSlug": "tiers-payant-professionnels-de-sante",
+    "reader": "Titulaire ou préparateur d'officine qui facture les médicaments en tiers payant avec la part complémentaire",
+    "role": "Trafic",
+    "granitData": "—",
+    "cta": "Parlons de votre tiers payant",
+    "toValidate": "Actualité issue de la veille : https://app.notion.com/p/430ba273162f81dc9035d053f81ad010 — source : https://www.lemoniteurdespharmacies.fr/business/economie/strategie-et-gestion/tiers-payant-les-pharmaciens-menaces-par-des-rejets-massifs-de-factures-dans-quelques-jours. Date d'effet : 1er janvier 2027. Ajouté automatiquement (veille, non validé à l'avance) : Paul peut le bloquer en passant la ligne Notion en Écarté. À vérifier : les textes fixant les nouveaux taux Sécu (15 % vers 5 %, 30 % vers 15 %) n'étaient pas publiés à la date de la veille : ne rien affirmer tant que le JO n'a pas paru ; l'alerte de l'USPO (jusqu'aux deux tiers des ordonnances touchées) est une crainte exprimée par le syndicat, pas un constat ; réponse de la Cnam et de l'Unocam. Écrire pour le professionnel. Ne rien promettre sur Granit sans validation. Relecture humaine obligatoire.",
+    "primaryKeywordMeasured": false,
+    "faqQuestions": [
+      "Quels médicaments changent de taux de remboursement au 1er janvier 2027 ?",
+      "Pourquoi un rejet pour montant erroné peut-il toucher toute la facture ?",
+      "Comment repérer et relancer ces rejets dès le 2 janvier ?",
+      "Faut-il suspendre le tiers payant complémentaire le temps de la mise à jour ?",
+      "Que vérifier auprès de son éditeur de logiciel avant le 1er janvier ?"
+    ],
+    "internalLinks": [
+      {
+        "id": "Y13a",
+        "slug": "tiers-payant-professionnels-de-sante",
+        "anchor": "tiers payant des professionnels de santé",
+        "type": "parent"
+      },
+      {
+        "id": "Y13b",
+        "slug": "medicaments-radies-2-decembre-rejets-tiers-payant-officine",
+        "anchor": "la checklist anti-rejet des médicaments radiés",
+        "type": "sœur"
+      },
+      {
+        "id": "Y13c",
+        "slug": "rejet-tiers-payant",
+        "anchor": "rejet de tiers payant",
+        "type": "transverse"
+      },
+      {
+        "id": "Y13d",
+        "slug": "ticket-moderateur-2027-tiers-payant",
+        "anchor": "ticket modérateur 2027",
+        "type": "transverse"
+      }
+    ],
+    "verticales": [
+      "pharmacie"
+    ],
+    "unsplashQuery": "pharmacy counter"
+  },
+  {
     "id": "T0",
     "slug": "tiers-payant-professionnels-de-sante",
     "category": "guide-tiers-payant",
