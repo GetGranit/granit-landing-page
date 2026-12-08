@@ -3621,7 +3621,7 @@
       "facturation biosimilaire pharmacie"
     ],
     "searchVolume": 0,
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": "tiers-payant-professionnels-de-sante",
@@ -3661,7 +3661,8 @@
     "verticales": [
       "pharmacie"
     ],
-    "unsplashQuery": "pharmacy counter"
+    "unsplashQuery": "pharmacy counter",
+    "publishedAt": "2026-12-08"
   },
   {
     "id": "Y9",

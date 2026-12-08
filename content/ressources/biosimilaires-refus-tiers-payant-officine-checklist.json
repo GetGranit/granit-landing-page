@@ -1,0 +1,185 @@
+{
+  "slug": "biosimilaires-refus-tiers-payant-officine-checklist",
+  "id": "Y8",
+  "category": "guide-tiers-payant",
+  "categoryName": "Guide du tiers payant",
+  "type": "standard",
+  "plateforme": null,
+  "title": "Biosimilaire refusé, tiers payant perdu : le script comptoir et la checklist de facturation",
+  "seoTitle": "Biosimilaire refusé et tiers payant : checklist pharmacie",
+  "primaryKeyword": "biosimilaire tiers payant pharmacie",
+  "keywordCluster": [
+    "tiers payant contre biosimilaires",
+    "substitution biosimilaires officine",
+    "refus biosimilaire patient avance les frais",
+    "facturation biosimilaire pharmacie"
+  ],
+  "parentSlug": "tiers-payant-professionnels-de-sante",
+  "level": "Fille",
+  "author": null,
+  "reviewer": null,
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "checkedOn": null,
+  "wordCount": 1988,
+  "readTime": 9,
+  "metaDescription": "Biosimilaire refusé au comptoir : en pharmacie, voici les mentions à lire, quoi dire au patient et quoi vérifier avant de facturer en tiers payant.",
+  "contentHtml": "<p><strong>Quand un patient refuse un biosimilaire en pharmacie, le tiers payant se joue sur deux pièces : l'ordonnance et la facture.</strong> La mention du prescripteur dit si une substitution est en jeu. La facture doit décrire exactement ce qui a été délivré, et le choix du patient. Pour l'officine, l'enjeu tient en une explication claire au comptoir, puis une facturation sans écart avec la délivrance.</p><div class=\"key-takeaways\"><strong>L'essentiel</strong><ul><li>La mention d'exclusion du prescripteur se lit en premier : elle dit si une substitution par un biosimilaire est en jeu.</li><li>Pour les génériques, ameli.fr lie la dispense d'avance de frais à l'acceptation du médicament substituable.</li><li>La carte Vitale reste exigée pour le tiers payant, sauf exceptions listées par ameli.fr (AME, nourrissons de moins de 3 mois, résidents d'EHPAD, demandeurs d'asile).</li><li>La feuille de soins électronique (FSE) doit décrire ce qui a été délivré et partir dans les 8 jours ouvrés en dispense d'avance.</li><li>À faire aujourd'hui : vérifier que votre logiciel de gestion d'officine (LGO) connaît les groupes biosimilaires substituables à jour, et afficher le script au comptoir.</li></ul></div><h2 id=\"refus-biosimilaire-patient\">Que se passe-t-il si le patient refuse le biosimilaire ?</h2><p>Le patient peut refuser la substitution : vous lui délivrez alors le médicament de référence prescrit. Ce refus doit être saisi tel quel, pour que la facture reflète la délivrance.</p><p>Pour les génériques, la conséquence sur le tiers payant est écrite. L'Assurance maladie la décrit sur sa page <a href=\"https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/tiers-payant-generiques\">tiers payant contre génériques</a> : la dispense d'avance de frais est liée à l'acceptation du médicament substituable. Les pages ameli.fr citées ici ne décrivent pas de règle propre aux biosimilaires.</p><p>Ce qui change avec les biosimilaires, c'est le type de produit et le public. Il peut s'agir de traitements coûteux, injectables, pris au long cours par des patients suivis à l'hôpital ou par un spécialiste. Quand le patient règle lui-même, la somme peut peser lourd.</p><p>Concrètement, le refus change deux choses pour vous. La délivrance porte sur le médicament de référence. Et le choix du patient doit être saisi dans le LGO, en cohérence avec le mode de facturation retenu. Une explication courte vaut mieux qu'un débat.</p><p>Pour un générique récent, la règle du tiers payant contre génériques s'applique déjà. Lisez notre article sur le <a href=\"/ressources/generique-apixaban-eliquis-pharmacie-tiers-payant\">générique de l'Eliquis (apixaban) et le refus du patient</a>.</p><h2 id=\"mentions-ordonnance\">Quelles mentions vérifier sur l'ordonnance ?</h2><p>La première mention à chercher est celle par laquelle le prescripteur exclut la substitution. Si elle est présente et conforme au texte en vigueur, vous délivrez le médicament prescrit. Si elle est absente et que le groupe est substituable à l'officine, la substitution par un biosimilaire du même groupe est possible.</p><p>Avant d'engager la discussion avec le patient, lisez l'ordonnance dans cet ordre.</p><ol class=\"steps\"><li><strong>Le produit prescrit.</strong> Nom de marque du médicament de référence, nom d'un biosimilaire précis, ou dénomination commune. Cela dit si une substitution est en jeu.</li><li><strong>Le groupe biologique similaire.</strong> Vérifiez dans votre LGO que le produit appartient à un groupe que la liste officielle rend substituable à l'officine. Un groupe absent de la liste sort de la règle.</li><li><strong>La mention d'exclusion du prescripteur.</strong> Sa présence, sa forme et, si le texte l'exige, sa justification. Une mention ajoutée par le patient ou illisible ne vaut pas mention du prescripteur.</li><li><strong>La situation du traitement.</strong> Première délivrance ou renouvellement, et biosimilaire déjà délivré lors des précédentes dispensations : notez-le pour garder la continuité.</li><li><strong>Le prescripteur et sa date.</strong> Les éléments habituels d'une ordonnance valide, qui conditionnent aussi la prise en charge.</li></ol><p>La mention du prescripteur est le point qui fait basculer le dossier. C'est elle que vous citerez au patient s'il conteste. C'est aussi elle qu'un contrôle regardera si la facture est revue. Une ordonnance photographiée ou scannée au moment de la délivrance vous protège. Gardez-la avec le dossier, comme pour répondre à une <a href=\"/ressources/justificatifs-cpam-officine-reponses-indu\">demande de justificatif de la CPAM</a>.</p><div class=\"callout callout--warn\"><p><strong>Le piège :</strong> confondre « le patient ne veut pas changer » et « le prescripteur a exclu la substitution ». Seule la seconde situation figure sur l'ordonnance et engage la délivrance. Une préférence du patient, même ancienne et légitime à ses yeux, ne remplace pas la mention sur l'ordonnance.</p></div><h2 id=\"cas-exception\">Quels sont les cas d'exception à la substitution ?</h2><p>Trois situations sortent du cas général. La mention du prescripteur peut exclure la substitution. Le médicament peut ne pas appartenir à un groupe substituable à l'officine. Enfin, la règle de la carte Vitale a ses propres exceptions.</p><h3>La mention du prescripteur</h3><p>Quand le prescripteur exclut la substitution dans les formes prévues, vous délivrez le produit prescrit. Vérifiez que la mention figure bien sur l'ordonnance en cours, pas sur une ordonnance précédente.</p><h3>Le groupe non substituable</h3><p>Tous les médicaments biologiques n'ont pas de biosimilaire substituable à l'officine. La liste des groupes ouverts à la substitution évolue : un produit qui n'y figure pas reste délivré tel que prescrit. Le seul moyen fiable de savoir est la liste officielle à jour, reprise dans votre LGO. Si votre base de médicaments n'est pas à jour, le logiciel peut proposer une substitution impossible, ou ne pas la proposer quand elle l'est.</p><h3>Les exceptions à la carte Vitale</h3><p>Ce cas ne touche pas la substitution elle-même, mais le tiers payant. Selon la page <a href=\"https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation\">modalités et règles de facturation</a> d'ameli.fr, la carte Vitale est exigée pour pratiquer le tiers payant. La page prévoit des exceptions : les bénéficiaires de l'AME, les nourrissons de moins de 3 mois, les résidents d'EHPAD et les demandeurs d'asile. Un patient qui accepte le biosimilaire mais n'a pas sa carte Vitale, hors de ces cas, ne bénéficie pas du tiers payant pour autant. Ne mélangez pas les deux motifs au comptoir : expliquez celui qui s'applique.</p><h2 id=\"script-comptoir\">Que dire au patient au comptoir, en trois phrases ?</h2><p>La méthode la plus sûre est de dire la règle, le choix, et la conséquence, dans cet ordre, sans juger le patient. Trois phrases suffisent. Toute l'équipe doit pouvoir les dire de la même façon.</p><h3>Le script</h3><ol class=\"steps\"><li><strong>La règle.</strong> « Votre médecin n'a pas exclu le changement : je peux vous délivrer un biosimilaire, un médicament du même groupe que la liste officielle permet de substituer. »</li><li><strong>Le choix.</strong> « Vous pouvez le refuser et garder votre traitement habituel. »</li><li><strong>La conséquence.</strong> « Dans ce cas, je vous indique avant de facturer si vous devez régler aujourd'hui. »</li></ol><p>Ce script évite deux erreurs. La première est de présenter le mode de règlement comme un choix de l'officine : il découle de la règle en vigueur. La seconde est de se lancer dans un débat médical sur le biosimilaire. Si le patient a une vraie inquiétude sur son traitement, orientez-le vers son prescripteur. Celui-ci pourra, s'il l'estime justifié, exclure la substitution sur la prochaine ordonnance.</p><h3>Les questions qui reviennent</h3><ul><li><strong>« C'est le même médicament ? »</strong> Répondez sur le terrain du statut : c'est un médicament biologique du même groupe, que la liste officielle permet de substituer.</li><li><strong>« Je vais devoir changer à chaque fois ? »</strong> Indiquez que l'officine délivrera le même biosimilaire d'une fois sur l'autre, autant que possible.</li><li><strong>« Combien je vais avancer ? »</strong> Donnez le montant de la délivrance du jour, lu dans votre LGO, sans promettre de délai de remboursement.</li><li><strong>« Je n'ai pas été prévenu. »</strong> Proposez d'appeler le prescripteur si le patient le souhaite, et notez la démarche dans le dossier.</li></ul><div class=\"callout callout--tip\"><p><strong>Le bon réflexe :</strong> une fois le patient passé au biosimilaire, délivrez-lui la même marque aux renouvellements suivants. La continuité rassure le patient et réduit les discussions au comptoir.</p></div><h2 id=\"checklist-facturation\">Biosimilaire, tiers payant en pharmacie : quelle checklist ?</h2><p>La facturation doit décrire exactement ce qui s'est passé au comptoir : le produit délivré, la mention du prescripteur et le mode de règlement. Une FSE dont le mode de règlement ne correspond pas à la délivrance s'expose à un rejet ou à un indu.</p><p>Voici la checklist à suivre avant de valider la délivrance.</p><div class=\"tbl\"><table><tr><th>Point à vérifier</th><th>Où le vérifier</th><th>Ce qu'il faut obtenir</th></tr><tr><td>Groupe substituable à jour</td><td>Base médicaments du LGO</td><td>Le LGO propose la substitution seulement si le groupe est sur la liste en vigueur</td></tr><tr><td>Mention du prescripteur</td><td>Ordonnance originale</td><td>Mention présente et conforme, ou absente : l'information est saisie dans le LGO</td></tr><tr><td>Choix du patient</td><td>Écran de délivrance</td><td>Acceptation ou refus enregistré, cohérent avec le produit délivré</td></tr><tr><td>Mode de facturation</td><td>Écran de facturation</td><td>Mode cohérent avec la mention, le choix du patient et la règle applicable au groupe</td></tr><tr><td>Carte Vitale</td><td>Lecture de la carte</td><td>Carte lue, ou cas d'exception documenté</td></tr><tr><td>Droits AMO (Assurance maladie) et AMC (mutuelle)</td><td>Carte Vitale, attestation, carte de mutuelle</td><td>Droits ouverts à la date de délivrance pour les deux parts</td></tr><tr><td>Pièce justificative</td><td>Scan de l'ordonnance</td><td>Ordonnance numérisée, attachée au dossier</td></tr></table></div><p>Deux règles de délai encadrent ensuite l'envoi. Elles figurent à l'article <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783\">R161-47 du code de la sécurité sociale</a>. Quand l'assuré bénéficie de la dispense d'avance de frais, la FSE est transmise dans les 8 jours ouvrés. Le même article prévoit de conserver les FSE et leurs accusés de réception logiques (ARL) au moins 90 jours. Pour un dossier biosimilaire en tiers payant, ce délai court comme pour toute autre délivrance.</p><p>Quand le patient règle lui-même, la feuille de soins reste à transmettre : c'est elle qui déclenche son remboursement. Un patient qui a avancé les frais revient au comptoir si la FSE n'est pas partie. Vérifiez donc les lots du jour, et pas seulement ceux en tiers payant.</p><p>Enfin, contrôlez le retour. Selon la page <a href=\"https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi\">télétransmission des FSE</a> d'ameli.fr, l'ARL confirme la bonne réception du lot. Un ARL négatif impose de réémettre les factures concernées. Sans ARL, rien ne confirme que le lot a été reçu : vérifiez-le avant d'attendre le paiement.</p><h2 id=\"rejet-biosimilaire\">Que faire quand un dossier biosimilaire est rejeté ?</h2><p>Lisez d'abord le motif exact du retour NOEMIE ou du rejet de la mutuelle : c'est lui qui dit quoi corriger. Sur un dossier biosimilaire, trois vérifications sont à faire en premier.</p><ul><li><strong>Une incohérence entre produit et mode de facturation.</strong> Le mode de règlement ne correspond pas au produit délivré, à la mention saisie ou au choix du patient.</li><li><strong>Un produit ou un prix non à jour.</strong> Une base médicaments ancienne peut produire un code ou un tarif refusé. Le même problème se pose avec les médicaments radiés : voir notre <a href=\"/ressources/medicaments-radies-2-decembre-rejets-tiers-payant-officine\">checklist anti-rejet sur les médicaments radiés</a>.</li><li><strong>Des droits non ouverts.</strong> Côté AMO ou côté AMC, à la date de délivrance, indépendamment de la substitution.</li></ul><p>Une fois la cause trouvée, corrigez la facture dans le LGO et réémettez-la. Notez la correction dans le dossier, avec l'ordonnance numérisée. Le rejet porte sur un patient qui a refusé le biosimilaire ? Vérifiez que le refus est bien saisi et cohérent avec le mode de facturation.</p><p>Un rejet non traité ne disparaît pas : il rejoint les créances anciennes. Si ces dossiers s'accumulent, notre article sur la <a href=\"/ressources/officine-balance-agee-tiers-payant\">balance âgée de tiers payant en officine</a> explique comment les solder par ordre d'ancienneté. Quand les rejets et les retours se traitent un par un, le soir, ce travail peut aussi être confié. Granit travaille avec des pharmacies : <a href=\"/metiers\">des agents peuvent suivre ces retours</a> dans les logiciels que l'équipe utilise déjà. Cette reprise des rejets fait partie des <a href=\"/ressources/trois-boucles-pharmacie\">trois boucles à automatiser en officine</a>.</p><h2 id=\"amendements-senat\">Que changeraient les amendements en discussion au Sénat ?</h2><p>Rien n'est adopté à ce stade. Les amendements sur les biosimilaires, déposés dans le cadre du budget de la Sécurité sociale pour 2027, restent des propositions, à lire au conditionnel. Selon <a href=\"https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/biosimilaires-le-senat-veut-accelerer-la-substitution-et-limiter-les-refus-des-medecins\">Le Moniteur des pharmacies</a>, le Sénat veut accélérer la substitution des biosimilaires et limiter les refus des médecins.</p><p>S'ils étaient adoptés et maintenus dans le texte final, l'effet au comptoir pourrait être double. Davantage de délivrances entreraient dans le champ de la substitution. Et la mention d'exclusion du prescripteur, qui est aujourd'hui le point qui fait basculer le dossier, pourrait être plus encadrée. Leur portée exacte et leur date d'effet dépendront du vote et du texte publié.</p><p>Pour l'officine, la bonne attitude est de ne rien changer avant publication. Préparez ce qui ne dépend pas du vote. Un LGO à jour, un script partagé par l'équipe, une saisie systématique de la mention et du choix du patient. Pour suivre ce qui peut encore bouger dans le budget, lisez notre point sur le <a href=\"/ressources/plfss-2027-senat-taxe-complementaires-groupements\">budget de la Sécu 2027 au Sénat</a>.</p>",
+  "tocItems": [
+    {
+      "id": "refus-biosimilaire-patient",
+      "label": "Si le patient refuse le biosimilaire"
+    },
+    {
+      "id": "mentions-ordonnance",
+      "label": "Les mentions à lire sur l'ordonnance"
+    },
+    {
+      "id": "cas-exception",
+      "label": "Les cas d'exception"
+    },
+    {
+      "id": "script-comptoir",
+      "label": "Le script comptoir en trois phrases"
+    },
+    {
+      "id": "checklist-facturation",
+      "label": "La checklist de facturation"
+    },
+    {
+      "id": "rejet-biosimilaire",
+      "label": "Traiter un rejet sur un biosimilaire"
+    },
+    {
+      "id": "amendements-senat",
+      "label": "Les amendements en discussion au Sénat"
+    }
+  ],
+  "faqItems": [
+    {
+      "question": "Que se passe-t-il si le patient refuse le biosimilaire ?",
+      "answer": "Le patient peut refuser la substitution : le pharmacien lui délivre alors le médicament de référence prescrit, et saisit ce refus dans son logiciel. Pour les génériques, ameli.fr lie la dispense d'avance de frais à l'acceptation du médicament substituable. La facture doit refléter exactement le produit délivré et le choix du patient."
+    },
+    {
+      "question": "Quelles mentions vérifier sur l'ordonnance ?",
+      "answer": "Il faut d'abord chercher la mention par laquelle le prescripteur exclut la substitution, et vérifier qu'elle figure sur l'ordonnance en cours. Il faut aussi lire le produit prescrit, vérifier que son groupe est substituable à l'officine et noter s'il s'agit d'un renouvellement. Une préférence du patient ne remplace jamais la mention du prescripteur."
+    },
+    {
+      "question": "Quels sont les cas d'exception à la substitution ?",
+      "answer": "Deux situations sortent de la substitution : la mention d'exclusion du prescripteur, et un médicament hors des groupes substituables à l'officine. Dans ces deux cas, le pharmacien délivre le produit prescrit. Indépendamment de la substitution, ameli.fr exige la carte Vitale pour le tiers payant. Les exceptions comprennent l'AME, les nourrissons de moins de 3 mois, les résidents d'EHPAD et les demandeurs d'asile."
+    },
+    {
+      "question": "Que changeraient les amendements en discussion au Sénat ?",
+      "answer": "Aucun de ces amendements au budget de la Sécurité sociale pour 2027 n'est adopté à ce stade. Selon Le Moniteur des pharmacies, le Sénat veut accélérer la substitution des biosimilaires et limiter les refus des médecins. Leur portée et leur date d'effet dépendront du vote et du texte publié : l'officine n'a rien à changer avant."
+    },
+    {
+      "question": "Comment expliquer la règle au patient en trois phrases ?",
+      "answer": "Dites la règle, le choix, puis la conséquence. D'abord : votre médecin n'a pas exclu le changement, je peux vous délivrer un biosimilaire. Ensuite : vous pouvez le refuser et garder votre traitement habituel. Enfin : dans ce cas, je vous indique avant de facturer si vous devez régler aujourd'hui."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ameli.fr · Tiers payant contre génériques",
+      "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/tiers-payant-generiques"
+    },
+    {
+      "label": "ameli.fr · Modalités et règles de facturation du tiers payant",
+      "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation"
+    },
+    {
+      "label": "legifrance.gouv.fr · Article R161-47 du code de la sécurité sociale",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783"
+    },
+    {
+      "label": "ameli.fr · Télétransmission des FSE, mode d'emploi",
+      "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi"
+    },
+    {
+      "label": "lemoniteurdespharmacies.fr · Biosimilaires : le Sénat veut accélérer la substitution et limiter les refus des médecins",
+      "url": "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/biosimilaires-le-senat-veut-accelerer-la-substitution-et-limiter-les-refus-des-medecins"
+    }
+  ],
+  "figures": [],
+  "couverture": {
+    "scene": "options",
+    "titre": "Biosimilaire refusé",
+    "repere": "Au comptoir",
+    "elements": [
+      {
+        "label": "Accepté",
+        "etat": "fait"
+      },
+      {
+        "label": "Refusé",
+        "etat": "alerte"
+      },
+      {
+        "label": "Mention médecin",
+        "etat": "attente"
+      }
+    ],
+    "badge": null,
+    "marque": null,
+    "accroche": {
+      "debut": "Refus du biosimilaire :",
+      "fin": "le patient avance."
+    },
+    "en": {
+      "titre": "Biosimilar refused",
+      "repere": "At the counter",
+      "labels": [
+        "Accepted",
+        "Refused",
+        "Doctor’s note"
+      ],
+      "badge": null
+    }
+  },
+  "internalLinks": [
+    {
+      "id": "Y8b",
+      "slug": "trois-boucles-pharmacie",
+      "anchor": "les trois boucles à automatiser en officine",
+      "type": "sœur"
+    },
+    {
+      "id": "Y8c",
+      "slug": "rejet-tiers-payant",
+      "anchor": "rejet de tiers payant",
+      "type": "transverse"
+    }
+  ],
+  "liensEntrants": [],
+  "remplace": [],
+  "verticales": [
+    "pharmacie"
+  ],
+  "encart": {
+    "titre": "Vos rejets et vos prises en charge, repris pour vous",
+    "fin": "Les rejets et les demandes de prise en charge de l'officine, Granit peut s'en occuper.",
+    "texteFin": "Votre équipe garde le comptoir. Granit peut reprendre vos rejets, envoyer vos demandes de prise en charge et suivre les réponses.",
+    "etapes": [
+      "Vous nous montrez vos rejets et votre balance âgée",
+      "On regarde ensemble ce qui peut être repris",
+      "Vous décidez de ce que Granit prend en charge"
+    ],
+    "rassure": "Démo de 20 min · sans engagement"
+  },
+  "moteur": {
+    "model": "claude-opus-5-5",
+    "genereLe": "2026-12-08T18:47:27.406Z",
+    "avertissements": [
+      "aucune citation (facultative)",
+      "source non vérifiable (403) : https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/tiers-payant-generiques",
+      "source non vérifiable (403) : https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi",
+      "source non vérifiable (403) : https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783"
+    ],
+    "relecture": {
+      "verdict": "humain",
+      "tours": 2,
+      "model": "claude-opus-5-5",
+      "le": "2026-12-08T18:53:13.995Z"
+    }
+  }
+}
