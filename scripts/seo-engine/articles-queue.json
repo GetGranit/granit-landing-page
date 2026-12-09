@@ -3677,7 +3677,7 @@
       "prise en charge aide auditive mutuelle 2027"
     ],
     "searchVolume": 0,
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": "tiers-payant-audioprothesiste",
@@ -3723,7 +3723,8 @@
     "verticales": [
       "optique"
     ],
-    "unsplashQuery": "hearing aid audiologist"
+    "unsplashQuery": "hearing aid audiologist",
+    "publishedAt": "2026-12-09"
   },
   {
     "id": "Y12",
