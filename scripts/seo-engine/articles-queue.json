@@ -3740,7 +3740,7 @@
       "vérifier droits mutuelle patient"
     ],
     "searchVolume": 0,
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": null,
@@ -3790,7 +3790,8 @@
       "pharmacie",
       "cliniques"
     ],
-    "unsplashQuery": "pharmacy counter"
+    "unsplashQuery": "pharmacy counter",
+    "publishedAt": "2026-12-10"
   },
   {
     "id": "Y10",
