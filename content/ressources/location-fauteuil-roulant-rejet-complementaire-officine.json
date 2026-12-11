@@ -1,0 +1,195 @@
+{
+  "slug": "location-fauteuil-roulant-rejet-complementaire-officine",
+  "id": "Y10",
+  "category": "rejets",
+  "categoryName": "Rejets et corrections",
+  "type": "resolution",
+  "plateforme": null,
+  "title": "Location de fauteuil roulant : que faire quand la complémentaire rejette la part mutuelle ?",
+  "seoTitle": "Location fauteuil roulant : tiers payant rejeté en pharmacie",
+  "primaryKeyword": "location fauteuil roulant tiers payant pharmacie",
+  "keywordCluster": [
+    "fauteuil roulant location pharmacie mutuelle",
+    "rejet complémentaire fauteuil roulant",
+    "fauteuil roulant 100 % pris en charge officine",
+    "avance de frais fauteuil roulant pharmacie"
+  ],
+  "parentSlug": "tiers-payant-professionnels-de-sante",
+  "level": "Fille",
+  "author": null,
+  "reviewer": null,
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "checkedOn": null,
+  "wordCount": 2121,
+  "readTime": 9,
+  "metaDescription": "La complémentaire rejette la part mutuelle d'une location de fauteuil roulant en tiers payant ? Les causes, la correction et la relance, côté pharmacie.",
+  "contentHtml": "<p><strong>Quand la complémentaire rejette la part mutuelle d'une location de fauteuil roulant, la créance ne se perd pas. Lisez le motif exact, corrigez la cause (droits, organisme, période ou montant), puis refacturez sans attendre.</strong> En pharmacie, la location de fauteuil roulant en tiers payant se joue ici sur la part complémentaire (AMC, assurance maladie complémentaire). Ses retours se lisent dans votre logiciel de gestion d'officine (LGO). La part obligatoire (AMO) suit son propre circuit, avec la feuille de soins électronique (FSE) et l'accusé de réception logique (ARL). Ne confondez pas les deux rejets.</p><div class=\"key-takeaways\"><strong>L'essentiel</strong><ul><li>Un rejet de la part complémentaire n'est pas un ARL négatif. L'ARL concerne la transmission à l'Assurance maladie ; le rejet AMC vient de la mutuelle ou de son organisme de gestion.</li><li>Les causes se vérifient dans l'ordre : droits AMC à la date facturée, bon organisme, couverture du contrat, montant de la part complémentaire, réception du flux.</li><li>Selon l'article R161-47 du code de la sécurité sociale, la FSE et son ARL se conservent au moins 90 jours. Gardez-les plus longtemps sur une location contestée.</li><li>Avant chaque nouvelle période de location, revérifiez les droits complémentaires : un changement de mutuelle en cours de location suffit à provoquer un rejet.</li><li>Aujourd'hui, notez chaque location rejetée avec son motif exact et sa date de relance, sinon elle se noie dans les créances.</li></ul></div><h2 id=\"cas-location-rejetee\">Location de fauteuil roulant : pourquoi un rejet mutuelle ?</h2><p>La complémentaire rejette une location quand un élément de la facture ne correspond pas à ce qu'elle connaît. Il peut s'agir de l'assuré, de ses droits à la date facturée, du produit loué ou du montant demandé. Le cas type est simple. Vous avez délivré un fauteuil roulant en location, facturé en tiers payant. La part obligatoire est réglée, mais la part complémentaire revient en rejet ou n'est jamais payée.</p><p>La location a une particularité que l'achat n'a pas : elle s'étale dans le temps. Chaque période facturée fait l'objet d'une nouvelle facture, donc d'un nouveau contrôle des droits. Une location qui passait sans problème au premier mois peut être rejetée au troisième. Les droits du patient ont pu changer entre-temps, ou la période sortir de ce que couvre la prescription.</p><p>Quand une partie du montant ne vous paraît pas claire, partez de la facture émise et du motif retourné. C'est le seul terrain sur lequel vous pouvez corriger.</p><h2 id=\"ce-que-vous-voyez\">Comment repérer un rejet de la part mutuelle ?</h2><p>Un rejet de la part mutuelle se repère dans les retours de paiement lus par votre LGO. Il se voit aussi plus tard, quand la ligne reste ouverte dans les créances. Quatre signes doivent vous alerter, et ils ne veulent pas dire la même chose.</p><ul><li><strong>Un retour avec un motif de rejet sur la part complémentaire.</strong> La facture a été reçue et traitée, mais refusée. Le motif affiché dit quoi corriger : recopiez-le tel quel. Pour le lire, voyez notre page sur le <a href=\"/ressources/codes-rejets-noemie\">rejet NOEMIE</a>.</li><li><strong>Un ARL négatif sur le lot.</strong> Ici, c'est la transmission vers l'Assurance maladie qui a échoué. Ameli décrit dans sa page sur la <a href=\"https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi\">télétransmission des FSE</a> la réémission après un ARL négatif : c'est un autre traitement que le rejet AMC.</li><li><strong>Une part complémentaire payée en partie.</strong> Le montant reçu est inférieur au montant facturé, sans rejet explicite. L'écart doit être expliqué ligne par ligne.</li><li><strong>Rien du tout.</strong> Ni paiement, ni rejet. La ligne vieillit dans la <a href=\"/ressources/officine-balance-agee-tiers-payant\">balance âgée de l'officine</a>, sans alerte.</li></ul><p>Le dernier cas est piégeux, parce qu'il ne déclenche aucune action. Une location sans retour mérite la même attention qu'un rejet explicite : elle peut cacher un flux qui n'est pas arrivé chez la complémentaire.</p><div class=\"callout callout--warn\"><p><strong>Le piège :</strong> renvoyer la même facture sans rien changer. Si le motif tient aux droits, à l'organisme ou au montant, la complémentaire peut rejeter de nouveau. La créance prend alors encore un cycle de retard.</p></div><h2 id=\"causes-rejet-location\">Quelles sont les causes d'un rejet de location ?</h2><p>Il y a cinq causes à vérifier, dans cet ordre : les premières se contrôlent vite. Le motif retourné peut orienter vers l'une d'elles.</p><div class=\"tbl\"><table><tr><th>Cause</th><th>Où vérifier</th><th>Correction</th></tr><tr><td>Droits AMC fermés à la date de la période facturée</td><td>Attestation ou carte de tiers payant complémentaire, dates de validité</td><td>Récupérer les nouveaux droits, refacturer la période sur le bon contrat</td></tr><tr><td>Mauvais organisme ou mauvais numéro d'adhérent</td><td>Fiche patient du LGO, carte de tiers payant à jour</td><td>Corriger l'organisme et le numéro, puis refacturer</td></tr><tr><td>Location non couverte en tiers payant par le contrat</td><td>Mentions de la carte de tiers payant, réponse de la complémentaire</td><td>Facturer la part complémentaire hors tiers payant, selon votre pratique</td></tr><tr><td>Montant AMC incohérent avec la part AMO</td><td>Détail de la facture : base, part AMO, part AMC</td><td>Recalculer la part complémentaire et refacturer</td></tr><tr><td>Flux non reçu ou non traité par l'organisme</td><td>Historique d'envoi du LGO, retours de paiement</td><td>Demander à la complémentaire si la facture est connue, puis renvoyer</td></tr></table></div><h3>Des droits qui changent en cours de location</h3><p>C'est la cause propre à la location. Le patient change de mutuelle, son contrat collectif prend fin, ses droits sont renouvelés avec un nouveau numéro. La première période passe, la suivante est rejetée. Le réflexe utile est le même qu'au changement d'année, détaillé dans notre article sur le <a href=\"/ressources/patient-change-mutuelle-janvier-verifier-droits\">patient qui change de mutuelle en janvier</a>.</p><h3>Un montant que la complémentaire ne reconnaît pas</h3><p>La part complémentaire se calcule à partir de la base de remboursement et de la part déjà réglée par l'AMO. Si la part AMO change, la part AMC demandée doit suivre. Si la somme demandée ne correspond pas à ce que le contrat prévoit après l'AMO, la facture peut être rejetée ou payée en partie.</p><h3>Une facture qui n'arrive pas</h3><p>Quand rien ne revient, ne supposez pas un rejet : vérifiez d'abord que la facture est partie et qu'elle est connue de l'organisme. Une question précise (« avez-vous reçu la facture de location de telle période, pour tel adhérent ? ») fait gagner plus de temps qu'un renvoi à l'aveugle.</p><h2 id=\"corriger-rejet-location\">Que faire en cas de rejet de la part complémentaire ?</h2><p>La méthode la plus sûre est de traiter chaque période de location comme un dossier à part. Lisez le motif, corrigez la cause, refacturez, puis notez la date de contrôle. Voici les étapes dans l'ordre.</p><ol class=\"steps\"><li><strong>Recopier le motif exact du rejet.</strong> Notez le libellé tel qu'il apparaît dans le retour, avec la date et la période de location concernée.</li><li><strong>Distinguer rejet AMC et ARL négatif.</strong> Si le lot a été refusé à la transmission, suivez la procédure de réémission de l'Assurance maladie. Ce n'est pas une correction de la part mutuelle.</li><li><strong>Vérifier les droits complémentaires à la date facturée.</strong> Comparez la période de location aux dates de validité de la carte de tiers payant ou de l'attestation du patient.</li><li><strong>Contrôler l'organisme et le numéro d'adhérent.</strong> Un chiffre inversé ou un ancien organisme laissé dans la fiche patient suffit à faire rejeter la facture.</li><li><strong>Recalculer la part complémentaire.</strong> Reprenez la base, la part AMO effectivement réglée et la part AMC demandée, ligne par ligne.</li><li><strong>Corriger dans le LGO, puis refacturer.</strong> Une seule correction par motif, pas un renvoi de la facture d'origine telle quelle.</li><li><strong>Inscrire une date de contrôle.</strong> Notez quand vous vérifierez le paiement de la facture corrigée, pour ne pas laisser la ligne repartir dans les créances.</li></ol><div data-figure=\"corriger-location-rejetee\"></div><p>Quand les rejets s'accumulent et que personne au comptoir n'a le temps de les reprendre un par un, la question devient l'organisation, pas la technique. Pour situer ce travail parmi les autres tâches du tiers payant, voyez <a href=\"/ressources/trois-boucles-pharmacie\">les trois boucles du tiers payant en officine</a>.</p><h2 id=\"preuves-a-garder\">Quelles preuves garder sur une location rejetée ?</h2><p>Gardez tout ce qui prouve que la facture était due et qu'elle a été envoyée. Cela couvre la prescription, les droits du patient à chaque période, les FSE, les ARL et les retours de la complémentaire. Sans ces pièces, une contestation se résume à votre parole contre la sienne.</p><p>La règle de conservation est écrite. L'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783\">article R161-47 du code de la sécurité sociale</a> prévoit qu'en dispense d'avance de frais, la FSE est transmise dans un délai de huit jours ouvrés. Le même article prévoit que la FSE et l'ARL sont conservés au moins 90 jours. Sur une location contestée, ce minimum est court : conservez les pièces jusqu'au règlement complet de toutes les périodes.</p><ul><li>La prescription et, s'il y en a, ses renouvellements couvrant chaque période facturée.</li><li>La copie de la carte de tiers payant complémentaire ou de l'attestation, à la date de délivrance et à chaque renouvellement de période.</li><li>Les FSE, les ARL et les retours de paiement de chaque période.</li><li>Le motif de rejet recopié, la correction faite et la date du nouvel envoi.</li><li>Les échanges avec la complémentaire : date, interlocuteur, réponse obtenue.</li></ul><p>Ces mêmes pièces servent si l'Assurance maladie vous demande un justificatif sur la part obligatoire. Notre article sur la <a href=\"/ressources/justificatifs-cpam-officine-reponses-indu\">demande de justificatif de la CPAM en officine</a> détaille comment répondre sans laisser naître un indu.</p><h2 id=\"relancer-complementaire\">Quand et comment relancer la complémentaire ?</h2><p>Relancez dès que la date de contrôle notée à la correction est passée sans paiement ni nouveau rejet. Il n'existe pas de délai de réponse universel des complémentaires. Fixez votre propre rythme et tenez-le, plutôt que d'attendre un signal qui ne viendra pas.</p><p>Une relance efficace est précise. Elle donne le nom de l'adhérent, son numéro, l'organisme et la période de location. Elle précise le montant de la part complémentaire, la date de la facture corrigée et le motif d'origine. La question posée est fermée : la facture est-elle reçue, est-elle en cours, est-elle rejetée et pour quel motif ?</p><p>Pour savoir quoi relancer en premier, partez des créances les plus anciennes et des montants les plus élevés. Le rapprochement des retours et des virements, décrit dans notre article sur le <a href=\"/ressources/rapprochement-noemie\">rapprochement NOEMIE et virements bancaires</a>, montre vite les locations restées sans paiement.</p><div class=\"callout callout--tip\"><p><strong>Le bon réflexe :</strong> relancez avant que les FSE et les ARL de la période ne sortent de votre durée de conservation. Une relance sans preuve d'envoi est beaucoup plus difficile à faire aboutir.</p></div><h2 id=\"escalader\">Quand escalader un rejet de location, et vers qui ?</h2><p>Escaladez quand la même location est rejetée deux fois pour le même motif après correction. Escaladez aussi quand la complémentaire ne sait pas dire si elle a reçu la facture. À ce stade, renvoyer encore ne sert à rien : il faut un interlocuteur qui puisse lire le dossier.</p><ul><li><strong>La complémentaire ou son organisme de gestion du tiers payant</strong>, par son service dédié aux professionnels de santé. C'est l'interlocuteur quand le motif porte sur les droits, le contrat ou le montant.</li><li><strong>L'éditeur de votre LGO</strong>, quand les factures semblent ne pas partir ou quand les retours ne s'affichent pas.</li><li><strong>La caisse primaire</strong>, quand le problème touche la part obligatoire ou un ARL négatif que la réémission ne règle pas.</li><li><strong>Votre syndicat</strong>, quand le blocage ne vient pas d'un dossier mais d'une règle de facturation que plusieurs officines rencontrent.</li></ul><p>Quel que soit l'interlocuteur, venez avec le dossier complet : motif recopié, correction faite, dates d'envoi, preuves de droits. C'est ce qui transforme un échange flou en une réponse sur votre facture.</p><h2 id=\"pieces-avant-delivrance\">Quelles pièces vérifier avant la délivrance ?</h2><p>Un rejet s'évite d'abord au comptoir : prescription, carte Vitale, droits complémentaires et organisme se vérifient avant de remettre le fauteuil. Voici cinq contrôles à faire.</p><ol><li>La prescription couvre bien une location et la durée que vous allez facturer.</li><li>La carte Vitale est présentée. Selon la page ameli.fr <a href=\"https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation\">modalités et règles de facturation</a>, elle est exigée pour le tiers payant en pharmacie depuis juin 2025. Des exceptions existent : aide médicale de l'État, nourrissons de moins de 3 mois, résidents d'EHPAD, demandeurs d'asile.</li><li>La carte de tiers payant complémentaire est à jour, avec des dates de validité qui couvrent la première période.</li><li>L'organisme et le numéro d'adhérent de la fiche patient correspondent à cette carte.</li><li>La date de fin des droits est notée, pour revérifier avant la période où elle tombe.</li></ol><p>Sur une location, ce dernier point fait la différence. Une alerte posée à la délivrance évite le rejet du troisième ou du quatrième mois, celui qu'on découvre trop tard.</p><h2 id=\"avance-de-frais\">Faut-il faire avancer les frais au patient ?</h2><p>Les sources officielles citées ici ne tranchent pas le cas de la location de fauteuil roulant. Avant de changer de pratique, vérifiez la position de votre syndicat et les conditions de vos conventions.</p><p>Ce qui est sûr, c'est la règle sur la carte Vitale pour la dispense d'avance, rappelée plus haut. Ce qui l'est aussi : demander une avance de frais ne règle pas un rejet déjà là. La période rejetée doit être corrigée et refacturée, ou réglée autrement, mais pas oubliée.</p><p>Vous décidez de facturer la part complémentaire hors tiers payant, parce que le contrat ne couvre pas la location ? Dites-le clairement au comptoir, avant la délivrance, et notez-le dans la fiche patient. Une décision prise au cas par cas, sans trace, finit en ligne impayée dans les créances.</p>",
+  "tocItems": [
+    {
+      "id": "cas-location-rejetee",
+      "label": "Pourquoi la mutuelle rejette une location"
+    },
+    {
+      "id": "ce-que-vous-voyez",
+      "label": "Repérer un rejet de la part mutuelle"
+    },
+    {
+      "id": "causes-rejet-location",
+      "label": "Les causes d'un rejet de location"
+    },
+    {
+      "id": "corriger-rejet-location",
+      "label": "Corriger le rejet pas à pas"
+    },
+    {
+      "id": "preuves-a-garder",
+      "label": "Les preuves à garder"
+    },
+    {
+      "id": "relancer-complementaire",
+      "label": "Relancer la complémentaire"
+    },
+    {
+      "id": "escalader",
+      "label": "Quand escalader, et vers qui"
+    },
+    {
+      "id": "pieces-avant-delivrance",
+      "label": "Les pièces à vérifier avant la délivrance"
+    },
+    {
+      "id": "avance-de-frais",
+      "label": "Faire avancer les frais au patient ?"
+    }
+  ],
+  "faqItems": [
+    {
+      "question": "Pourquoi la complémentaire rejette-t-elle la location d'un fauteuil roulant ?",
+      "answer": "La complémentaire rejette une location quand un élément de la facture ne correspond pas à ce qu'elle connaît. Il peut s'agir de droits fermés à la date facturée, d'un mauvais organisme ou numéro d'adhérent, d'une location non couverte ou d'un montant incohérent. Chaque période facturée fait l'objet d'une nouvelle facture, donc d'un nouveau contrôle des droits. Un changement de mutuelle en cours de location suffit alors à provoquer un rejet."
+    },
+    {
+      "question": "Quelles pièces vérifier avant la délivrance ?",
+      "answer": "Vérifiez la prescription de location et sa durée, la carte Vitale et la carte de tiers payant complémentaire avec ses dates de validité. Contrôlez aussi l'organisme et le numéro d'adhérent de la fiche patient. Selon ameli.fr, la carte Vitale est exigée pour le tiers payant en pharmacie depuis juin 2025, sauf exceptions. Notez enfin la date de fin des droits pour la revérifier avant la période concernée."
+    },
+    {
+      "question": "Faut-il faire avancer les frais au patient ?",
+      "answer": "Les sources officielles ne tranchent pas ce cas pour la location de fauteuil roulant. Vérifiez la position de votre syndicat et vos conventions avant de changer de pratique. Quelle que soit la décision, annoncez-la avant la délivrance et notez-la dans la fiche patient."
+    },
+    {
+      "question": "Que faire en cas de rejet de la part complémentaire ?",
+      "answer": "Recopiez le motif exact du rejet et vérifiez qu'il ne s'agit pas d'un ARL négatif sur le lot. Contrôlez ensuite les droits à la date facturée, l'organisme, le numéro d'adhérent et le montant de la part complémentaire. Corrigez la cause dans le logiciel, refacturez et notez une date de contrôle du paiement. Renvoyer la facture sans rien changer peut mener au même rejet."
+    },
+    {
+      "question": "Comment relancer une complémentaire sur une location ?",
+      "answer": "Relancez dès que la date de contrôle prévue est passée sans paiement ni nouveau rejet, car il n'existe pas de délai de réponse universel. Donnez l'adhérent, son numéro, l'organisme, la période de location, le montant, la date de la facture corrigée et le motif d'origine. Posez une question fermée : la facture est-elle reçue, en cours ou rejetée, et pour quel motif ?"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ameli.fr · Télétransmission des FSE : mode d'emploi",
+      "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi"
+    },
+    {
+      "label": "legifrance.gouv.fr · Code de la sécurité sociale, article R161-47",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783"
+    },
+    {
+      "label": "ameli.fr · Tiers payant : modalités et règles de facturation",
+      "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation"
+    }
+  ],
+  "figures": [
+    {
+      "id": "corriger-location-rejetee",
+      "type": "etapes",
+      "titre": "Corriger une location rejetée par la mutuelle",
+      "legende": "Le motif exact oriente tout : on corrige la cause avant de refacturer, jamais l'inverse.",
+      "colonnes": [],
+      "elements": [
+        {
+          "label": "Recopier le motif",
+          "detail": "Libellé exact, date, période de location",
+          "valeurs": [],
+          "focus": true
+        },
+        {
+          "label": "Écarter l'ARL négatif",
+          "detail": "Un lot refusé se réémet, ce n'est pas un rejet AMC",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Vérifier droits et organisme",
+          "detail": "Dates de validité, numéro d'adhérent",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Recalculer la part AMC",
+          "detail": "Base, part AMO réglée, part demandée",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Refacturer et dater",
+          "detail": "Nouvel envoi et date de contrôle du paiement",
+          "valeurs": [],
+          "focus": false
+        }
+      ]
+    }
+  ],
+  "internalLinks": [
+    {
+      "id": "Y10a",
+      "slug": "trois-boucles-pharmacie",
+      "anchor": "les trois boucles à automatiser en officine",
+      "type": "sœur"
+    },
+    {
+      "id": "Y10b",
+      "slug": "rejet-tiers-payant",
+      "anchor": "rejet de tiers payant",
+      "type": "transverse"
+    },
+    {
+      "id": "Y10c",
+      "slug": "officine-balance-agee-tiers-payant",
+      "anchor": "balance âgée de l'officine",
+      "type": "sœur"
+    }
+  ],
+  "liensEntrants": [],
+  "remplace": [],
+  "verticales": [
+    "pharmacie"
+  ],
+  "encart": {
+    "titre": "Vos rejets et vos prises en charge, repris pour vous",
+    "fin": "Les rejets et les demandes de prise en charge de l'officine, Granit peut s'en occuper.",
+    "texteFin": "Votre équipe garde le comptoir. Granit peut reprendre vos rejets, envoyer vos demandes de prise en charge et suivre les réponses.",
+    "etapes": [
+      "Vous nous montrez vos rejets et votre balance âgée",
+      "On regarde ensemble ce qui peut être repris",
+      "Vous décidez de ce que Granit prend en charge"
+    ],
+    "rassure": "Démo de 20 min · sans engagement"
+  },
+  "moteur": {
+    "model": "claude-opus-5-5",
+    "genereLe": "2026-12-11T23:46:54.089Z",
+    "avertissements": [
+      "aucune citation (facultative)",
+      "source non vérifiable (403) : https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation",
+      "source non vérifiable (403) : https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783"
+    ],
+    "relecture": {
+      "verdict": "humain",
+      "tours": 2,
+      "model": "claude-opus-5-5",
+      "le": "2026-12-11T23:53:14.921Z"
+    }
+  }
+}

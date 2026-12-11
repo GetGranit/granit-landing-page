@@ -269,6 +269,11 @@
       "slug": "biosimilaires-refus-tiers-payant-officine-checklist",
       "anchor": "Biosimilaire refusé, tiers payant perdu : le script comptoir et la checklist de facturation",
       "type": "soeur"
+    },
+    {
+      "slug": "location-fauteuil-roulant-rejet-complementaire-officine",
+      "anchor": "Location de fauteuil roulant : que faire quand la complémentaire rejette la part mutuelle ?",
+      "type": "soeur"
     }
   ],
   "remplace": [],

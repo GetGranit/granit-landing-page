@@ -149,7 +149,13 @@
       "type": "transverse"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "location-fauteuil-roulant-rejet-complementaire-officine",
+      "anchor": "Location de fauteuil roulant : que faire quand la complémentaire rejette la part mutuelle ?",
+      "type": "soeur"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "pharmacie"
