@@ -164,3 +164,62 @@ test("mail heures : le calcul et la liste des tâches", () => {
   assert.match(texte, /50 heures d'ici Noël/);
   assert.match(texte, /pointer les virements reçus/);
 });
+
+/* ------------------------------------------------------------------ */
+/* Coût du tiers payant                                                */
+/* ------------------------------------------------------------------ */
+
+test("coût : 100 dossiers × 20 à 25 min = 33 à 42 h par mois (le carrousel)", async () => {
+  const { compterCout } = await import("../../src/lib/outils/calculs.ts");
+  const bas = compterCout({ dossiersParMois: 100, minutesParDossier: 20, coutHoraire: 0 });
+  const haut = compterCout({ dossiersParMois: 100, minutesParDossier: 25, coutHoraire: 0 });
+  assert.equal(Math.round(bas.heuresParMois), 33);
+  assert.equal(Math.round(haut.heuresParMois), 42);
+  assert.equal(Math.round(bas.heuresParAn), 400);
+});
+
+test("coût : sans coût horaire, aucun résultat en euros", async () => {
+  const { compterCout } = await import("../../src/lib/outils/calculs.ts");
+  const r = compterCout({ dossiersParMois: 100, minutesParDossier: 20, coutHoraire: 0 });
+  assert.equal(r.eurosParMois, null);
+  assert.equal(r.eurosParAn, null);
+});
+
+test("coût : le coût horaire vient seulement de l'opticien", async () => {
+  const { compterCout } = await import("../../src/lib/outils/calculs.ts");
+  const r = compterCout({ dossiersParMois: 60, minutesParDossier: 30, coutHoraire: 40 });
+  assert.equal(r.heuresParMois, 30);
+  assert.equal(r.eurosParMois, 1200);
+  assert.equal(r.eurosParAn, 14400);
+});
+
+test("coût : les saisies absurdes sont bornées ou ramenées à zéro", async () => {
+  const { compterCout } = await import("../../src/lib/outils/calculs.ts");
+  const r = compterCout({ dossiersParMois: -5, minutesParDossier: Number.NaN, coutHoraire: -1 });
+  assert.equal(r.heuresParMois, 0);
+  assert.equal(r.eurosParMois, null);
+  const borne = compterCout({ dossiersParMois: 10, minutesParDossier: 10_000, coutHoraire: 0 });
+  assert.equal(borne.heuresParMois, 40); // 240 min au plus par dossier
+});
+
+test("coût : les semaines en mots", async () => {
+  const { semainesEnMots } = await import("../../src/lib/outils/calculs.ts");
+  assert.equal(semainesEnMots(33.3 / 35), "une semaine");
+  assert.equal(semainesEnMots(0.5), "une demi-semaine");
+  assert.equal(semainesEnMots(1.5), "une semaine et demie");
+  assert.equal(semainesEnMots(3.2), "3 semaines");
+});
+
+test("coût : le mail ne parle d'euros que si l'opticien a donné son coût horaire", async () => {
+  const { compterCout } = await import("../../src/lib/outils/calculs.ts");
+  const { texteCout } = await import("../../src/lib/outils/mailOutils.ts");
+  const sans = { dossiersParMois: 100, minutesParDossier: 20, coutHoraire: 0 };
+  const avec = { ...sans, coutHoraire: 40 };
+  const t1 = texteCout("Claire", sans, compterCout(sans));
+  const t2 = texteCout("Claire", avec, compterCout(avec));
+  assert.ok(t1.startsWith("Bonjour Claire,"));
+  assert.ok(!t1.includes("€"));
+  assert.ok(t2.includes("coût horaire que vous avez indiqué"));
+  assert.ok(t1.includes("/outils/cout-tiers-payant"));
+  assert.ok(t1.includes("utm_campaign=cout-tiers-payant"));
+});
