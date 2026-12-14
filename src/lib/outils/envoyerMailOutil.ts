@@ -3,17 +3,22 @@ import { createServerFn } from "@tanstack/react-start";
 import { MAIL } from "@/lib/webinarMail";
 import {
   MAX_MARQUES,
+  compterCout,
   compterHeures,
   trierMarques,
   type LigneMarque,
+  type SaisieCout,
   type SaisieHeures,
 } from "./calculs.ts";
 import {
+  OBJET_COUT,
   OBJET_HEURES,
   OBJET_MARQUES,
   csvMarques,
+  htmlCout,
   htmlHeures,
   htmlMarques,
+  texteCout,
   texteHeures,
   texteMarques,
 } from "./mailOutils.ts";
@@ -38,7 +43,8 @@ const emailRe = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 /** Ce que l'outil envoie pour écrire le mail ; le prénom et l'adresse viennent du formulaire. */
 export type CorpsMailOutil =
   | { outil: "tri-des-marques"; marques: LigneMarque[]; enAttente?: number }
-  | { outil: "heures-de-decembre"; saisie: SaisieHeures };
+  | { outil: "heures-de-decembre"; saisie: SaisieHeures }
+  | { outil: "cout-tiers-payant"; saisie: SaisieCout };
 export type DemandeMailOutil = CorpsMailOutil & { name: string; email: string };
 
 const nombre = (n: unknown, max: number) => {
@@ -89,6 +95,19 @@ export const envoyerMailOutil = createServerFn({ method: "POST" })
         },
       };
     }
+    if (data.outil === "cout-tiers-payant") {
+      const s = data.saisie ?? ({} as SaisieCout);
+      return {
+        outil: data.outil,
+        email,
+        prenom,
+        saisie: {
+          dossiersParMois: Math.round(nombre(s.dossiersParMois, 100_000)),
+          minutesParDossier: nombre(s.minutesParDossier, 240),
+          coutHoraire: nombre(s.coutHoraire, 1_000),
+        },
+      };
+    }
     throw new Error("Outil inconnu.");
   })
   .handler(async ({ data }) => {
@@ -113,6 +132,13 @@ export const envoyerMailOutil = createServerFn({ method: "POST" })
             content_type: "text/csv; charset=utf-8",
           },
         ],
+      };
+    } else if (data.outil === "cout-tiers-payant") {
+      const r = compterCout(data.saisie);
+      message = {
+        subject: OBJET_COUT,
+        html: htmlCout(MAIL, data.prenom, data.saisie, r),
+        text: texteCout(data.prenom, data.saisie, r),
       };
     } else {
       const r = compterHeures(data.saisie);

@@ -30,7 +30,12 @@ import { submitDemo } from "@/lib/submitDemo";
  * __root.tsx (posthog.register) : pas besoin de les repasser ici.
  */
 export type Outil =
-  "tri-des-marques" | "heures-de-decembre" | "codes-rejet" | "remboursement" | "mutuelle-portail";
+  | "tri-des-marques"
+  | "heures-de-decembre"
+  | "cout-tiers-payant"
+  | "codes-rejet"
+  | "remboursement"
+  | "mutuelle-portail";
 
 /** Où l'on est dans un outil référentiel ; fusionné dans chaque événement. */
 export type ContexteSuivi = {

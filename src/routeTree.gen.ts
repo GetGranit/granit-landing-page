@@ -37,6 +37,7 @@ import { Route as EnCgvRouteImport } from './routes/en.cgv'
 import { Route as MetiersIndexRouteImport } from './routes/metiers.index'
 import { Route as MetiersMetierRouteImport } from './routes/metiers.$metier'
 import { Route as OutilsIndexRouteImport } from './routes/outils.index'
+import { Route as OutilsCoutTiersPayantRouteImport } from './routes/outils.cout-tiers-payant'
 import { Route as OutilsHeuresDeDecembreRouteImport } from './routes/outils.heures-de-decembre'
 import { Route as OutilsTriDesMarquesRouteImport } from './routes/outils.tri-des-marques'
 import { Route as RessourcesIndexRouteImport } from './routes/ressources.index'
@@ -190,6 +191,11 @@ const OutilsIndexRoute = OutilsIndexRouteImport.update({
   path: '/outils/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const OutilsCoutTiersPayantRoute = OutilsCoutTiersPayantRouteImport.update({
+  id: '/outils/cout-tiers-payant',
+  path: '/outils/cout-tiers-payant',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const OutilsHeuresDeDecembreRoute = OutilsHeuresDeDecembreRouteImport.update({
   id: '/outils/heures-de-decembre',
   path: '/outils/heures-de-decembre',
@@ -278,6 +284,7 @@ export interface FileRoutesByFullPath {
   '/blog/$': typeof BlogSplatRoute
   '/en/cgv': typeof EnCgvRoute
   '/metiers/$metier': typeof MetiersMetierRoute
+  '/outils/cout-tiers-payant': typeof OutilsCoutTiersPayantRoute
   '/outils/heures-de-decembre': typeof OutilsHeuresDeDecembreRoute
   '/outils/tri-des-marques': typeof OutilsTriDesMarquesRoute
   '/ressources/$slug': typeof RessourcesSlugRoute
@@ -318,6 +325,7 @@ export interface FileRoutesByTo {
   '/blog/$': typeof BlogSplatRoute
   '/en/cgv': typeof EnCgvRoute
   '/metiers/$metier': typeof MetiersMetierRoute
+  '/outils/cout-tiers-payant': typeof OutilsCoutTiersPayantRoute
   '/outils/heures-de-decembre': typeof OutilsHeuresDeDecembreRoute
   '/outils/tri-des-marques': typeof OutilsTriDesMarquesRoute
   '/ressources/$slug': typeof RessourcesSlugRoute
@@ -361,6 +369,7 @@ export interface FileRoutesById {
   '/blog/$': typeof BlogSplatRoute
   '/en/cgv': typeof EnCgvRoute
   '/metiers/$metier': typeof MetiersMetierRoute
+  '/outils/cout-tiers-payant': typeof OutilsCoutTiersPayantRoute
   '/outils/heures-de-decembre': typeof OutilsHeuresDeDecembreRoute
   '/outils/tri-des-marques': typeof OutilsTriDesMarquesRoute
   '/ressources/$slug': typeof RessourcesSlugRoute
@@ -405,6 +414,7 @@ export interface FileRouteTypes {
     | '/blog/$'
     | '/en/cgv'
     | '/metiers/$metier'
+    | '/outils/cout-tiers-payant'
     | '/outils/heures-de-decembre'
     | '/outils/tri-des-marques'
     | '/ressources/$slug'
@@ -445,6 +455,7 @@ export interface FileRouteTypes {
     | '/blog/$'
     | '/en/cgv'
     | '/metiers/$metier'
+    | '/outils/cout-tiers-payant'
     | '/outils/heures-de-decembre'
     | '/outils/tri-des-marques'
     | '/ressources/$slug'
@@ -487,6 +498,7 @@ export interface FileRouteTypes {
     | '/blog/$'
     | '/en/cgv'
     | '/metiers/$metier'
+    | '/outils/cout-tiers-payant'
     | '/outils/heures-de-decembre'
     | '/outils/tri-des-marques'
     | '/ressources/$slug'
@@ -529,6 +541,7 @@ export interface RootRouteChildren {
   BlogSplatRoute: typeof BlogSplatRoute
   EnCgvRoute: typeof EnCgvRoute
   MetiersMetierRoute: typeof MetiersMetierRoute
+  OutilsCoutTiersPayantRoute: typeof OutilsCoutTiersPayantRoute
   OutilsHeuresDeDecembreRoute: typeof OutilsHeuresDeDecembreRoute
   OutilsTriDesMarquesRoute: typeof OutilsTriDesMarquesRoute
   WebinarIaMagasinRoute: typeof WebinarIaMagasinRoute
@@ -741,6 +754,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof OutilsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/outils/cout-tiers-payant': {
+      id: '/outils/cout-tiers-payant'
+      path: '/outils/cout-tiers-payant'
+      fullPath: '/outils/cout-tiers-payant'
+      preLoaderRoute: typeof OutilsCoutTiersPayantRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/outils/heures-de-decembre': {
       id: '/outils/heures-de-decembre'
       path: '/outils/heures-de-decembre'
@@ -883,6 +903,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogSplatRoute: BlogSplatRoute,
   EnCgvRoute: EnCgvRoute,
   MetiersMetierRoute: MetiersMetierRoute,
+  OutilsCoutTiersPayantRoute: OutilsCoutTiersPayantRoute,
   OutilsHeuresDeDecembreRoute: OutilsHeuresDeDecembreRoute,
   OutilsTriDesMarquesRoute: OutilsTriDesMarquesRoute,
   WebinarIaMagasinRoute: WebinarIaMagasinRoute,

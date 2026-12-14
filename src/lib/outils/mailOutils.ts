@@ -1,9 +1,13 @@
 import {
   dimanchesEnMots,
   euros,
+  heures,
   mois,
+  semainesEnMots,
+  type ResultatCout,
   type ResultatHeures,
   type ResultatTri,
+  type SaisieCout,
   type SaisieHeures,
 } from "./calculs.ts";
 
@@ -225,6 +229,61 @@ export function htmlHeures(c: CouleursMail, prenom: string, s: SaisieHeures, r: 
     `<ul style="margin:0 0 16px;padding-left:20px;font-size:15px;line-height:1.6">${TACHES_DECEMBRE.map((t) => `<li>${echapper(t)}</li>`).join("")}</ul>`,
     p(
       `${echapper(SUITE_HEURES)} Si vous voulez voir ce qu'ils peuvent reprendre avant Noël, <a href="${echapper(lienRdv("heures-de-decembre"))}" style="color:${c.lien}">prenez 15 minutes avec moi</a>.`,
+    ),
+    p(`Paul<br><span style="color:${c.secondaire}">Granit</span>`, "margin-bottom:0"),
+  ]);
+}
+
+/* ------------------------------------------------------------------ */
+/* Coût du tiers payant                                                */
+/* ------------------------------------------------------------------ */
+
+export const OBJET_COUT = "Votre calcul : le temps du tiers payant";
+
+/** Les phrases du résultat, communes au texte et au HTML. Aucun chiffre qui ne vienne de l'opticien. */
+function resumeCout(s: SaisieCout, r: ResultatCout) {
+  const lignes = [
+    `Avec ${Math.round(s.dossiersParMois).toLocaleString("fr-FR")} dossiers par mois à ${s.minutesParDossier} minutes chacun, le tiers payant prend ${heures(r.heuresParMois)} par mois, soit ${semainesEnMots(r.semainesParMois)} de travail d'une personne à temps plein.`,
+    `Sur un an : ${heures(r.heuresParAn)}.`,
+  ];
+  if (r.eurosParMois != null && r.eurosParAn != null)
+    lignes.push(
+      `Au coût horaire que vous avez indiqué (${euros(s.coutHoraire)}), cela représente ${euros(r.eurosParMois)} par mois, ${euros(r.eurosParAn)} par an.`,
+    );
+  return lignes;
+}
+
+const SUITE_COUT =
+  "Ce temps, nos agents le reprennent chez Granit : ils saisissent les prises en charge sur les portails, facturent, relancent les mutuelles, reprennent les rejets et pointent les virements, dans les logiciels que vous utilisez déjà.";
+
+export function texteCout(prenom: string, s: SaisieCout, r: ResultatCout) {
+  return [
+    bonjour(prenom),
+    "",
+    ...resumeCout(s, r).flatMap((l) => [l, ""]),
+    SUITE_COUT,
+    `Si vous voulez voir ce qu'ils peuvent reprendre chez vous, prenez 15 minutes avec moi : ${lienRdv("cout-tiers-payant")}`,
+    "",
+    `Refaire le calcul : ${SITE}/outils/cout-tiers-payant`,
+    "",
+    "Paul",
+    "Granit",
+  ].join("\n");
+}
+
+export function htmlCout(c: CouleursMail, prenom: string, s: SaisieCout, r: ResultatCout) {
+  return gabarit(c, [
+    p(echapper(bonjour(prenom))),
+    p(
+      resumeCout(s, r).map(echapper).join("<br><br>"),
+      `padding:14px 16px;background:${c.encadre};border-radius:12px`,
+    ),
+    p(
+      `${echapper(SUITE_COUT)} Si vous voulez voir ce qu'ils peuvent reprendre chez vous, <a href="${echapper(lienRdv("cout-tiers-payant"))}" style="color:${c.lien}">prenez 15 minutes avec moi</a>.`,
+    ),
+    p(
+      `<a href="${SITE}/outils/cout-tiers-payant" style="color:${c.lien}">Refaire le calcul</a>`,
+      `font-size:14px;color:${c.secondaire}`,
     ),
     p(`Paul<br><span style="color:${c.secondaire}">Granit</span>`, "margin-bottom:0"),
   ]);

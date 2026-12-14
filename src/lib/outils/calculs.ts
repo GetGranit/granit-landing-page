@@ -159,6 +159,67 @@ export function semainesAvantNoel(jour: Date): number {
 }
 
 /* ------------------------------------------------------------------ */
+/* Coût du tiers payant                                                */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Outil « coût du tiers payant » (/outils/cout-tiers-payant), relié au carrousel LinkedIn
+ * « Le calcul n° 1 ». Tout vient de l'opticien : ses dossiers, ses minutes, et, s'il le veut,
+ * ce que lui coûte une heure au comptoir. On ne suppose aucun salaire ni aucun taux horaire.
+ */
+export type SaisieCout = {
+  /** Dossiers en tiers payant par mois, tous magasins confondus. */
+  dossiersParMois: number;
+  /** Minutes passées par dossier, de la prise en charge au virement : l'estimation de l'opticien. */
+  minutesParDossier: number;
+  /** Ce que coûte une heure au comptoir, en euros. Facultatif : 0 = pas de résultat en euros. */
+  coutHoraire: number;
+};
+
+export type ResultatCout = {
+  heuresParMois: number;
+  heuresParAn: number;
+  /** Heures du mois traduites en semaines de travail d'une personne à temps plein. */
+  semainesParMois: number;
+  /** null quand l'opticien n'a pas donné de coût horaire. */
+  eurosParMois: number | null;
+  eurosParAn: number | null;
+};
+
+/** Une semaine à temps plein compte pour 35 heures (durée légale, affichée sur la page). */
+export const HEURES_PAR_SEMAINE = 35;
+
+export function compterCout(s: SaisieCout): ResultatCout {
+  const dossiers = Math.min(100_000, positif(s.dossiersParMois));
+  const minutes = Math.min(240, positif(s.minutesParDossier));
+  const heuresParMois = (dossiers * minutes) / 60;
+  const cout = Math.min(1_000, positif(s.coutHoraire));
+  return {
+    heuresParMois,
+    heuresParAn: heuresParMois * 12,
+    semainesParMois: heuresParMois / HEURES_PAR_SEMAINE,
+    eurosParMois: cout > 0 ? heuresParMois * cout : null,
+    eurosParAn: cout > 0 ? heuresParMois * 12 * cout : null,
+  };
+}
+
+/** 0.95 → « une semaine » ; 1.4 → « une semaine et demie » ; 0.3 → « un tiers de semaine ». */
+export function semainesEnMots(n: number): string {
+  if (n < 0.2) return "moins d’un quart de semaine";
+  if (n < 0.4) return "un quart de semaine";
+  if (n < 0.65) return "une demi-semaine";
+  if (n < 1.25) return "une semaine";
+  if (n < 1.75) return "une semaine et demie";
+  const arrondi = n < 10 ? Math.round(n * 2) / 2 : Math.round(n);
+  return `${String(arrondi).replace(".", ",")} semaines`;
+}
+
+/** 41.67 → « 42 h » (espace insécable). */
+export function heures(n: number): string {
+  return `${Math.round(n).toLocaleString("fr-FR")} h`;
+}
+
+/* ------------------------------------------------------------------ */
 /* Écriture des nombres, à la française                                */
 /* ------------------------------------------------------------------ */
 
