@@ -17,6 +17,9 @@ export const LIENS_COURTS = {
   "fb-0113": lien("facebook", "2027-01-13"),
   "li-0120": lien("linkedin", "2027-01-20"),
   "fb-0120": lien("facebook", "2027-01-20"),
+  // Carrousel « Le calcul n° 1 » : lien en commentaire vers le simulateur du coût du tiers payant.
+  "li-1216": lien("linkedin", "2026-12-16", "outils/cout-tiers-payant"),
+  "fb-1216": lien("facebook", "2026-12-16", "outils/cout-tiers-payant"),
 };
 
 /** Les règles Nitro : une redirection par code, servie par le CDN (aucune fonction appelée). */
