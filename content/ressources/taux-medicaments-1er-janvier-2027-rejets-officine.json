@@ -1,0 +1,202 @@
+{
+  "slug": "taux-medicaments-1er-janvier-2027-rejets-officine",
+  "id": "Y13",
+  "category": "guide-tiers-payant",
+  "categoryName": "Guide du tiers payant",
+  "type": "standard",
+  "plateforme": null,
+  "title": "1er janvier 2027 : le plan anti-rejet de l'officine face aux nouveaux taux de remboursement",
+  "seoTitle": "Pharmacie : taux remboursement médicaments 1er janvier 2027",
+  "primaryKeyword": "taux remboursement médicaments 1er janvier 2027 pharmacie",
+  "keywordCluster": [
+    "rejet montant erroné tiers payant pharmacie",
+    "changement taux remboursement médicaments officine",
+    "tiers payant complémentaire janvier 2027",
+    "rejets massifs tiers payant pharmacie",
+    "USPO tiers payant 1er janvier"
+  ],
+  "parentSlug": "tiers-payant-professionnels-de-sante",
+  "level": "Fille",
+  "author": null,
+  "reviewer": null,
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "checkedOn": null,
+  "wordCount": 2375,
+  "readTime": 10,
+  "metaDescription": "Si les taux de remboursement des médicaments changent au 1er janvier 2027, votre pharmacie peut éviter les rejets : le plan, avant et après le 2 janvier 2027.",
+  "contentHtml": "<p><strong>Si les taux de remboursement des médicaments changent au 1er janvier 2027, une facture de pharmacie calculée avec l'ancien taux peut revenir en rejet. Le motif : montant erroné sur la part complémentaire.</strong> Le plan tient en trois temps. Avant la bascule, faites confirmer le paramétrage du LGO (logiciel de gestion d'officine). Dès le 2 janvier 2027, lisez les retours. Puis triez et relancez les rejets par motif, pas un par un.</p><p>Vous ne trouverez ici aucun nouveau taux, et c'est voulu. Selon <a href=\"https://www.lemoniteurdespharmacies.fr/business/economie/strategie-et-gestion/tiers-payant-les-pharmaciens-menaces-par-des-rejets-massifs-de-factures-dans-quelques-jours\">Le Moniteur des pharmacies</a>, l'USPO (Union des syndicats de pharmaciens d'officine) craignait des rejets massifs de factures en tiers payant. À la parution de cet article, les textes fixant les nouveaux taux n'étaient pas parus au Journal officiel. Ce risque est une crainte exprimée par le syndicat, pas un constat. Il se prépare quand même, parce que sa cause est connue : un écart de calcul entre votre logiciel, la caisse et la complémentaire.</p><div class=\"key-takeaways\"><strong>L'essentiel</strong><ul><li>Un changement de taux de la part obligatoire (AMO, assurance maladie obligatoire) déplace la part complémentaire (AMC, assurance maladie complémentaire). Si les deux calculs ne concordent plus, la complémentaire peut rejeter pour montant erroné.</li><li>Selon l'organisme, un seul montant faux peut bloquer toute la facture, y compris les lignes qui n'ont pas changé.</li><li>Avant le 31 décembre 2026, demandez à votre éditeur la version du LGO qui portera les nouveaux taux et sa date d'installation. Demandez aussi la date retenue pour appliquer le taux.</li><li>Dès le 2 janvier 2027, lisez chaque jour les ARL et les retours, et isolez les rejets pour montant erroné.</li><li>Corrigez la cause avant de renvoyer : la même facture renvoyée produit le même rejet.</li></ul></div><h2 id=\"ce-qui-change-1er-janvier-2027\">Que change le 1er janvier 2027 pour les taux en officine ?</h2><p><strong>Le détail n'est pas encore fixé. Les nouveaux taux et la liste des médicaments concernés dépendent de textes qui n'étaient pas parus lors de l'alerte syndicale.</strong> Une modification des taux de certaines catégories de médicaments est évoquée pour le 1er janvier 2027. Tant que le Journal officiel n'a pas parlé, aucun chiffre n'est sûr, et aucun ne doit être saisi à la main dans un logiciel.</p><p>Le <a href=\"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581\">décret n° 2026-809</a> porte sur la participation de l'assuré en 2027. Il ne vous donne pas, à lui seul, un taux à appliquer médicament par médicament. Ce sont les textes d'application, puis la mise à jour de la base médicaments de votre LGO, qui feront foi au comptoir.</p><p>La mécanique, elle, est connue. Le taux AMO fixe la part prise en charge par la caisse. Le reste, le ticket modérateur, est la part que la complémentaire couvre en tiers payant, selon le contrat de l'assuré. Si le taux AMO baisse sur une ligne, le ticket modérateur de cette ligne augmente. La part que la complémentaire prend en charge dépend alors du contrat. Pour ce que cela change dans le calcul de cette part, voir notre point sur le <a href=\"/ressources/ticket-moderateur-2027-tiers-payant\">ticket modérateur 2027</a>.</p><h3>Ce que vous pouvez faire sans attendre le Journal officiel</h3><ul><li>Repérer les médicaments que vous délivrez le plus souvent en tiers payant avec une part complémentaire.</li><li>Lister vos principaux organismes complémentaires et opérateurs de tiers payant, ceux qui pèsent le plus dans vos créances.</li><li>Désigner qui, dans l'équipe, lit les retours les premiers jours de janvier 2027, et à quelle heure.</li><li>Prendre rendez-vous avec votre éditeur pour la mise à jour de fin décembre 2026.</li></ul><h2 id=\"pourquoi-rejets-changement-taux\">Pourquoi un changement de taux crée-t-il des rejets ?</h2><p><strong>Un changement de taux crée des rejets quand les acteurs qui calculent la même facture n'appliquent pas le même taux au même moment.</strong> Pour une ordonnance en tiers payant sur les deux parts, trois calculs se croisent. Celui du LGO, celui de la caisse d'assurance maladie, et celui de la complémentaire ou de son opérateur de tiers payant.</p><div class=\"tbl\"><table><tr><th>Acteur</th><th>Ce qu'il calcule</th><th>Ce qui peut déraper à la bascule</th></tr><tr><td>LGO</td><td>La part AMO et la part AMC de chaque ligne, à partir de sa base médicaments</td><td>Base pas à jour, ou mise à jour installée après le 1er janvier 2027</td></tr><tr><td>Caisse (AMO)</td><td>Sa propre part, avec le taux en vigueur à la date retenue</td><td>Écart avec le montant facturé, signalé dans le retour</td></tr><tr><td>Complémentaire (AMC)</td><td>Sa part, à partir de la base de remboursement et de la part AMO</td><td>Contrôle de cohérence qui échoue : rejet pour montant erroné</td></tr></table></div><p>Le rejet pour montant erroné en tiers payant de pharmacie ne dit pas que la complémentaire refuse de payer. Il dit que le montant demandé ne correspond pas à celui qu'elle attend. Le dossier est valide, le calcul ne l'est pas. Quand la cause est un paramétrage, la même correction peut servir pour toute une série de factures.</p><p>C'est aussi ce qui rend la date sensible. Tout ce qui est délivré à partir du 1er janvier 2027 doit partir avec les nouveaux taux. Mais une partie des délivrances de fin décembre est télétransmise début janvier. Pour ces factures à cheval, la date retenue par le logiciel décide du taux appliqué.</p><div class=\"callout callout--warn\"><p><strong>Le piège :</strong> les ordonnances délivrées le 30 ou le 31 décembre 2026 et télétransmises début janvier 2027. Demandez à votre éditeur quelle date le LGO retient pour appliquer le taux : celle de la délivrance ou celle de la facturation. La réponse décide si ces factures partent juste.</p></div><p>Le risque vient d'un décalage : des complémentaires et des logiciels qui ne basculent pas au même rythme. Si les outils ne sont pas à jour le même jour, des rejets peuvent arriver en série. Ils touchent alors les mêmes médicaments et les mêmes organismes. C'est ce point commun qui permet de les traiter vite.</p><h2 id=\"montant-errone-toute-la-facture\">Pourquoi un montant erroné peut-il bloquer toute la facture ?</h2><p><strong>Un montant erroné peut bloquer toute la facture : certains organismes complémentaires contrôlent la demande de paiement dans son ensemble. Si une ligne ne passe pas, c'est la demande entière qui revient.</strong> Les règles varient d'un organisme à l'autre. Les pages consultées ne précisent pas à quel niveau chaque complémentaire contrôle la demande.</p><p>Concrètement, une ordonnance de cinq lignes dont une seule a changé de taux peut laisser impayée la part complémentaire des cinq. Le patient est reparti avec ses médicaments, la part AMO a pu être réglée normalement, et toute la part AMC reste en attente. Pour un médicament très délivré, le même écart peut se répéter sur chaque ordonnance jusqu'à la correction.</p><p>Ce que vous voyez dans le LGO, c'est un retour avec un motif lié au montant. Le libellé exact dépend de l'organisme et de votre logiciel. Gardez-le tel qu'il apparaît : c'est lui qui dit quoi corriger, et c'est lui que l'éditeur ou la complémentaire vous demanderont.</p><p>L'effet sur la trésorerie est direct. Une facture rejetée qui n'est ni corrigée ni renvoyée reste dans vos créances, vieillit, puis rejoint la <a href=\"/ressources/officine-balance-agee-tiers-payant\">balance âgée de tiers payant</a>. Plus le tri attend, plus la reconstitution du dossier coûte cher.</p><h3>Rejet total, rejet de ligne ou paiement minoré : les distinguer</h3><ul><li><strong>Rejet de la facture entière :</strong> aucune part AMC payée, toutes les lignes reviennent.</li><li><strong>Rejet d'une ligne :</strong> paiement partiel, la ligne en écart revient seule.</li><li><strong>Paiement minoré sans rejet :</strong> la complémentaire paie, mais moins que la part attendue ; l'écart ne se voit qu'au rapprochement.</li><li><strong>Rejet côté AMO :</strong> retour de la caisse, à traiter avant la part complémentaire, puisque celle-ci se calcule à partir de la part obligatoire.</li></ul><h2 id=\"verifier-editeur-lgo\">Que vérifier avec l'éditeur du LGO avant janvier ?</h2><p><strong>Avant le 31 décembre 2026, faites confirmer par votre éditeur la version du LGO qui portera les nouveaux taux et sa date d'installation. Faites aussi confirmer la règle de date appliquée aux factures à cheval sur les deux années.</strong> Le reste découle de ces trois réponses.</p><ol class=\"steps\"><li><strong>Version et date de mise à jour.</strong> Demandez le numéro de version et le jour d'installation prévu. Une mise à jour installée le 3 janvier 2027 laisse deux jours de délivrances calculées à l'ancien taux.</li><li><strong>Origine des taux.</strong> Demandez quelle base médicaments le LGO utilise et quand elle sera mise à jour une fois les textes parus.</li><li><strong>Règle de date.</strong> Délivrance ou facturation : faites-vous dire noir sur blanc la date que retient le logiciel pour appliquer le taux.</li><li><strong>Paramètres par organisme.</strong> Si votre LGO gère des conventions ou des tables propres à certaines complémentaires, demandez si elles seront revues en même temps.</li><li><strong>Affichage des rejets.</strong> Vérifiez que vous pourrez filtrer les retours par motif et par organisme, pour isoler le montant erroné en quelques clics.</li><li><strong>Assistance des premiers jours.</strong> Le 2 janvier 2027 tombe un samedi : demandez si l'assistance est ouverte ce jour-là ou seulement le lundi 4 janvier 2027. Notez la personne à joindre si une série de rejets apparaît.</li></ol><p>Janvier cumule d'autres sources de rejets, sans rapport avec les taux. Les patients changent de contrat : avant de lancer le tiers payant, reprenez <a href=\"/ressources/patient-change-mutuelle-janvier-verifier-droits\">les 5 vérifications pour un patient qui change de mutuelle</a>. Depuis juin 2025, la carte Vitale est exigée pour le tiers payant, comme le rappellent les <a href=\"https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation\">modalités et règles de facturation sur ameli.fr</a>. Des exceptions existent : AME, nourrissons de moins de 3 mois, résidents d'EHPAD, demandeurs d'asile. Séparer ces motifs des rejets de montant évite de chercher la mauvaise cause.</p><p>Si vous avez déjà suivi <a href=\"/ressources/medicaments-radies-2-decembre-rejets-tiers-payant-officine\">la checklist anti-rejet des médicaments radiés</a> en décembre 2026, la méthode est la même. Une date d'effet, un paramétrage à confirmer, des retours à lire dès le premier jour.</p><div class=\"callout callout--tip\"><p><strong>Le bon réflexe :</strong> sur les premières délivrances du 2 janvier 2027, contrôlez à l'écran la répartition entre part AMO et part AMC d'un médicament concerné. Faites-le avant de valider la série. Un écart repéré le matin se corrige avant de toucher les factures suivantes.</p></div><h2 id=\"suspendre-tiers-payant-complementaire\">Faut-il suspendre le tiers payant complémentaire ?</h2><p><strong>Suspendre le tiers payant complémentaire n'est pas la première mesure à prendre. C'est une décision du titulaire, à peser face à la patientèle et à vos engagements avec les complémentaires.</strong> Elle protège vos créances, mais elle reporte l'avance des frais sur le patient et crée des tensions au comptoir.</p><p>Avant toute décision, relisez les conventions de tiers payant signées avec vos organismes complémentaires ou leurs opérateurs : ce sont elles qui fixent vos engagements. La part obligatoire suit, elle, ses propres règles, décrites par l'Assurance maladie. Une suspension mal annoncée peut coûter plus cher en relation avec les patients que les rejets qu'elle évite.</p><p>Entre tout maintenir et tout suspendre, il existe des mesures plus ciblées :</p><ul><li>Maintenir le tiers payant et renforcer la lecture des retours les deux premières semaines.</li><li>Retenir brièvement l'envoi des factures concernées le temps que la mise à jour soit installée, en restant dans le délai légal de transmission.</li><li>Prévenir l'équipe du comptoir pour qu'elle sache répondre si un patient pose une question sur sa part complémentaire.</li><li>Réserver la suspension à un organisme précis qui rejetterait en série sans proposer de solution.</li></ul><p>Le délai légal compte. L'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783\">article R161-47 du code de la sécurité sociale</a> fixe la règle en dispense d'avance de frais. La feuille de soins électronique (FSE) est alors transmise dans un délai de 3 jours ouvrés. Retenir un lot le temps d'une mise à jour reste possible, à condition de rester dans ces 3 jours ouvrés.</p><h2 id=\"reperer-rejets-2-janvier\">Comment repérer les rejets dès le 2 janvier 2027 ?</h2><p><strong>On repère ces rejets en lisant chaque jour, dès le 2 janvier 2027, les accusés de réception et les retours de paiement. Puis on isole le motif montant erroné.</strong> Le premier jour ouvré, le lundi 4 janvier 2027, décide de la suite : une série repérée tôt se corrige en une fois.</p><p>Après chaque télétransmission d'un lot de FSE, la caisse renvoie un ARL (accusé de réception logique). Un ARL négatif signifie que le lot n'a pas été accepté et qu'il faut réémettre les factures. C'est ce qu'explique la page <a href=\"https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi\">télétransmission des FSE, mode d'emploi</a> d'ameli.fr. Le <a href=\"https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000047790267\">texte de référence sur l'ARL en pharmacie</a> encadre ce mécanisme. Viennent ensuite les retours NOEMIE (les fichiers de retour de l'Assurance maladie sur les paiements et les rejets) et les retours des complémentaires.</p><p>Conservez tout. L'article R161-47 impose de garder les FSE et les ARL 90 jours au moins. En cas de contestation sur un montant, ce sont eux qui prouvent ce qui a été envoyé et quand.</p><h3>La routine des premiers jours</h3><ol class=\"steps\"><li><strong>Lire les ARL du jour.</strong> Un lot absent ou refusé se traite avant tout le reste.</li><li><strong>Ouvrir les retours.</strong> Retours NOEMIE pour la part obligatoire, retours des complémentaires pour la part AMC.</li><li><strong>Trier par motif.</strong> Isoler les rejets pour montant erroné des autres motifs : droits, bénéficiaire, carte.</li><li><strong>Chercher le point commun.</strong> Même médicament, même organisme, même jour : un motif qui se répète vient d'un paramétrage, pas d'une erreur de saisie.</li><li><strong>Corriger la cause avant de renvoyer.</strong> Mise à jour du LGO, correction des montants, puis nouvel envoi.</li><li><strong>Noter la date du nouvel envoi.</strong> C'est elle qui vous dira quand relancer si le paiement ne vient pas.</li></ol><div data-figure=\"routine-retours-janvier\"></div><p>Une fois les rejets triés, reste à vérifier que les paiements arrivent vraiment. La méthode pour <a href=\"/ressources/rapprochement-noemie\">rapprocher flux NOEMIE et virements bancaires chaque matin</a> s'applique telle quelle en janvier. Elle fait apparaître les paiements minorés qu'aucun rejet ne signale.</p><h2 id=\"relancer-escalader-rejets\">Qui prévenir quand les rejets s'accumulent ?</h2><p><strong>Rejets en série sur un même médicament ou un même organisme ? Appelez d'abord votre éditeur. Ensuite, la complémentaire ou son opérateur de tiers payant.</strong> L'ordre compte : si le calcul vient du LGO, relancer la complémentaire ne sert à rien.</p><ul><li><strong>L'éditeur du LGO :</strong> si le taux appliqué par le logiciel est en cause ou si la mise à jour n'est pas passée.</li><li><strong>La complémentaire ou son opérateur :</strong> si votre LGO est à jour et que l'organisme applique encore un autre taux.</li><li><strong>La caisse d'assurance maladie :</strong> pour un rejet de la part obligatoire, à régler avant la part AMC.</li><li><strong>Votre syndicat :</strong> pour faire remonter un problème qui touche toute la profession.</li></ul><p>Pour chaque échange, gardez les mêmes pièces : le retour avec le libellé exact du motif et la facture concernée. Ajoutez la date d'installation de la mise à jour du LGO et la trace de vos échanges avec l'éditeur. Un dossier complet raccourcit chaque appel et vous évite de tout réexpliquer à chaque interlocuteur.</p><p>Le 1er janvier 2027 n'est qu'une date d'effet parmi d'autres. La même discipline vaut à chaque changement de règle. Confirmer le paramétrage avant, lire les retours le premier jour, trier par motif, corriger la cause avant de renvoyer. Gardez le motif exact affiché dans le retour : c'est lui qui dit quoi corriger.</p>",
+  "tocItems": [
+    {
+      "id": "ce-qui-change-1er-janvier-2027",
+      "label": "Ce qui change au 1er janvier 2027"
+    },
+    {
+      "id": "pourquoi-rejets-changement-taux",
+      "label": "Pourquoi un changement de taux crée des rejets"
+    },
+    {
+      "id": "montant-errone-toute-la-facture",
+      "label": "Montant erroné : toute la facture bloquée"
+    },
+    {
+      "id": "verifier-editeur-lgo",
+      "label": "Les vérifications avec l'éditeur du LGO"
+    },
+    {
+      "id": "suspendre-tiers-payant-complementaire",
+      "label": "Suspendre le tiers payant complémentaire ?"
+    },
+    {
+      "id": "reperer-rejets-2-janvier",
+      "label": "Repérer les rejets dès le 2 janvier 2027"
+    },
+    {
+      "id": "relancer-escalader-rejets",
+      "label": "Qui prévenir quand les rejets s'accumulent"
+    }
+  ],
+  "faqItems": [
+    {
+      "question": "Quels médicaments changent de taux de remboursement au 1er janvier 2027 ?",
+      "answer": "Lors de l'alerte de l'USPO rapportée par Le Moniteur des pharmacies, les nouveaux taux n'étaient pas parus au Journal officiel. La liste des médicaments concernés non plus. Aucun taux ne doit donc être saisi à la main dans le logiciel. Ce sont les textes officiels, puis la mise à jour de la base médicaments du LGO, qui feront foi au comptoir."
+    },
+    {
+      "question": "Pourquoi un rejet pour montant erroné peut-il toucher toute la facture ?",
+      "answer": "Certains organismes complémentaires contrôlent la demande de paiement dans son ensemble. Si le montant d'une ligne ne correspond pas à leur calcul, toute la demande revient. Une seule ligne calculée avec un ancien taux peut alors laisser impayée toute la part complémentaire de l'ordonnance. Les règles varient selon l'organisme."
+    },
+    {
+      "question": "Comment repérer et relancer ces rejets dès le 2 janvier 2027 ?",
+      "answer": "Lisez chaque jour les ARL, les retours NOEMIE et les retours des complémentaires, puis triez les rejets par motif pour isoler le montant erroné. Cherchez le point commun (même médicament, même organisme) : un motif répété vient d'un paramétrage. Corrigez la cause avant de renvoyer, sinon la même facture revient avec le même rejet."
+    },
+    {
+      "question": "Faut-il suspendre le tiers payant complémentaire le temps de la mise à jour ?",
+      "answer": "Ce n'est pas la première mesure : c'est une décision du titulaire, qui reporte l'avance des frais sur le patient. Des mesures plus ciblées existent, comme renforcer la lecture des retours ou retenir brièvement un lot. Ce lot doit partir dans le délai de 3 jours ouvrés prévu pour transmettre une FSE en dispense d'avance de frais. Relisez aussi les conventions signées avec vos complémentaires avant de décider."
+    },
+    {
+      "question": "Que vérifier auprès de son éditeur de logiciel avant le 1er janvier 2027 ?",
+      "answer": "Demandez la version du LGO qui portera les nouveaux taux et son jour d'installation. Faites-vous confirmer la date retenue pour appliquer le taux, délivrance ou facturation, pour les ordonnances de fin décembre télétransmises en janvier. Vérifiez enfin que vous pourrez filtrer les rejets par motif et notez le contact d'assistance des premiers jours de janvier."
+    }
+  ],
+  "sources": [
+    {
+      "label": "lemoniteurdespharmacies.fr · Tiers payant : les pharmaciens menacés par des rejets massifs de factures",
+      "url": "https://www.lemoniteurdespharmacies.fr/business/economie/strategie-et-gestion/tiers-payant-les-pharmaciens-menaces-par-des-rejets-massifs-de-factures-dans-quelques-jours"
+    },
+    {
+      "label": "legifrance.gouv.fr · Décret n° 2026-809",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581"
+    },
+    {
+      "label": "ameli.fr · Tiers payant : modalités et règles de facturation (pharmacien)",
+      "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation"
+    },
+    {
+      "label": "legifrance.gouv.fr · Code de la sécurité sociale, article R161-47",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783"
+    },
+    {
+      "label": "ameli.fr · Télétransmission des FSE : mode d'emploi",
+      "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi"
+    },
+    {
+      "label": "legifrance.gouv.fr · Texte de référence sur l'ARL",
+      "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000047790267"
+    }
+  ],
+  "figures": [
+    {
+      "id": "routine-retours-janvier",
+      "type": "etapes",
+      "titre": "La routine des retours en janvier",
+      "legende": "Le tri par motif sépare un paramétrage faux d'un rejet isolé : c'est l'étape à ne pas sauter.",
+      "colonnes": [],
+      "elements": [
+        {
+          "label": "Lire les ARL",
+          "detail": "Un lot absent ou refusé passe avant tout",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Ouvrir les retours",
+          "detail": "NOEMIE pour l'AMO, complémentaires pour l'AMC",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Trier par motif",
+          "detail": "Isoler le montant erroné des autres motifs",
+          "valeurs": [],
+          "focus": true
+        },
+        {
+          "label": "Trouver la cause",
+          "detail": "Même médicament, même organisme, même jour",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Corriger puis renvoyer",
+          "detail": "Mise à jour du LGO avant le nouvel envoi",
+          "valeurs": [],
+          "focus": false
+        }
+      ]
+    }
+  ],
+  "internalLinks": [
+    {
+      "id": "Y13b",
+      "slug": "medicaments-radies-2-decembre-rejets-tiers-payant-officine",
+      "anchor": "la checklist anti-rejet des médicaments radiés",
+      "type": "sœur"
+    },
+    {
+      "id": "Y13c",
+      "slug": "rejet-tiers-payant",
+      "anchor": "rejet de tiers payant",
+      "type": "transverse"
+    },
+    {
+      "id": "Y13d",
+      "slug": "ticket-moderateur-2027-tiers-payant",
+      "anchor": "ticket modérateur 2027",
+      "type": "transverse"
+    }
+  ],
+  "liensEntrants": [],
+  "remplace": [],
+  "verticales": [
+    "pharmacie"
+  ],
+  "encart": {
+    "titre": "Vos rejets et vos prises en charge, repris pour vous",
+    "fin": "Les rejets et les demandes de prise en charge de l'officine, Granit peut s'en occuper.",
+    "texteFin": "Votre équipe garde le comptoir. Granit peut reprendre vos rejets, envoyer vos demandes de prise en charge et suivre les réponses.",
+    "etapes": [
+      "Vous nous montrez vos rejets et votre balance âgée",
+      "On regarde ensemble ce qui peut être repris",
+      "Vous décidez de ce que Granit prend en charge"
+    ],
+    "rassure": "Démo de 20 min · sans engagement"
+  },
+  "moteur": {
+    "model": "claude-opus-5-5",
+    "genereLe": "2026-12-15T02:12:04.170Z",
+    "avertissements": [
+      "aucune citation (facultative)",
+      "source non vérifiable (403) : https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000047790267",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783",
+      "source non vérifiable (403) : https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581"
+    ],
+    "relecture": {
+      "verdict": "humain",
+      "tours": 2,
+      "model": "claude-opus-5-5",
+      "le": "2026-12-15T02:19:02.613Z"
+    }
+  }
+}
