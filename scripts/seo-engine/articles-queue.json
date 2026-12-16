@@ -3929,7 +3929,7 @@
       "rapprochement bancaire tiers payant"
     ],
     "searchVolume": 0,
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Pilier global",
     "parentSlug": null,
@@ -4064,7 +4064,8 @@
       "cliniques"
     ],
     "auteur": "laura",
-    "unsplashQuery": "healthcare administration desk"
+    "unsplashQuery": "healthcare administration desk",
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "C0",

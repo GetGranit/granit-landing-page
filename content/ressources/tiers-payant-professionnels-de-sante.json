@@ -1,0 +1,252 @@
+{
+  "slug": "tiers-payant-professionnels-de-sante",
+  "id": "T0",
+  "category": "guide-tiers-payant",
+  "categoryName": "Guide du tiers payant",
+  "type": "standard",
+  "plateforme": null,
+  "title": "Tiers payant des professionnels de santé : du devis au rapprochement bancaire",
+  "seoTitle": "Tiers payant professionnel de santé : du devis au virement",
+  "primaryKeyword": "tiers payant professionnel de santé",
+  "keywordCluster": [
+    "tiers payant professionnel de santé",
+    "gestion tiers payant",
+    "tiers payant intégral",
+    "part AMO part AMC",
+    "tiers payant complémentaire",
+    "demande de prise en charge",
+    "retour noemie",
+    "rapprochement bancaire tiers payant"
+  ],
+  "parentSlug": null,
+  "level": "Pilier global",
+  "author": null,
+  "reviewer": null,
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "checkedOn": null,
+  "wordCount": 2547,
+  "readTime": 11,
+  "metaDescription": "Le tiers payant d'un professionnel de santé, étape par étape : qui paie quoi entre AMO et AMC, d'où viennent les rejets et comment retrouver chaque virement.",
+  "contentHtml": "<p><strong>Le tiers payant suit le même circuit dans toutes les structures de santé : droits, prise en charge si besoin, facture, retour, virement, rapprochement bancaire.</strong> Un dossier n'est pas terminé quand la facture part. Il l'est quand le virement qui la paie est pointé. La règle vaut pour tout tiers payant professionnel de santé : optique, audio, dentaire, centre de santé, officine, clinique ou laboratoire.</p><div class=\"key-takeaways\"><strong>L'essentiel</strong><ul><li>Le tiers payant dispense le patient d'avancer les frais. La structure est payée directement par l'AMO (assurance maladie obligatoire) et, en tiers payant intégral, par l'AMC (assurance maladie complémentaire, la mutuelle).</li><li>Deux parts, deux flux, deux paiements : la feuille de soins électronique (FSE) vers la caisse, la part complémentaire vers la mutuelle ou sa plateforme. Chacune peut être rejetée sans l'autre.</li><li>En dispense d'avance de frais, la FSE doit partir sous 8 jours ouvrés (article R161-47 du Code de la sécurité sociale).</li><li>Les obligations varient selon le métier. Tiers payant sur la part AMO en centre de santé, carte Vitale exigée en audio et en officine, examen bucco-dentaire en tiers payant intégral.</li><li>À faire aujourd'hui : sortez la liste des factures envoyées sans virement rapproché, la plus ancienne en tête.</li></ul></div><h2 id=\"definition\">Qu'est-ce que le tiers payant d'un professionnel de santé ?</h2><p>Le tiers payant est la dispense d'avance de frais : le patient ne règle pas la part prise en charge. Le professionnel ou l'établissement se fait payer directement par les organismes. Comme le rappelle <a href=\"https://www.service-public.fr/particuliers/vosdroits/F167\">service-public.fr</a>, il peut porter sur la part de l'Assurance maladie seule, ou aussi sur celle de la complémentaire.</p><p>On parle de tiers payant partiel quand seule la part AMO est dispensée d'avance, et de tiers payant intégral quand la part AMC l'est aussi. Le patient ne paie alors que son reste à charge, parfois rien. Pour la structure, le mot qui compte est créance. Chaque acte fait en tiers payant est une somme due par un organisme, à obtenir puis à vérifier.</p><p>Le circuit tient en six étapes, quel que soit le métier. Les noms changent d'un terrain à l'autre, la logique reste la même.</p><div data-figure=\"circuit-dossier\"></div><p>Ce qui change d'un métier à l'autre, c'est l'objet facturé et le point de vigilance :</p><div class=\"tbl\"><table><tr><th>Métier</th><th>Ce qui part en tiers payant</th><th>Point de vigilance</th></tr><tr><td>Optique et audio</td><td>Un équipement sur devis, avec une prise en charge de la mutuelle si besoin</td><td>En audio, la facture suit la période d'essai de l'appareil</td></tr><tr><td>Dentaire</td><td>Soins, prothèses et orthodontie, sur devis pour les actes coûteux</td><td>Prothèse et semestres d'orthodontie se suivent dossier par dossier</td></tr><tr><td>Centre de santé</td><td>Consultations et actes, dont l'ophtalmologie et l'orthoptie</td><td>Tiers payant obligatoire sur la part AMO</td></tr><tr><td>Officine</td><td>Délivrances sur ordonnance, envoyées par lots de FSE</td><td>Rejets et retours à reprendre lot par lot</td></tr><tr><td>Clinique et laboratoire</td><td>Séjours après demande de prise en charge hospitalière ; actes de biologie</td><td>Facturation au séjour d'un côté, retours NOEMIE à lettrer de l'autre</td></tr></table></div><h2 id=\"part-amo-part-amc\">Qui paie quoi entre l'AMO et l'AMC ?</h2><p>L'AMO paie la part obligatoire, calculée sur la base de remboursement de l'acte ou du produit. L'AMC paie la part complémentaire prévue au contrat de l'assuré. Ce qui reste, le reste à charge, est réglé par le patient.</p><p>La part que l'AMO ne prend pas en charge s'appelle le ticket modérateur. La mutuelle le couvre en tout ou partie selon le contrat, et peut aller au-delà jusqu'à ses plafonds de garantie. Conséquence pratique : sur un même dossier, la part AMO et la part AMC sont deux créances distinctes. Elles sont payées par deux organismes, à deux dates, avec deux motifs de rejet possibles.</p><p>L'équilibre entre les deux parts n'est pas le même selon le métier :</p><ul><li><strong>Optique, audio et prothèse dentaire :</strong> la part AMC peut porter le montant le plus élevé du dossier, d'où le poids de la demande de prise en charge.</li><li><strong>Centre de santé :</strong> la part AMO est toujours en tiers payant ; la part AMC dépend des complémentaires avec lesquelles le centre pratique le tiers payant.</li><li><strong>Officine :</strong> les deux parts se calculent sur chaque ordonnance, et un rejet peut ne viser qu'une partie de la facture.</li><li><strong>Clinique :</strong> le forfait journalier est fixé à 23 € depuis le 1er mars 2026, et dû aussi le jour de la sortie selon <a href=\"https://www.ameli.fr/assure/remboursements/reste-charge/forfait-hospitalier\">ameli.fr</a>. Il fait partie du reste à charge de l'assuré, que sa complémentaire peut couvrir selon son contrat.</li><li><strong>Laboratoire :</strong> la même répartition s'applique, mais sur un grand nombre de petits montants, ce qui rend le lettrage plus lourd que le calcul.</li></ul><h2 id=\"obligation-par-metier\">Le tiers payant est-il obligatoire dans votre métier ?</h2><p>Il n'existe pas une règle unique : chaque métier a ses propres textes. Voici ce que les textes officiels permettent d'affirmer aujourd'hui.</p><ul><li><strong>Centres de santé :</strong> depuis le 21 mai 2023, l'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567936\">article L6323-1-7 du Code de la santé publique</a> impose le tiers payant sur la part AMO. Il interdit aussi les dépassements d'honoraires.</li><li><strong>Audioprothésistes :</strong> depuis le 1er janvier 2025, la carte Vitale est exigée pour pratiquer le tiers payant. C'est l'effet de l'<a href=\"https://www.ameli.fr/professionnel-de-la-lpplatm/textes-reference/conventions-nationales-avenants/la-convention-des-audioprothesistes-et-ses-avenants/avenant-1-la-convention-des-audioprothesistes-lutte-contre-la-fraude\">avenant 1 à la convention des audioprothésistes</a>, signé le 4 novembre 2024.</li><li><strong>Officines :</strong> selon la <a href=\"https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation\">page ameli.fr des pharmaciens</a>, la carte Vitale est exigée pour le tiers payant depuis juin 2025. Des exceptions existent : AME, nourrissons de moins de 3 mois, résidents d'EHPAD, demandeurs d'asile.</li><li><strong>Dentaire :</strong> l'examen bucco-dentaire de prévention (EBD) est en tiers payant intégral, AMO et AMC, depuis le 1er avril 2025. Le cabinet adhère à Inter-AMC, puis attend 5 jours avant ses premières demandes de remboursement, comme l'explique <a href=\"https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/pratique-tiers-payant/tiers-payant-examen-bucco-dentaire-soins\">ameli.fr pour les chirurgiens-dentistes</a>.</li></ul><p>Pour la part complémentaire, le tiers payant repose en général sur une adhésion ou un conventionnement : Inter-AMC, plateformes de tiers payant, accords propres à certaines mutuelles. En optique, il passe surtout par les plateformes des mutuelles, comme le détaille notre guide du <a href=\"/ressources/tiers-payant-opticien\">tiers payant opticien</a>.</p><h2 id=\"demande-de-prise-en-charge\">Comment se passe une demande de prise en charge ?</h2><p>La demande de prise en charge (PEC) est la question posée à la mutuelle avant l'acte. Quel montant prenez-vous en charge, pour ce patient, sur ce devis ? La réponse de la complémentaire dit ce qu'elle paiera. C'est elle, pas le devis, qui fixe le montant à facturer en tiers payant.</p><p>Chaque métier la pratique à sa façon :</p><ul><li><strong>Optique et audio :</strong> la demande se fait sur le portail de la plateforme qui gère le tiers payant de la mutuelle. Elle part avec le devis normalisé et la carte de tiers payant du client. La réponse prend la forme d'un statut : accord, accord sous réserve de pièces, en instance ou refus.</li><li><strong>Dentaire :</strong> la demande accompagne surtout la prothèse et l'orthodontie, sur la base du devis et du plan de traitement.</li><li><strong>Clinique :</strong> la demande de prise en charge hospitalière part avant le séjour ; la réponse dit ce que la complémentaire prendra en charge pour ce séjour.</li><li><strong>Centre de santé et officine :</strong> la plupart des actes et des délivrances partent sans demande préalable ; tout se joue sur la lecture des droits au moment de l'acte.</li></ul><ol class=\"steps\"><li><strong>Vérifier les droits AMO et AMC.</strong> Carte Vitale ou attestation, carte de tiers payant de la mutuelle, dates de validité, bénéficiaire concerné.</li><li><strong>Envoyer la demande avec les bonnes pièces.</strong> Devis, ordonnance ou plan de traitement selon le métier.</li><li><strong>Lire la réponse.</strong> Un accord sous réserve ou une demande en instance n'est pas un accord : il manque quelque chose.</li><li><strong>Garder la réponse dans le dossier.</strong> C'est la preuve à produire si le paiement ne correspond pas.</li><li><strong>Facturer ce qui a été accordé.</strong> Même acte, même montant, même bénéficiaire.</li></ol><div class=\"callout callout--tip\"><p><strong>Le bon réflexe :</strong> si l'acte réalisé diffère du devis accepté, refaites la demande avant de facturer. Une facture qui ne correspond plus à l'accord s'expose au rejet.</p></div><h2 id=\"facturation-fse-dre\">Comment la facture part-elle vers l'AMO et l'AMC ?</h2><p>La part AMO part en feuille de soins électronique (FSE), produite par le logiciel avec la carte Vitale et transmise à la caisse par SESAM-Vitale. La part AMC part par une demande de remboursement électronique (DRE), qui transmet la part mutuelle à l'organisme complémentaire. Elle peut aussi passer par la facturation sur le portail de sa plateforme.</p><p>Le délai d'envoi est encadré. L'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783\">article R161-47 du Code de la sécurité sociale</a> fixe la transmission de la FSE sous 8 jours ouvrés quand le patient est dispensé d'avance de frais. Un envoi tardif retarde d'autant la trésorerie. Le même article prévoit de conserver les FSE et leurs accusés de réception pendant 90 jours au moins.</p><p>En officine, la caisse renvoie après l'envoi un accusé de réception logique (ARL). Il confirme que le lot a été reçu et lu. Un ARL négatif oblige à réémettre, selon la <a href=\"https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi\">page ameli.fr des pharmaciens sur la télétransmission</a>.</p><div class=\"callout callout--warn\"><p><strong>Le piège :</strong> un ARL positif ne veut pas dire que la facture sera payée. Il dit seulement que la caisse a reçu le lot. Le paiement, ou le rejet, arrive plus tard.</p></div><p>Côté complémentaire, le <a href=\"https://www.tpcomplementaire.fr/iamcps/telechargerDocument?filename=CSTE-SPECIMEN.pdf\">contrat Inter-AMC</a> (spécimen « Centre de santé ») prévoit un paiement sous 7 jours ouvrés après une DRE conforme. Il fixe aussi une demande au plus tard 2 ans après les soins. Ce sont des engagements contractuels entre les structures adhérentes à Inter-AMC (centres de santé, cabinets) et les complémentaires, pas une règle légale. Ils ne valent ni pour les plateformes de l'optique ni pour l'officine.</p><h2 id=\"retours-noemie-rejets\">Que disent les retours NOEMIE et les rejets ?</h2><p>NOEMIE est le flux retour de l'Assurance maladie. Il dit, facture par facture, ce qui a été payé, pour quel montant, et ce qui a été rejeté. Un rejet est le refus de payer tout ou partie d'une facture, avec un motif.</p><p>Les pages consultées ne donnent pas de liste commune des libellés de rejet. Les causes à vérifier se rangent en quelques familles :</p><ul><li>droits fermés ou non à jour à la date de l'acte ;</li><li>bénéficiaire inconnu ou mal identifié (rang, date de naissance) ;</li><li>mauvais organisme ou mauvais numéro de complémentaire ;</li><li>code d'acte ou de produit incorrect, ou incompatible avec la prescription ;</li><li>facture en double ou envoyée hors délai contractuel.</li></ul><p>Notre <a href=\"/ressources/codes-rejets-noemie\">liste des codes rejets NOEMIE</a> détaille les motifs et la correction associée.</p><p>Le traitement change selon le terrain. En officine, les retours arrivent par lots et un rejet se corrige sur la facture concernée avant réémission. En laboratoire, les retours NOEMIE se lettrent contre un grand volume de petits dossiers. En dentaire, un rejet de DRE peut bloquer la part la plus lourde d'une prothèse. En optique et en audio, le rejet de la mutuelle peut s'afficher sur le portail de la plateforme, pas dans le flux de la caisse. En clinique, il peut viser un séjour entier.</p><p>Le vrai risque n'est pas le rejet lui-même : c'est le rejet que personne ne lit. Un rejet non repris ne déclenche aucune alerte, et la créance vieillit sans bruit.</p><h2 id=\"rapprochement-bancaire\">Comment faire le rapprochement bancaire du tiers payant ?</h2><p>Le rapprochement bancaire du tiers payant consiste à pointer chaque virement reçu contre les factures qu'il paie. C'est la seule étape qui prouve qu'un dossier est soldé.</p><p>La difficulté vient du regroupement : un seul virement de caisse ou de mutuelle peut payer de nombreuses factures, et son libellé ne dit pas lesquelles. Le détail se trouve dans le retour NOEMIE ou dans le bordereau de paiement de l'organisme.</p><ol><li>Récupérez le relevé bancaire et les retours du jour (NOEMIE, bordereaux des complémentaires).</li><li>Associez chaque virement à son bordereau.</li><li>Lettrez chaque ligne du bordereau avec la facture correspondante.</li><li>Isolez les écarts : facture payée moins que prévu, facture non payée, paiement sans facture identifiée.</li><li>Traitez les écarts le jour même, ou datez-les pour la relance.</li></ol><p>Fait chaque matin, ce pointage reste une tâche courte et régulière ; laissé un mois, il devient un chantier. La méthode quotidienne est détaillée dans notre article sur le <a href=\"/ressources/rapprochement-noemie\">rapprochement des flux NOEMIE et des virements</a>.</p><p>Pour le gérant ou la direction, l'outil de lecture est la balance âgée : les créances de tiers payant classées par ancienneté. Une créance qui passe d'une colonne à la suivante sans action est un signal. En officine, le stock de créances anciennes se traite à part, comme le montre notre article sur la <a href=\"/ressources/officine-balance-agee-tiers-payant\">balance âgée du tiers payant en officine</a>.</p><h2 id=\"delai-de-paiement\">Combien de temps pour être payé en tiers payant ?</h2><p>Il n'y a pas de délai unique. Il dépend de l'organisme, du flux et de la conformité de la facture. Les seuls repères sûrs sont ceux qu'un texte ou un contrat publie.</p><div class=\"tbl\"><table><tr><th>Étape</th><th>Repère</th><th>Nature</th></tr><tr><td>Envoi de la FSE</td><td>Sous 8 jours ouvrés en dispense d'avance</td><td>Règle, article R161-47 CSS</td></tr><tr><td>Paiement après une DRE Inter-AMC</td><td>Sous 7 jours ouvrés après une DRE conforme</td><td>Contrat Inter-AMC, structures adhérentes</td></tr><tr><td>Demande Inter-AMC</td><td>Au plus tard 2 ans après les soins</td><td>Contrat Inter-AMC, structures adhérentes</td></tr><tr><td>Paiement par une plateforme</td><td>Celui qu'annonce la plateforme</td><td>À lire dans sa convention</td></tr></table></div><p>Le mot qui compte est « conforme » : le délai contractuel ne vaut que pour une facture sans anomalie. Une facture rejetée repart de zéro une fois corrigée. C'est pourquoi le suivi des rejets pèse plus sur la trésorerie que le délai affiché par l'organisme.</p><p>Pour fixer votre propre seuil de relance, organisme par organisme, voyez notre article <a href=\"/ressources/quand-relancer-mutuelle\">quand relancer une mutuelle</a>.</p><h2 id=\"paiement-absent\">Que faire quand un paiement de mutuelle n'arrive pas ?</h2><p>Commencez par prouver que la facture est bien partie, puis cherchez un rejet, avant de relancer. Sans ces deux vérifications, la relance ne donne pas à l'organisme de quoi retrouver la facture.</p><ol class=\"steps\"><li><strong>Vérifier l'envoi.</strong> ARL pour la FSE, accusé de dépôt sur le portail ou dans le logiciel pour la part complémentaire.</li><li><strong>Chercher un rejet.</strong> Dans les retours NOEMIE, sur le portail de la plateforme ou dans les retours du logiciel.</li><li><strong>Vérifier les virements groupés.</strong> La facture a pu être payée dans un lot que personne n'a lettré.</li><li><strong>Comparer au montant accordé.</strong> Un paiement partiel n'est pas un paiement absent : l'écart a son propre motif.</li><li><strong>Relancer avec les preuves.</strong> Numéro de facture, date d'envoi, réponse à la demande de prise en charge, ARL.</li></ol><p>Si rien ne bouge après la relance, écrivez au service des professionnels de santé de l'organisme et gardez chaque échange. Pour un paiement reçu mais trop faible, la démarche diffère : voyez notre article sur le <a href=\"/ressources/virement-mutuelle-inferieur\">virement de mutuelle inférieur à la facture</a>.</p><p>Dans les dossiers optique et audio que traitent nos agents, un paiement manquant peut venir d'un rejet non repris ou d'un virement groupé non lettré. En optique et en audio, les agents de <a href=\"/metiers\">Granit</a> saisissent les prises en charge sur les portails et reprennent les rejets. Ils pointent aussi les virements et sortent la liste des écarts. Ailleurs, l'offre peut porter sur la reprise des rejets et le suivi des retours NOEMIE : cabinet dentaire, centre de santé, officine, clinique ou laboratoire.</p><h2 id=\"changements-2027\">Pourquoi 2027 change la gestion du tiers payant ?</h2><p>Parce que la part complémentaire va peser plus lourd. Le <a href=\"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581\">décret n° 2026-809</a> relève la participation de l'assuré au 1er janvier 2027 ; le taux applicable n'est pas encore fixé.</p><p>Ce que l'AMO ne paie plus passe dans le ticket modérateur, que la mutuelle couvre selon le contrat. Plus de montant côté AMC, c'est plus de montant exposé aux rejets des complémentaires, aux demandes de prise en charge et aux virements à rapprocher. Le détail est suivi dans notre article sur le <a href=\"/ressources/ticket-moderateur-2027-tiers-payant\">ticket modérateur 2027</a>.</p><p>Quatre gestes à préparer avant janvier, quel que soit votre métier :</p><ul><li>mettre à jour les droits des patients qui changent de complémentaire au 1er janvier ;</li><li>vérifier dans votre logiciel les taux et bases utilisés pour calculer les deux parts ;</li><li>suivre chaque semaine la part AMC non payée, séparée de la part AMO ;</li><li>prévenir l'équipe d'accueil que le reste à charge annoncé aux patients peut changer.</li></ul>",
+  "tocItems": [
+    {
+      "id": "definition",
+      "label": "Le tiers payant, c'est quoi ?"
+    },
+    {
+      "id": "part-amo-part-amc",
+      "label": "Part AMO, part AMC : qui paie quoi"
+    },
+    {
+      "id": "obligation-par-metier",
+      "label": "Est-il obligatoire dans votre métier ?"
+    },
+    {
+      "id": "demande-de-prise-en-charge",
+      "label": "La demande de prise en charge"
+    },
+    {
+      "id": "facturation-fse-dre",
+      "label": "FSE et DRE : l'envoi de la facture"
+    },
+    {
+      "id": "retours-noemie-rejets",
+      "label": "Retours NOEMIE et rejets"
+    },
+    {
+      "id": "rapprochement-bancaire",
+      "label": "Le rapprochement bancaire"
+    },
+    {
+      "id": "delai-de-paiement",
+      "label": "Les délais de paiement"
+    },
+    {
+      "id": "paiement-absent",
+      "label": "Un paiement de mutuelle n'arrive pas"
+    },
+    {
+      "id": "changements-2027",
+      "label": "Ce que 2027 change"
+    }
+  ],
+  "faqItems": [
+    {
+      "question": "Comment fonctionne le tiers payant pour un professionnel de santé ?",
+      "answer": "Le professionnel de santé ne fait pas payer au patient la part prise en charge et se fait payer directement par les organismes. La part AMO part en feuille de soins électronique vers la caisse. La part AMC part par une demande de remboursement électronique ou par le portail de la plateforme de la mutuelle. Le dossier n'est terminé que lorsque chaque virement reçu est rapproché de la facture qu'il paie."
+    },
+    {
+      "question": "Qui paie quoi entre l'Assurance maladie (AMO) et la mutuelle (AMC) ?",
+      "answer": "L'AMO paie la part obligatoire, calculée sur la base de remboursement de l'acte ou du produit. L'AMC paie la part complémentaire prévue au contrat de l'assuré, dont tout ou partie du ticket modérateur. Le patient règle le reste à charge. Ce sont deux créances distinctes, payées et parfois rejetées séparément."
+    },
+    {
+      "question": "Le tiers payant est-il obligatoire pour les professionnels de santé ?",
+      "answer": "Il n'y a pas de règle unique pour tous les métiers. En centre de santé, l'article L6323-1-7 du Code de la santé publique impose le tiers payant sur la part AMO depuis le 21 mai 2023. En audio et en officine, la carte Vitale est exigée pour pratiquer le tiers payant. En dentaire, l'examen bucco-dentaire de prévention est en tiers payant intégral depuis le 1er avril 2025."
+    },
+    {
+      "question": "Combien de temps faut-il pour être payé en tiers payant ?",
+      "answer": "Il n'existe pas de délai de paiement universel : il dépend de l'organisme, du flux et de la conformité de la facture. La FSE doit être transmise sous 8 jours ouvrés en dispense d'avance de frais. Le contrat Inter-AMC prévoit, pour les structures adhérentes, un paiement sous 7 jours ouvrés après une DRE conforme. C'est un engagement contractuel, pas une règle légale."
+    },
+    {
+      "question": "Que faire quand un paiement de mutuelle n'arrive pas ?",
+      "answer": "Vérifiez d'abord que la facture est bien partie, avec l'accusé de réception ou l'accusé de dépôt du portail. Cherchez ensuite un rejet et vérifiez qu'elle n'a pas été payée dans un virement groupé non lettré. Si rien n'apparaît, relancez l'organisme par écrit avec le numéro de facture, la date d'envoi et la réponse à la demande de prise en charge."
+    }
+  ],
+  "sources": [
+    {
+      "label": "service-public.fr · Tiers payant",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F167"
+    },
+    {
+      "label": "ameli.fr · Forfait hospitalier",
+      "url": "https://www.ameli.fr/assure/remboursements/reste-charge/forfait-hospitalier"
+    },
+    {
+      "label": "legifrance.gouv.fr · Article L6323-1-7 du Code de la santé publique",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567936"
+    },
+    {
+      "label": "ameli.fr · Avenant 1 à la convention des audioprothésistes",
+      "url": "https://www.ameli.fr/professionnel-de-la-lpplatm/textes-reference/conventions-nationales-avenants/la-convention-des-audioprothesistes-et-ses-avenants/avenant-1-la-convention-des-audioprothesistes-lutte-contre-la-fraude"
+    },
+    {
+      "label": "ameli.fr · Pharmaciens, modalités et règles de facturation du tiers payant",
+      "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation"
+    },
+    {
+      "label": "ameli.fr · Tiers payant de l'examen bucco-dentaire et des soins",
+      "url": "https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/pratique-tiers-payant/tiers-payant-examen-bucco-dentaire-soins"
+    },
+    {
+      "label": "legifrance.gouv.fr · Article R161-47 du Code de la sécurité sociale",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783"
+    },
+    {
+      "label": "ameli.fr · Télétransmission des FSE, mode d'emploi",
+      "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi"
+    },
+    {
+      "label": "tpcomplementaire.fr · Contrat Inter-AMC, spécimen Centre de santé",
+      "url": "https://www.tpcomplementaire.fr/iamcps/telechargerDocument?filename=CSTE-SPECIMEN.pdf"
+    },
+    {
+      "label": "legifrance.gouv.fr · Décret n° 2026-809",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581"
+    }
+  ],
+  "figures": [
+    {
+      "id": "circuit-dossier",
+      "type": "etapes",
+      "titre": "Le circuit d'un dossier en tiers payant",
+      "legende": "Le dossier n'est soldé qu'à la dernière étape : le virement pointé contre la facture.",
+      "colonnes": [],
+      "elements": [
+        {
+          "label": "Droits vérifiés",
+          "detail": "Carte Vitale et carte de tiers payant de la mutuelle",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Prise en charge",
+          "detail": "Accord de la mutuelle avant l'acte, si besoin",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Facture envoyée",
+          "detail": "FSE vers la caisse, DRE ou portail pour l'AMC",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Retour reçu",
+          "detail": "ARL, puis retour NOEMIE ou réponse du portail",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Virement",
+          "detail": "Peut regrouper plusieurs factures",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Rapprochement",
+          "detail": "Virement pointé contre chaque facture",
+          "valeurs": [],
+          "focus": true
+        }
+      ]
+    }
+  ],
+  "internalLinks": [
+    {
+      "id": "G0",
+      "slug": "tiers-payant-opticien",
+      "anchor": "tiers payant opticien",
+      "type": "enfant"
+    },
+    {
+      "id": "X1",
+      "slug": "ticket-moderateur-2027-tiers-payant",
+      "anchor": "ticket modérateur 2027",
+      "type": "enfant"
+    },
+    {
+      "id": "C3",
+      "slug": "codes-rejets-noemie",
+      "anchor": "liste des codes rejets NOEMIE",
+      "type": "transverse"
+    },
+    {
+      "id": "C2",
+      "slug": "quand-relancer-mutuelle",
+      "anchor": "quand relancer une mutuelle",
+      "type": "transverse"
+    }
+  ],
+  "liensEntrants": [],
+  "remplace": [],
+  "verticales": [
+    "optique",
+    "dentaire",
+    "centres",
+    "pharmacie",
+    "cliniques"
+  ],
+  "encart": {
+    "titre": "Vos rejets et vos prises en charge, repris pour vous",
+    "fin": "Les rejets et les demandes de prise en charge, Granit peut s'en occuper.",
+    "texteFin": "Vous gardez vos patients. Granit peut reprendre vos rejets, envoyer vos demandes de prise en charge et suivre les réponses.",
+    "etapes": [
+      "Vous nous montrez ce qui reste dehors",
+      "On regarde ensemble ce qui peut être repris",
+      "Vous décidez de ce que Granit prend en charge"
+    ],
+    "rassure": "Démo de 20 min · sans engagement"
+  },
+  "moteur": {
+    "model": "claude-opus-5-5",
+    "genereLe": "2026-12-16T02:32:23.772Z",
+    "avertissements": [
+      "aucune citation (facultative)",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783",
+      "source non vérifiable (403) : https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi",
+      "source non vérifiable (403) : https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581",
+      "source non vérifiable (403) : https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/pratique-tiers-payant/tiers-payant-examen-bucco-dentaire-soins",
+      "source non vérifiable (403) : https://www.ameli.fr/assure/remboursements/reste-charge/forfait-hospitalier",
+      "source non vérifiable (403) : https://www.ameli.fr/professionnel-de-la-lpplatm/textes-reference/conventions-nationales-avenants/la-convention-des-audioprothesistes-et-ses-avenants/avenant-1-la-convention-des-audioprothesistes-lutte-contre-la-fraude",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567936"
+    ],
+    "relecture": {
+      "verdict": "pret",
+      "tours": 1,
+      "model": "claude-opus-5-5",
+      "le": "2026-12-16T02:36:22.241Z"
+    }
+  }
+}
