@@ -165,7 +165,13 @@
       "type": "transverse"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "rapprochement-bancaire-tiers-payant",
+      "anchor": "Rapprochement bancaire du tiers payant : méthode et tableau de suivi",
+      "type": "soeur"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "pharmacie"

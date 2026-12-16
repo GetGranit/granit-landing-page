@@ -208,7 +208,13 @@
       "type": "transverse"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "rapprochement-bancaire-tiers-payant",
+      "anchor": "rapprochement bancaire du tiers payant",
+      "type": "enfant"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "optique",

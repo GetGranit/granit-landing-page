@@ -4076,7 +4076,7 @@
     "keywordCluster": [],
     "searchVolume": 0,
     "unsplashQuery": "bank statement accounting",
-    "status": "pending",
+    "status": "published",
     "wave": 2,
     "level": "Pilier",
     "parentSlug": "tiers-payant-professionnels-de-sante",
@@ -4169,7 +4169,8 @@
       "centres",
       "pharmacie",
       "cliniques"
-    ]
+    ],
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "D0",

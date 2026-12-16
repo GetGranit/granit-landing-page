@@ -1,0 +1,257 @@
+{
+  "slug": "rapprochement-bancaire-tiers-payant",
+  "id": "C0",
+  "category": "paiements",
+  "categoryName": "Paiements et rapprochement",
+  "type": "resolution",
+  "plateforme": null,
+  "title": "Rapprochement bancaire du tiers payant : méthode et tableau de suivi",
+  "seoTitle": "Rapprochement bancaire du tiers payant : méthode et suivi",
+  "primaryKeyword": "rapprochement bancaire tiers payant",
+  "keywordCluster": [],
+  "parentSlug": "tiers-payant-professionnels-de-sante",
+  "level": "Pilier",
+  "author": null,
+  "reviewer": null,
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "checkedOn": null,
+  "wordCount": 2451,
+  "readTime": 11,
+  "metaDescription": "Le rapprochement bancaire du tiers payant, pas à pas : rattacher chaque virement AMO et mutuelle à ses dossiers, repérer les écarts et savoir quand relancer.",
+  "contentHtml": "<p><strong>Le rapprochement bancaire du tiers payant consiste à rattacher chaque virement de l'Assurance maladie ou d'une mutuelle aux factures qu'il règle.</strong> Il isole ensuite ce qui manque. La méthode tient en trois gestes. Partir du détail du paiement plutôt que du relevé bancaire, puis pointer dossier par dossier. Enfin, noter chaque écart dans un tableau de suivi, avec une date de relance. Sans ce pointage, un rejet ou un paiement partiel reste invisible. Le compte est crédité, la facture paraît soldée, et la part manquante n'est jamais réclamée.</p><div class=\"key-takeaways\"><strong>L'essentiel</strong><ul><li>Un virement de tiers payant peut régler plusieurs dossiers à la fois. On le rapproche à partir du retour NOEMIE ou du relevé de paiement de l'organisme, jamais du seul montant bancaire.</li><li>Chaque facture en tiers payant peut être réglée par deux organismes (AMO et AMC) : le suivi se fait part par part, pas facture par facture.</li><li>L'article R161-47 du code de la sécurité sociale fixe le délai de transmission de la FSE. Notez la date d'envoi : elle sert de point de départ à vos relances.</li><li>Un tableau de suivi avec une ligne par part attendue, un statut et une date de relance suffit pour ne plus perdre d'argent en silence.</li><li>Rapprochez au moins une fois par semaine : un écart de plus d'un mois se reconstitue beaucoup plus difficilement.</li></ul></div><h2 id=\"virements-difficiles-a-pointer\">Pourquoi les virements du tiers payant sont durs à pointer ?</h2><p><strong>Parce qu'un virement peut régler plusieurs factures, et une facture plusieurs virements.</strong> Le tiers payant (la dispense d'avance de frais pour le patient) fait payer le professionnel par deux organismes. L'AMO (assurance maladie obligatoire) règle la part obligatoire. L'AMC (la complémentaire santé, ou mutuelle) règle la part complémentaire. Chaque organisme regroupe ses règlements à son rythme, avec son propre libellé.</p><p>Résultat : sur le relevé bancaire, une même ligne peut solder plusieurs dossiers. À l'inverse, un dossier peut être réglé en deux virements arrivés à des dates différentes. Le principe général est rappelé dans notre guide du <a href=\"/ressources/tiers-payant-professionnels-de-sante\">tiers payant des professionnels de santé</a>. La difficulté se retrouve dans chaque métier, sous une forme un peu différente.</p><div class=\"tbl\"><table><tr><th>Métier</th><th>Ce qui est facturé en tiers payant</th><th>Ce qui arrive sur le compte</th></tr><tr><td>Optique et audio</td><td>Part AMO par FSE, part AMC via une plateforme de tiers payant (Viamedis, Almerys, Santéclair…) après prise en charge</td><td>Des virements de la caisse et de chaque plateforme, qui regroupent plusieurs équipements</td></tr><tr><td>Dentaire</td><td>Soins, prothèses, semestres d'orthodontie ; part AMC par DRE (demande de remboursement électronique)</td><td>Des virements caisse et complémentaires qui mélangent parfois soins et semestres de traitement</td></tr><tr><td>Centres de santé</td><td>Consultations et actes, avec tiers payant sur la part AMO</td><td>Beaucoup de petits montants regroupés par caisse, plus les parts complémentaires</td></tr><tr><td>Pharmacie</td><td>Délivrances transmises par lots de FSE</td><td>Des virements par organisme, à relier aux lots et aux retours</td></tr><tr><td>Cliniques et laboratoires</td><td>Séjours, forfait journalier, analyses ; facturation aux établissements pour les laboratoires</td><td>Des virements AMO et AMC, plus des règlements d'établissements pour le laboratoire</td></tr></table></div><p>L'enjeu va grossir. Le <a href=\"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581\">décret n° 2026-809</a> relève la participation de l'assuré au 1er janvier 2027. Une part plus lourde reste donc à la charge des complémentaires. Plus de montants dépendent alors de virements de mutuelles qu'il faut pointer un à un.</p><h2 id=\"releve-virement\">Que voit-on sur le relevé quand un virement arrive ?</h2><p><strong>Sur le relevé bancaire, vous ne voyez que trois choses : une date, un montant global et un libellé parfois abrégé.</strong> Le détail des dossiers payés n'y figure pas. Il se trouve dans un autre document, qu'il faut aller chercher pour chaque organisme.</p><ul><li><strong>Le retour NOEMIE</strong> : fichier retour envoyé par l'Assurance maladie (et par certaines complémentaires). Il liste, facture par facture, ce qui est payé, rejeté ou régularisé.</li><li><strong>Le relevé ou bordereau de paiement</strong> d'une plateforme de tiers payant ou d'une complémentaire, consultable dans son espace professionnel ou reçu par mail.</li><li><strong>L'état des paiements du logiciel métier</strong>, quand celui-ci intègre les retours. Cela vaut pour le logiciel d'optique, dentaire, de centre, le LGO en officine, le logiciel d'admission ou de laboratoire.</li></ul><p>Concrètement, le rapprochement se fait toujours dans le même sens : on part du détail de l'organisme pour expliquer le montant bancaire. L'inverse conduit à des lettrages faux : partir du montant et chercher les factures qui « tombent juste ». Le risque grandit quand plusieurs dossiers ont des montants proches.</p><div class=\"callout callout--tip\"><p><strong>Le bon réflexe :</strong> notez dans un onglet à part le libellé bancaire exact de chaque organisme dès que vous l'identifiez. Au bout de quelques semaines, vous reconnaissez l'émetteur d'un virement au premier coup d'œil, même quand le libellé ne cite pas la mutuelle.</p></div><h2 id=\"causes-ecart\">Pourquoi un virement ne colle-t-il pas aux factures ?</h2><p><strong>Il y a six explications possibles, à vérifier dans cet ordre : regroupement, dossier pas encore payé, paiement partiel, rejet, mauvais organisme, régularisation.</strong> Les deux premières ne sont pas de vrais écarts. Les quatre suivantes coûtent de l'argent si personne ne les traite.</p><div class=\"tbl\"><table><tr><th>Cause</th><th>Où vérifier</th><th>Action</th></tr><tr><td>Virement qui regroupe plusieurs dossiers</td><td>Retour NOEMIE, relevé de paiement</td><td>Ventiler le montant sur chaque dossier listé</td></tr><tr><td>Dossier pas encore payé</td><td>Date de transmission de la FSE ou de la DRE</td><td>Laisser en attente, poser une date de relance</td></tr><tr><td>Paiement partiel</td><td>Montant payé ligne par ligne sur le relevé</td><td>Comparer à la part attendue, réclamer la différence</td></tr><tr><td>Rejet</td><td>Motif dans le retour NOEMIE ou sur le portail</td><td>Corriger et renvoyer la facture</td></tr><tr><td>Virement d'un autre organisme</td><td>Libellé, organisme indiqué sur le relevé</td><td>Rattacher au bon organisme dans le suivi</td></tr><tr><td>Régularisation ou retenue</td><td>Lignes négatives du relevé</td><td>Identifier le dossier d'origine, contester si besoin</td></tr></table></div><p>Le paiement partiel est le cas le plus piégeux : le dossier paraît payé, mais la part complémentaire est amputée. Nous détaillons ses causes dans l'article <a href=\"/ressources/virement-mutuelle-inferieur\">Virement de mutuelle inférieur à la facture</a>. Pour un rejet, le motif renvoyé par l'organisme dit quoi corriger ; notre <a href=\"/ressources/codes-rejets-noemie\">liste des codes rejets NOEMIE</a> aide à le lire. Les pages consultées ne donnent pas la définition officielle de ces libellés. Leur lecture reste une cause probable, à confirmer auprès de l'organisme en cas de doute.</p><h2 id=\"methode-rapprochement\">Comment faire le rapprochement bancaire du tiers payant ?</h2><p><strong>La méthode la plus sûre est de traiter un organisme à la fois, en six étapes, du relevé de paiement vers le compte bancaire.</strong> Elle fonctionne dans tous les métiers, avec un tableur comme avec un logiciel.</p><ol class=\"steps\"><li><strong>Récupérer le détail du paiement.</strong> Retour NOEMIE pour l'AMO, relevé de la plateforme ou de la complémentaire pour l'AMC, sur la même période que le relevé bancaire.</li><li><strong>Vérifier le total.</strong> La somme des lignes du relevé de paiement doit égaler le virement bancaire. Si elle ne l'égale pas, il manque un relevé ou une retenue n'a pas été lue.</li><li><strong>Pointer chaque ligne sur sa facture.</strong> Comparez le numéro de facture, le nom du patient, la date des soins ou de la délivrance et la part attendue. La ligne est soldée seulement si le montant payé égale la part attendue.</li><li><strong>Classer ce qui ne correspond pas.</strong> Paiement partiel, rejet, régularisation : chaque écart reçoit un statut et un montant dans le tableau de suivi.</li><li><strong>Lister les parts toujours attendues.</strong> Toute part transmise sans paiement ni rejet devient une ligne « en attente » avec une date de relance.</li><li><strong>Lettrer en comptabilité.</strong> Une fois le virement entièrement expliqué, on le marque comme rapproché ; un virement non expliqué n'est jamais lettré « en gros ».</li></ol><div data-figure=\"etapes-rapprochement\"></div><p>L'étape 2 est celle qui évite les recherches inutiles. Un total qui ne tombe pas juste signale tout de suite un document manquant. Vous évitez ainsi de chercher longtemps un dossier qui n'existe pas.</p><h2 id=\"virement-global\">Comment rattacher un virement global aux bons dossiers ?</h2><p><strong>On rattache un virement global grâce à la référence de paiement et au relevé qui l'accompagne.</strong> On ne cherche jamais des factures dont la somme tombe juste. Chaque organisme publie, d'une façon ou d'une autre, la liste des dossiers que couvre son virement.</p><p>Quand le relevé est disponible, la ventilation est mécanique : une ligne du relevé, une facture. Quand il manque, quatre indices aident à cibler la recherche avant de le réclamer :</p><ul><li><strong>la fenêtre de dates</strong> : les dossiers transmis à cet organisme dans les semaines qui précèdent le virement ;</li><li><strong>l'organisme</strong> : un virement d'une plateforme ne règle que les complémentaires qu'elle gère pour vous ;</li><li><strong>le montant cumulé</strong> : il confirme une hypothèse, il ne la remplace pas ;</li><li><strong>la référence</strong> portée dans le libellé bancaire, quand l'organisme en met une.</li></ul><p>Quelques exemples par métier. En optique et en audio, le virement d'une plateforme peut regrouper des équipements de plusieurs mutuelles : le relevé de la plateforme sert de clé. En dentaire, un virement peut régler à la fois des soins et un semestre d'orthodontie. Pointez chaque semestre comme une part distincte, comme l'explique notre article sur la <a href=\"/ressources/orthodontie-facturation-traitements-longs\">facturation des traitements longs en orthodontie</a>. En centre de santé, les petits montants de consultation imposent un pointage par lot de dates. En officine, le rattachement se fait par lot de FSE. En clinique, un séjour peut être réglé en plusieurs fois (séjour, forfait journalier). Au laboratoire, les règlements des établissements se pointent à part des virements AMO et AMC.</p><p>Si le relevé reste introuvable, ne lettrez pas : notez le virement « non ventilé » et demandez le détail à l'organisme. Un virement mal ventilé fausse ensuite toutes vos relances.</p><h2 id=\"tableau-suivi\">Que mettre dans le tableau de suivi des paiements ?</h2><p><strong>Un bon tableau de suivi a une ligne par part attendue (AMO ou AMC), pas une ligne par facture.</strong> Une facture en tiers payant intégral donne donc deux lignes, qui vivent chacune leur vie.</p><div class=\"tbl\"><table><tr><th>Colonne</th><th>Ce qu'on y note</th><th>Pourquoi</th></tr><tr><td>Facture et patient</td><td>Numéro de facture, initiales ou numéro de dossier</td><td>Retrouver le dossier sans ressaisir</td></tr><tr><td>Organisme</td><td>Caisse, plateforme ou complémentaire</td><td>Savoir qui relancer</td></tr><tr><td>Date de transmission</td><td>Date d'envoi de la FSE, de la DRE ou de la demande</td><td>Point de départ des délais</td></tr><tr><td>Montant attendu</td><td>Part obligatoire ou complémentaire prévue</td><td>Mesurer l'écart</td></tr><tr><td>Montant reçu et date</td><td>Ce que dit le relevé de paiement</td><td>Prouver le règlement</td></tr><tr><td>Statut</td><td>Payé, partiel, rejeté, en attente, régularisé</td><td>Trier le travail du jour</td></tr><tr><td>Prochaine action</td><td>Corriger, renvoyer, relancer, contester, avec une date</td><td>Ne laisser aucun dossier sans suite</td></tr></table></div><p>Pour le gérant ou la direction, la vue utile est la somme des parts non payées, classées par ancienneté. On l'appelle la balance âgée. Le principe est détaillé pour l'officine dans l'article <a href=\"/ressources/officine-balance-agee-tiers-payant\">solder le stock de créances de tiers payant</a>. Il vaut pour toutes les structures : une créance qui vieillit sans action devient une perte.</p><h2 id=\"preuves-paiement\">Quelles preuves garder pour chaque paiement ?</h2><p><strong>Gardez de quoi prouver trois faits : que la facture a été transmise, ce que l'organisme a répondu, et ce qu'il a versé.</strong> Sans ces pièces, une relance ou une contestation n'a pas de prise.</p><ul><li><strong>La preuve de transmission</strong> : la FSE (feuille de soins électronique) et son ARL. L'ARL, ou accusé de réception logique, confirme que la caisse a bien reçu le lot. Conservez les deux : l'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783\">article R161-47 du code de la sécurité sociale</a> encadre la transmission des FSE.</li><li><strong>La réponse de l'organisme</strong> : le retour NOEMIE ou le statut affiché sur le portail, avec le motif exact en cas de rejet.</li><li><strong>Le relevé de paiement</strong> qui ventile le virement, rangé avec la ligne bancaire correspondante.</li><li><strong>Les échanges</strong> : mails, numéros de ticket, date et nom de l'interlocuteur à chaque relance.</li></ul><p>Côté Assurance maladie, la page d'ameli.fr destinée aux pharmaciens sur la <a href=\"https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi\">télétransmission des FSE</a> explique comment lire l'ARL. Elle détaille aussi comment réémettre un lot après un ARL négatif. Les autres professions se reportent à la page de leur rubrique. Un ARL négatif non vu peut empêcher tout paiement : le lot n'est jamais arrivé, donc rien ne revient.</p><h2 id=\"frequence-relance\">À quelle fréquence rapprocher, et quand relancer ?</h2><p><strong>Rapprochez au moins une fois par semaine, et chaque jour si vous recevez plusieurs virements quotidiens.</strong> Plus le délai entre le virement et le pointage est court, plus l'écart s'explique vite. Les dossiers sont encore en tête et les relevés encore en ligne.</p><p>Les délais de relance partent de la date de transmission. Côté AMO, l'article R161-47 fixe le délai de transmission de la FSE. Côté AMC, le contrat <a href=\"https://www.tpcomplementaire.fr/iamcps/telechargerDocument?filename=CSTE-SPECIMEN.pdf\">Inter-AMC</a> (spécimen « Centre de santé ») prévoit un paiement sous 7 jours ouvrés après une DRE conforme. C'est un engagement contractuel entre signataires, pas une règle légale, et il ne vaut que pour les structures qui y ont adhéré.</p><p>Pour les autres complémentaires et les plateformes, le délai est celui que chacune annonce : il n'existe pas de délai universel. Notre article <a href=\"/ressources/quand-relancer-mutuelle\">quand relancer une mutuelle</a> détaille comment fixer une date de relance raisonnable, organisme par organisme.</p><div class=\"callout callout--warn\"><p><strong>Le piège :</strong> confondre les délais. Le contrat Inter-AMC demande que la facture soit présentée au plus tard 2 ans après les soins. C'est un engagement contractuel, propre aux structures adhérentes.</p></div><h2 id=\"escalader-ecart\">Quand escalader un écart de paiement, et vers qui ?</h2><p><strong>Escaladez quand un écart a déjà été relancé une fois sans réponse claire, ou quand le montant en jeu justifie un échange direct.</strong> Avant cela, vérifiez que le dossier est complet : une escalade sans preuve de transmission revient à recommencer.</p><ol><li><strong>Premier niveau</strong> : le service de tiers payant de l'organisme (caisse, plateforme ou complémentaire), par son espace professionnel ou son téléphone dédié. Donnez le numéro de facture et la date de transmission.</li><li><strong>Deuxième niveau</strong> : une réclamation écrite, qui reprend le montant attendu, le montant reçu et les pièces (FSE, ARL, retour, relevé).</li><li><strong>En interne</strong> : remontez au gérant ou à la direction les écarts qui se répètent sur un même organisme. Un écart récurrent peut révéler un paramétrage (tarif, taux, organisme) à corriger à la source.</li></ol><p>Pour un rejet, l'escalade n'est utile qu'après correction et nouvel envoi. Pour un paiement partiel, comparez la base de calcul de l'organisme à la part prévue au devis ou à la facture. Si elles diffèrent, l'escalade se justifie.</p><h2 id=\"outils-rapprochement\">Quels outils pour suivre les paiements du tiers payant ?</h2><p><strong>Un tableur bien tenu suffit pour démarrer ; le logiciel métier et les retours NOEMIE font gagner du temps dès que les volumes montent.</strong> L'outil compte moins que la régularité du pointage.</p><ul><li><strong>Le tableur</strong> : une feuille par mois, les colonnes du tableau de suivi ci-dessus, un filtre sur le statut. Simple, mais tout repose sur la saisie.</li><li><strong>Le logiciel métier</strong> : logiciel d'optique ou d'audio, logiciel dentaire, logiciel de centre, LGO, logiciel d'admission ou de laboratoire. Certains lisent les retours NOEMIE et marquent les factures payées ou rejetées ; vérifiez ce que le vôtre traite pour les parts AMC.</li><li><strong>Les espaces professionnels des organismes</strong> : indispensables pour les relevés des plateformes et des complémentaires qui n'envoient pas de retour.</li><li><strong>La comptabilité</strong> : elle reçoit le lettrage final, jamais un virement non expliqué.</li></ul><p>Quand le pointage prend plusieurs heures par semaine, il peut être confié. En optique et en audio, les agents de Granit peuvent s'en charger. Ils rapprochent les virements de l'Assurance maladie et des mutuelles avec les factures, puis listent les écarts. Pour comparer les façons de s'organiser (en interne, externalisé ou automatisé), voir aussi l'article <a href=\"/ressources/gerer-tiers-payant-magasin\">gérer le tiers payant : en interne, externalisé ou automatisé</a>.</p>",
+  "tocItems": [
+    {
+      "id": "virements-difficiles-a-pointer",
+      "label": "Pourquoi les virements sont durs à pointer"
+    },
+    {
+      "id": "releve-virement",
+      "label": "Ce que montre le relevé bancaire"
+    },
+    {
+      "id": "causes-ecart",
+      "label": "Les six causes d'un écart"
+    },
+    {
+      "id": "methode-rapprochement",
+      "label": "La méthode en six étapes"
+    },
+    {
+      "id": "virement-global",
+      "label": "Rattacher un virement global"
+    },
+    {
+      "id": "tableau-suivi",
+      "label": "Le tableau de suivi des paiements"
+    },
+    {
+      "id": "preuves-paiement",
+      "label": "Les preuves à garder"
+    },
+    {
+      "id": "frequence-relance",
+      "label": "Fréquence et relances"
+    },
+    {
+      "id": "escalader-ecart",
+      "label": "Quand escalader un écart"
+    },
+    {
+      "id": "outils-rapprochement",
+      "label": "Les outils de suivi"
+    }
+  ],
+  "faqItems": [
+    {
+      "question": "Comment faire le rapprochement bancaire du tiers payant ?",
+      "answer": "On part du détail du paiement (retour NOEMIE pour l'Assurance maladie, relevé de la plateforme ou de la complémentaire) et non du seul relevé bancaire. On vérifie que la somme des lignes égale le virement, puis on pointe chaque ligne sur sa facture. Chaque écart (paiement partiel, rejet, régularisation) reçoit un statut et une date de relance dans un tableau de suivi."
+    },
+    {
+      "question": "Comment rattacher un virement global aux bons dossiers ?",
+      "answer": "Un virement global se ventile grâce au relevé de paiement qui l'accompagne : une ligne du relevé correspond à une facture. Si le relevé manque, la fenêtre de dates, l'organisme et la référence du libellé aident à cibler les dossiers. Il faut toutefois réclamer le détail à l'organisme avant de lettrer. Chercher des factures dont la somme tombe juste mène à des rapprochements faux."
+    },
+    {
+      "question": "À quelle fréquence faire le rapprochement ?",
+      "answer": "Au moins une fois par semaine, et chaque jour si plusieurs virements arrivent quotidiennement. Plus le pointage suit le virement de près, plus un écart s'explique facilement. Les relances se calent ensuite sur la date de transmission de chaque facture et sur le délai annoncé par chaque organisme."
+    },
+    {
+      "question": "Quels outils utiliser pour le rapprochement du tiers payant ?",
+      "answer": "Un tableur avec une ligne par part attendue (AMO ou AMC), un statut et une date de relance suffit pour démarrer. Le logiciel métier peut lire les retours NOEMIE et marquer les factures payées ou rejetées. Les relevés des plateformes et complémentaires restent à consulter dans leurs espaces professionnels. La comptabilité ne reçoit que des virements entièrement expliqués."
+    },
+    {
+      "question": "Faut-il suivre le tiers payant facture par facture ou part par part ?",
+      "answer": "Part par part. Une facture en tiers payant intégral est réglée par deux organismes, l'assurance maladie obligatoire et la complémentaire, qui paient à des dates et sous des formes différentes. Suivre chaque part sur sa propre ligne évite de croire une facture soldée alors qu'une des deux parts manque."
+    }
+  ],
+  "sources": [
+    {
+      "label": "legifrance.gouv.fr · Décret n° 2026-809",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581"
+    },
+    {
+      "label": "legifrance.gouv.fr · Article R161-47 du code de la sécurité sociale",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783"
+    },
+    {
+      "label": "ameli.fr · Télétransmission des FSE : mode d'emploi",
+      "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi"
+    },
+    {
+      "label": "tpcomplementaire.fr · Contrat Inter-AMC, spécimen Centre de santé",
+      "url": "https://www.tpcomplementaire.fr/iamcps/telechargerDocument?filename=CSTE-SPECIMEN.pdf"
+    }
+  ],
+  "figures": [
+    {
+      "id": "etapes-rapprochement",
+      "type": "etapes",
+      "titre": "Rapprocher un virement, du relevé vers la banque",
+      "legende": "Le total vérifié à l'étape 2 révèle tout de suite un relevé manquant ou une retenue non lue.",
+      "colonnes": [],
+      "elements": [
+        {
+          "label": "Détail du paiement",
+          "detail": "Retour NOEMIE ou relevé de la complémentaire",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Vérifier le total",
+          "detail": "Somme des lignes égale au virement bancaire",
+          "valeurs": [],
+          "focus": true
+        },
+        {
+          "label": "Pointer chaque ligne",
+          "detail": "Montant payé comparé à la part attendue",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Classer les écarts",
+          "detail": "Partiel, rejet, régularisation",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Lister les attentes",
+          "detail": "Une date de relance par part non payée",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Lettrer",
+          "detail": "Seulement un virement entièrement expliqué",
+          "valeurs": [],
+          "focus": false
+        }
+      ]
+    }
+  ],
+  "couverture": {
+    "scene": "ecart",
+    "titre": "Rapprochement",
+    "repere": "Virement mutuelle",
+    "elements": [
+      {
+        "label": "Montant attendu",
+        "etat": "fait"
+      },
+      {
+        "label": "Virement reçu",
+        "etat": "fait"
+      },
+      {
+        "label": "Écart à réclamer",
+        "etat": "alerte"
+      }
+    ],
+    "badge": null,
+    "marque": null,
+    "accroche": {
+      "debut": "Chaque virement",
+      "fin": "retrouve ses dossiers."
+    },
+    "en": {
+      "titre": "Reconciliation",
+      "repere": "Insurer transfer",
+      "labels": [
+        "Expected amount",
+        "Transfer received",
+        "Gap to claim"
+      ],
+      "badge": null
+    }
+  },
+  "internalLinks": [
+    {
+      "id": "T0",
+      "slug": "tiers-payant-professionnels-de-sante",
+      "anchor": "tiers payant des professionnels de santé",
+      "type": "parent"
+    },
+    {
+      "id": "C1",
+      "slug": "virement-mutuelle-inferieur",
+      "anchor": "Virement de mutuelle inférieur à la facture",
+      "type": "enfant"
+    },
+    {
+      "id": "C2",
+      "slug": "quand-relancer-mutuelle",
+      "anchor": "quand relancer une mutuelle",
+      "type": "enfant"
+    },
+    {
+      "id": "C3",
+      "slug": "codes-rejets-noemie",
+      "anchor": "liste codes rejets noemie",
+      "type": "enfant"
+    },
+    {
+      "id": "E0",
+      "slug": "gerer-tiers-payant-magasin",
+      "anchor": "gestion tiers payant",
+      "type": "sœur"
+    }
+  ],
+  "liensEntrants": [],
+  "remplace": [
+    "rapprochement-noemie"
+  ],
+  "verticales": [
+    "optique",
+    "dentaire",
+    "centres",
+    "pharmacie",
+    "cliniques"
+  ],
+  "encart": {
+    "titre": "Vos rejets et vos prises en charge, repris pour vous",
+    "fin": "Les rejets et les demandes de prise en charge, Granit peut s'en occuper.",
+    "texteFin": "Vous gardez vos patients. Granit peut reprendre vos rejets, envoyer vos demandes de prise en charge et suivre les réponses.",
+    "etapes": [
+      "Vous nous montrez ce qui reste dehors",
+      "On regarde ensemble ce qui peut être repris",
+      "Vous décidez de ce que Granit prend en charge"
+    ],
+    "rassure": "Démo de 20 min · sans engagement"
+  },
+  "moteur": {
+    "model": "claude-opus-5-5",
+    "genereLe": "2026-12-16T17:27:46.249Z",
+    "avertissements": [
+      "aucune citation (facultative)",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783",
+      "source non vérifiable (403) : https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581"
+    ],
+    "relecture": {
+      "verdict": "pret",
+      "tours": 2,
+      "model": "claude-opus-5-5",
+      "le": "2026-12-16T17:34:44.923Z"
+    }
+  }
+}
