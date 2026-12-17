@@ -1,0 +1,273 @@
+{
+  "slug": "tiers-payant-dentaire",
+  "id": "D0",
+  "category": "guide-tiers-payant",
+  "categoryName": "Guide du tiers payant",
+  "type": "standard",
+  "plateforme": null,
+  "title": "Tiers payant dentaire : du devis à l'encaissement, pour cabinets et centres dentaires",
+  "seoTitle": "Tiers payant dentaire : du devis à l'encaissement",
+  "primaryKeyword": "tiers payant dentaire",
+  "keywordCluster": [
+    "tiers payant dentiste",
+    "tiers payant dentiste obligatoire",
+    "tiers payant cabinet dentaire",
+    "tiers payant centre dentaire",
+    "centre dentaire tiers payant mutuelle",
+    "gestion tiers payant dentaire",
+    "gestionnaire tiers payant dentaire",
+    "part AMC dentaire",
+    "prise en charge prothèse dentaire mutuelle"
+  ],
+  "parentSlug": "tiers-payant-professionnels-de-sante",
+  "level": "Pilier métier",
+  "author": null,
+  "reviewer": null,
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "checkedOn": null,
+  "wordCount": 2339,
+  "readTime": 10,
+  "metaDescription": "Le tiers payant dentaire, du devis signé au virement pointé : règles, part mutuelle des prothèses, examen de prévention, impayés. La méthode pour encaisser.",
+  "contentHtml": "<p><strong>Le tiers payant dentaire permet au patient de ne régler que son reste à charge. L'Assurance maladie obligatoire (AMO) et, si une convention existe, la mutuelle (AMC) paient directement le cabinet ou le centre.</strong> Tout se joue avant le premier rendez-vous de soins, en cabinet libéral comme en centre dentaire en France. Il faut un devis clair, une demande de prise en charge (DPEC) envoyée à la bonne complémentaire, puis une facture transmise sans erreur.</p><p>Pour le cadre commun à toutes les professions, voir le guide du <a href=\"/ressources/tiers-payant-professionnels-de-sante\">tiers payant des professionnels de santé</a>.</p><div class=\"key-takeaways\"><strong>L'essentiel</strong><ul><li>Pour un chirurgien-dentiste libéral, le tiers payant sur la part mutuelle n'est pas une obligation générale : il dépend des conventions signées avec les complémentaires.</li><li>L'activité dentaire d'un centre de santé relève d'un agrément de l'ARS depuis la loi du 19 mai 2023.</li><li>L'examen bucco-dentaire (EBD) est en tiers payant intégral, AMO et AMC, depuis le 1er avril 2025.</li><li>Sur la prothèse, une DPEC acceptée avant les soins est le seul vrai garde-fou sur la part AMC.</li><li>Le suivi des impayés tient à une règle : chaque facture a un statut, et chaque virement est rapproché le jour où il arrive.</li></ul></div><h2 id=\"fonctionnement-tiers-payant-dentaire\">Comment fonctionne le tiers payant dentaire en France ?</h2><p>Le tiers payant dentaire repose sur deux flux distincts : la part obligatoire, payée par l'Assurance maladie, et la part complémentaire, payée par la mutuelle. Les deux ne suivent ni les mêmes règles, ni les mêmes délais, ni les mêmes interlocuteurs.</p><p>La part AMO passe par la feuille de soins électronique (FSE). Elle est créée dans le système SESAM-Vitale, avec la carte Vitale du patient et la carte du professionnel. La caisse paie le cabinet, puis renvoie un retour informatique NOEMIE qui indique ce qui a été payé ou rejeté. NOEMIE est la norme d'échange qui permet au logiciel du cabinet de lire ces retours sans ressaisie.</p><p>La part AMC suit un autre chemin. La demande de remboursement électronique (DRE) est le flux qui transmet la part mutuelle d'une facture à la complémentaire. Elle part soit directement, soit par l'intermédiaire d'une plateforme de tiers payant. Pour que la mutuelle paie, le cabinet doit être conventionné avec elle ou avec la plateforme qui la gère. Les droits du patient doivent aussi être ouverts à la date des soins.</p><p>La réforme 100 % Santé a ajouté une couche. Selon <a href=\"https://www.service-public.fr/particuliers/vosdroits/F34729\">service-public.fr</a>, les soins prothétiques dentaires se répartissent en trois paniers : le reste à charge zéro, le reste à charge maîtrisé et les tarifs libres. Le panier choisi sur le devis change ce que la mutuelle doit payer et ce qui reste au patient. Le détail des paniers et de leurs honoraires limites de facturation est traité dans notre article sur les <a href=\"/ressources/dentaire-paniers-100-sante-tiers-payant\">paniers 100 % Santé dentaire</a>.</p><p>Concrètement, un dossier de prothèse en tiers payant suit six étapes, dans cet ordre. Sauter l'une d'elles, c'est risquer de découvrir le problème au moment du virement.</p><div data-figure=\"devis-encaissement\"></div><h2 id=\"tiers-payant-dentiste-obligatoire\">Le tiers payant est-il obligatoire chez le dentiste ?</h2><p>Non, pas de façon générale : un chirurgien-dentiste libéral choisit de pratiquer ou non le tiers payant sur la part mutuelle, selon les conventions qu'il signe. Certaines situations imposent la dispense d'avance de frais, comme l'examen bucco-dentaire de prévention. Il n'y a pas d'obligation générale sur toute l'activité du cabinet.</p><p>Un cabinet peut choisir de limiter le tiers payant aux soins conservateurs : sur un soin courant, le montant est faible et le risque aussi. Sur une couronne, un bridge ou un inlay-core, une part AMC non payée pèse sur la trésorerie du mois.</p><p>Ce choix a un coût de l'autre côté du comptoir. Un patient qui ne connaît pas son reste à charge au moment du devis peut repartir sans le signer, et le plan de traitement attend. Le tiers payant sur la prothèse n'est donc pas qu'une question de confort : il peut aider à faire signer le devis.</p><p>La bonne question n'est pas « tiers payant ou pas », mais « sur quels actes, et avec quelle sécurité ». Le tableau suivant résume ce qu'il faut verrouiller selon le type de soin.</p><div class=\"tbl\"><table><tr><th>Type de soin</th><th>Risque principal</th><th>Ce qu'il faut verrouiller</th></tr><tr><td>Soins conservateurs</td><td>Droits fermés ou carte périmée</td><td>Lecture de la carte Vitale et de la carte de tiers payant le jour des soins</td></tr><tr><td>Prothèse (couronne, bridge, inlay-core)</td><td>Part AMC refusée ou inférieure au devis</td><td>DPEC acceptée avant les soins, panier 100 % Santé correct sur le devis</td></tr><tr><td>Orthodontie</td><td>Changement de mutuelle en cours de traitement</td><td>Vérification des droits à chaque semestre de traitement</td></tr><tr><td>Examen bucco-dentaire</td><td>DRE envoyée sans adhésion Inter-AMC</td><td>Adhésion faite et délai respecté avant les premières DRE</td></tr></table></div><p>L'orthodontie a ses propres contraintes, avec une facturation par semestre qui s'étale sur plusieurs années. Elles sont détaillées dans notre guide sur la <a href=\"/ressources/orthodontie-facturation-traitements-longs\">facturation de l'orthodontie</a>.</p><h2 id=\"tiers-payant-centre-dentaire\">Quelles règles pour le tiers payant en centre dentaire ?</h2><p>Un centre dentaire suit les mêmes circuits que le cabinet : la FSE pour la part AMO, la DRE pour la part AMC. Il s'en distingue par son cadre d'exercice et par son organisation.</p><p>Depuis la loi du 19 mai 2023, l'activité dentaire d'un centre de santé est soumise à un agrément délivré par l'agence régionale de santé (ARS). Cet agrément est prévu par le <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567907\">code de la santé publique sur Légifrance</a>. Pour la responsable administrative, cela veut dire que l'activité dentaire du centre s'exerce dans un cadre soumis à agrément.</p><p>Pour la part complémentaire, la situation dépend des conventions signées avec chaque mutuelle et chaque plateforme. Un centre dentaire doit donc tenir à jour la liste des mutuelles avec lesquelles il est conventionné. L'accueil doit aussi savoir quoi faire devant la carte d'une mutuelle absente de cette liste.</p><p>Un centre multi-fauteuils ajoute une difficulté : plusieurs praticiens, plusieurs plannings, parfois plusieurs sites, et une seule trésorerie. Les règles de devis et de facturation doivent être les mêmes à chaque fauteuil. La liste des <a href=\"/ressources/frais-interdits-centres-sante-controle-cpam\">frais interdits en centre de santé</a> sert à vérifier, avant un contrôle de l'Assurance maladie, qu'aucune pratique locale ne s'est installée.</p><div class=\"callout callout--warn\"><p><strong>Le piège :</strong> croire qu'un tiers payant pratiqué au comptoir garantit le paiement de la mutuelle. Ne pas faire avancer les frais ne dit rien de la part AMC qui sera payée. Sans DPEC acceptée sur une prothèse, le centre porte seul le risque.</p></div><h2 id=\"part-amc-prothese-dentaire\">Comment sécuriser la part AMC d'une prothèse dentaire ?</h2><p>La méthode la plus sûre est d'obtenir l'accord de la mutuelle sur le devis avant de commencer les soins. La demande de prise en charge (DPEC) est la demande envoyée à la complémentaire, avec le devis, pour savoir ce qu'elle paiera. Sa réponse, et non le devis lui-même, engage la mutuelle.</p><p>Pour la prise en charge d'une prothèse par la mutuelle, l'ordre des gestes compte. Voici l'ordre à suivre :</p><ol class=\"steps\"><li><strong>Vérifier les droits du patient.</strong> Lire la carte de tiers payant à jour, noter l'organisme et le numéro d'adhérent, et contrôler la période de validité.</li><li><strong>Établir le devis avec le bon panier.</strong> Reste à charge zéro, reste à charge maîtrisé ou tarifs libres : le panier conditionne ce que la mutuelle doit couvrir.</li><li><strong>Envoyer la DPEC à la bonne complémentaire.</strong> Par le portail de la plateforme qui gère la mutuelle, avec le devis et les codes d'actes.</li><li><strong>Lire la réponse avant de planifier.</strong> Accord, accord partiel, demande de pièces ou refus : le montant accepté devient la référence pour annoncer le reste à charge.</li><li><strong>Faire signer le devis avec ce montant.</strong> Le patient sait ce qu'il paiera, et le cabinet sait ce qu'il doit encaisser.</li><li><strong>Facturer à la pose et suivre le paiement.</strong> La DRE part avec la facture, et le virement attendu entre dans le suivi des impayés.</li></ol><p>À l'étape 3, une DPEC peut échouer sur un bénéficiaire introuvable alors que les numéros semblent bons. Les causes à vérifier : un changement de mutuelle, un ayant droit rattaché à un autre adhérent, ou une carte qui n'est plus la bonne. En janvier, notre liste des <a href=\"/ressources/patient-change-mutuelle-janvier-verifier-droits\">vérifications quand un patient change de mutuelle</a> s'applique telle quelle au cabinet dentaire.</p><p>Pour un implant, la logique est la même : la prise en charge dépend surtout du contrat de la mutuelle. Seule la DPEC dit ce qu'elle accepte de payer. Le tiers payant sur l'implant n'est possible que si la complémentaire l'accepte dans sa réponse.</p><p>Une DPEC acceptée ne supprime pas tout risque. Des écarts peuvent encore faire rejeter la part AMC. C'est le cas d'une facture qui ne correspond pas au devis accepté ou d'un acte modifié en cours de traitement. Des droits fermés entre l'accord et la pose ont le même effet. La DPEC réduit le risque, elle ne l'efface pas.</p><h2 id=\"examen-bucco-dentaire-tiers-payant\">Quel tiers payant pour l'examen bucco-dentaire (EBD) ?</h2><p>L'examen bucco-dentaire de prévention est en tiers payant intégral, sur la part AMO et la part AMC, depuis le 1er avril 2025. Selon <a href=\"https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/pratique-tiers-payant/tiers-payant-examen-bucco-dentaire-soins\">ameli.fr</a>, le cabinet doit d'abord adhérer au dispositif Inter-AMC, puis attendre 5 jours avant d'envoyer ses premières DRE.</p><p>Inter-AMC est le dispositif commun aux complémentaires qui permet de pratiquer le tiers payant sur la part mutuelle sans signer une convention avec chaque organisme. Pour l'EBD, c'est lui qui évite le conventionnement mutuelle par mutuelle.</p><p>Le périmètre des soins qui suivent l'examen est plus étroit. Toujours selon ameli.fr, les soins consécutifs à l'EBD ne sont en tiers payant que pour les patients de 3 à 24 ans. Pour les femmes enceintes, seul l'examen est concerné.</p><p>Pour l'accueil, la conséquence est pratique. Un même parcours de prévention peut ouvrir droit au tiers payant intégral pour l'examen, puis à un autre régime pour les soins programmés ensuite. Annoncer ce partage au patient dès la prise de rendez-vous évite la discussion au moment de régler.</p><h2 id=\"delais-paiement-mutuelles-dentaire\">Quels délais de paiement attendre des mutuelles ?</h2><p>Il n'existe pas de délai de paiement unique pour toutes les mutuelles. Chaque délai vient d'un texte ou d'un contrat précis, et il faut savoir lequel s'applique. Deux repères sont sûrs, l'un côté cabinet, l'autre côté Inter-AMC.</p><p>Côté cabinet, l'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783\">article R161-47 du code de la sécurité sociale</a> encadre la transmission de la feuille de soins électronique. En cas de dispense d'avance de frais, elle est transmise dans les 3 jours ouvrés. Une FSE envoyée tard, c'est un virement qui arrive tard.</p><p>Côté complémentaires, le <a href=\"https://www.tpcomplementaire.fr/iamcps/telechargerDocument?filename=CSTE-SPECIMEN.pdf\">contrat Inter-AMC (spécimen centre de santé)</a> engage les organismes à payer sous 7 jours ouvrés après une DRE conforme. Il fixe la demande de paiement au plus tard 2 ans après les soins. Ce sont des engagements contractuels, pas des règles légales : ils valent pour les flux qui passent par Inter-AMC.</p><p>Pour les autres plateformes, les délais sont ceux de leurs propres conventions. La règle de travail est simple : noter pour chaque plateforme le délai annoncé dans sa convention, et relancer toute facture qui le dépasse.</p><h2 id=\"impayes-plusieurs-fauteuils\">Comment suivre les impayés sur plusieurs fauteuils ?</h2><p>Gérer le tiers payant dentaire sur plusieurs fauteuils ou plusieurs sites tient en une seule liste. Elle reprend toutes les factures en attente, avec un statut, un payeur et une date de relance. Tant que chaque praticien ou chaque site suit ses impayés de son côté, personne ne voit le montant total qui dort.</p><p>Le statut de chaque facture doit dire où elle en est, sans avoir à rouvrir le dossier. Quatre statuts permettent de suivre chaque facture :</p><div class=\"tbl\"><table><tr><th>Statut</th><th>Ce que ça veut dire</th><th>Que faire</th></tr><tr><td>Envoyée</td><td>FSE ou DRE transmise, pas encore de retour</td><td>Attendre jusqu'au délai de la convention</td></tr><tr><td>Rejetée</td><td>Retour NOEMIE ou réponse de la plateforme avec un motif</td><td>Lire le motif, corriger, renvoyer</td></tr><tr><td>Payée partiellement</td><td>Virement reçu, montant inférieur à l'attendu</td><td>Comparer au devis accepté et réclamer l'écart</td></tr><tr><td>Payée</td><td>Virement reçu et rapproché</td><td>Clore la facture</td></tr></table></div><p>Le rapprochement est le moment où l'on découvre les écarts. Une mutuelle peut virer un montant global pour plusieurs patients, avec un bordereau à part. Sans rapprochement quotidien, une facture impayée se cache derrière un virement qui a l'air complet. La méthode pas à pas est détaillée dans notre article sur le <a href=\"/ressources/rapprochement-bancaire-tiers-payant\">rapprochement bancaire du tiers payant</a>.</p><div class=\"callout callout--tip\"><p><strong>Le bon réflexe :</strong> une personne nommée par site pour le pointage des virements, et une seule liste partagée pour tout le centre. Le rapprochement se fait chaque jour, la relance chaque semaine.</p></div><p>Dans un centre, le rôle du gestionnaire du tiers payant dentaire est justement de tenir cette liste. Ce n'est pas une tâche annexe de l'accueil : c'est elle qui transforme les soins faits en argent encaissé.</p><h2 id=\"rejets-mutuelle-securite-sociale\">Que faire des rejets mutuelle et Sécurité sociale ?</h2><p>Un rejet se traite en trois gestes : lire le motif exact, corriger la cause, renvoyer la facture. Le motif affiché, dans le retour NOEMIE ou sur le portail de la plateforme, dit quoi corriger. Il peut s'agir de droits fermés, d'un bénéficiaire inconnu, d'un acte non couvert ou d'un montant supérieur à l'accord.</p><p>Quand un cabinet décide de mieux tenir son tiers payant, il peut buter sur un stock de rejets anciens. Il faut le reprendre avant de sécuriser le flux du jour. Sinon, les nouveaux rejets s'empilent sur les anciens, et personne ne sait plus lesquels restent récupérables. Un classement pratique se fait par payeur, puis par date des soins, en traitant d'abord les factures les plus anciennes.</p><p>Quand ces rejets et ces demandes de prise en charge prennent la soirée de l'assistante, ils peuvent être confiés. <a href=\"/metiers\">Granit</a> peut reprendre les rejets mutuelle et Sécurité sociale (lecture du motif, correction, nouvel envoi), envoyer les DPEC aux complémentaires et suivre leur réponse.</p><h2 id=\"tiers-payant-dentaire-2027\">Qu'est-ce qui change en 2027 pour le tiers payant dentaire ?</h2><p>Le <a href=\"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581\">décret n° 2026-809</a> modifie la fourchette dans laquelle est fixée la participation de l'assuré sur les soins dentaires. Le taux appliqué en 2027 n'était pas fixé au moment de la rédaction.</p><p>Pour le tiers payant, la conséquence est mécanique : si la part AMO change, la part AMC change aussi. Le reste à charge annoncé sur un devis signé en 2026 pour des soins réalisés en 2027 peut alors ne plus être juste. Les plans de traitement à cheval sur les deux années méritent une vérification au moment de la facturation.</p><p>L'évolution de ce taux et ses effets sur les devis sont détaillés dans l'article sur le <a href=\"/ressources/ticket-moderateur-2027-tiers-payant\">ticket modérateur 2027</a>. En attendant, la prudence consiste à dater chaque devis et à prévenir les patients que la répartition peut évoluer au 1er janvier 2027.</p>",
+  "tocItems": [
+    {
+      "id": "fonctionnement-tiers-payant-dentaire",
+      "label": "Comment fonctionne le tiers payant dentaire"
+    },
+    {
+      "id": "tiers-payant-dentiste-obligatoire",
+      "label": "Le tiers payant est-il obligatoire chez le dentiste ?"
+    },
+    {
+      "id": "tiers-payant-centre-dentaire",
+      "label": "Les règles en centre dentaire"
+    },
+    {
+      "id": "part-amc-prothese-dentaire",
+      "label": "Sécuriser la part AMC d'une prothèse"
+    },
+    {
+      "id": "examen-bucco-dentaire-tiers-payant",
+      "label": "Le tiers payant de l'examen bucco-dentaire"
+    },
+    {
+      "id": "delais-paiement-mutuelles-dentaire",
+      "label": "Les délais de paiement des mutuelles"
+    },
+    {
+      "id": "impayes-plusieurs-fauteuils",
+      "label": "Suivre les impayés sur plusieurs fauteuils"
+    },
+    {
+      "id": "rejets-mutuelle-securite-sociale",
+      "label": "Traiter les rejets mutuelle et Sécurité sociale"
+    },
+    {
+      "id": "tiers-payant-dentaire-2027",
+      "label": "Ce qui change en 2027"
+    }
+  ],
+  "faqItems": [
+    {
+      "question": "Le tiers payant est-il obligatoire chez le dentiste ?",
+      "answer": "Non, pas de façon générale pour un chirurgien-dentiste libéral : le tiers payant sur la part mutuelle dépend des conventions qu'il signe avec les complémentaires. Certaines situations imposent la dispense d'avance de frais, comme l'examen bucco-dentaire de prévention, en tiers payant intégral depuis le 1er avril 2025."
+    },
+    {
+      "question": "Un centre dentaire peut-il demander de payer la prothèse avant la pose ?",
+      "answer": "Avant toute demande de paiement anticipé, vérifiez la liste des frais interdits en centre de santé, sur laquelle porte le contrôle de l'Assurance maladie. Le reste à charge éventuel du patient doit figurer sur le devis qu'il a signé. Une demande de prise en charge acceptée avant les soins permet d'annoncer ce montant avec précision."
+    },
+    {
+      "question": "Le tiers payant s'applique-t-il aux prothèses et aux implants ?",
+      "answer": "Il peut s'appliquer, mais sur la part mutuelle il dépend de la complémentaire et de sa réponse à la demande de prise en charge. Pour une prothèse ou un implant, la méthode la plus sûre est d'obtenir l'accord de la mutuelle sur le devis avant de commencer les soins. Cet accord réduit le risque d'impayé sans le supprimer."
+    },
+    {
+      "question": "Comment suivre les impayés mutuelles sur plusieurs fauteuils ou plusieurs sites ?",
+      "answer": "Tenez une seule liste pour tout le centre, avec pour chaque facture un statut, un payeur et une date de relance. Rapprochez les virements chaque jour avec les bordereaux, et relancez chaque semaine les factures qui dépassent le délai de la convention. Nommez une personne responsable du pointage sur chaque site."
+    }
+  ],
+  "sources": [
+    {
+      "label": "service-public.fr · 100 % Santé : reste à charge zéro",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F34729"
+    },
+    {
+      "label": "legifrance.gouv.fr · Agrément ARS de l'activité dentaire en centre de santé",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567907"
+    },
+    {
+      "label": "ameli.fr · Tiers payant de l'examen bucco-dentaire et des soins",
+      "url": "https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/pratique-tiers-payant/tiers-payant-examen-bucco-dentaire-soins"
+    },
+    {
+      "label": "legifrance.gouv.fr · Article R161-47 du code de la sécurité sociale",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783"
+    },
+    {
+      "label": "tpcomplementaire.fr · Contrat Inter-AMC, spécimen centre de santé",
+      "url": "https://www.tpcomplementaire.fr/iamcps/telechargerDocument?filename=CSTE-SPECIMEN.pdf"
+    },
+    {
+      "label": "legifrance.gouv.fr · Décret n° 2026-809",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581"
+    }
+  ],
+  "figures": [
+    {
+      "id": "devis-encaissement",
+      "type": "etapes",
+      "titre": "Un dossier de prothèse, du devis au virement",
+      "legende": "La demande de prise en charge, avant les soins, décide si la part mutuelle sera payée.",
+      "colonnes": [],
+      "elements": [
+        {
+          "label": "Vérifier les droits",
+          "detail": "Carte Vitale et carte de tiers payant à jour",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Devis et panier",
+          "detail": "Le bon panier 100 % Santé",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "DPEC à la mutuelle",
+          "detail": "Accord avant de planifier les soins",
+          "valeurs": [],
+          "focus": true
+        },
+        {
+          "label": "Pose et facture",
+          "detail": "FSE à l'AMO, DRE à l'AMC",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Paiements",
+          "detail": "Virements de la caisse et de la mutuelle",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Rapprochement",
+          "detail": "Chaque virement pointé le jour même",
+          "valeurs": [],
+          "focus": false
+        }
+      ]
+    }
+  ],
+  "couverture": {
+    "scene": "statuts",
+    "titre": "Tiers payant dentaire",
+    "repere": "Suivi des factures",
+    "elements": [
+      {
+        "label": "Examen EBD",
+        "etat": "fait"
+      },
+      {
+        "label": "Soins conservateurs",
+        "etat": "fait"
+      },
+      {
+        "label": "Couronne",
+        "etat": "attente"
+      },
+      {
+        "label": "Bridge",
+        "etat": "alerte"
+      }
+    ],
+    "badge": null,
+    "marque": null,
+    "accroche": {
+      "debut": "Du devis signé",
+      "fin": "au virement pointé."
+    },
+    "en": {
+      "titre": "Dental direct billing",
+      "repere": "Invoice tracking",
+      "labels": [
+        "Dental exam",
+        "Fillings",
+        "Crown",
+        "Bridge"
+      ],
+      "badge": null
+    }
+  },
+  "internalLinks": [
+    {
+      "id": "T0",
+      "slug": "tiers-payant-professionnels-de-sante",
+      "anchor": "tiers payant des professionnels de santé",
+      "type": "parent"
+    },
+    {
+      "id": "R4",
+      "slug": "dentaire-paniers-100-sante-tiers-payant",
+      "anchor": "paniers 100 % Santé dentaire",
+      "type": "enfant"
+    },
+    {
+      "id": "R1",
+      "slug": "orthodontie-facturation-traitements-longs",
+      "anchor": "facturation de l'orthodontie",
+      "type": "enfant"
+    },
+    {
+      "id": "X1",
+      "slug": "ticket-moderateur-2027-tiers-payant",
+      "anchor": "ticket modérateur 2027",
+      "type": "sœur"
+    },
+    {
+      "id": "C0",
+      "slug": "rapprochement-bancaire-tiers-payant",
+      "anchor": "rapprochement bancaire du tiers payant",
+      "type": "transverse"
+    },
+    {
+      "id": "A13",
+      "slug": "mutuelle-quel-portail",
+      "anchor": "savoir par quel portail passe une mutuelle",
+      "type": "outil"
+    }
+  ],
+  "liensEntrants": [],
+  "remplace": [],
+  "verticales": [
+    "dentaire"
+  ],
+  "encart": {
+    "titre": "Vos rejets et vos prises en charge, repris pour vous",
+    "fin": "Les rejets et les demandes de prise en charge, Granit peut s'en occuper.",
+    "texteFin": "Vous gardez le fauteuil et l'accueil. Granit peut reprendre vos rejets mutuelle, envoyer vos demandes de prise en charge et suivre les réponses.",
+    "etapes": [
+      "Vous nous montrez vos rejets en attente",
+      "On regarde ensemble ce qui peut être repris",
+      "Vous décidez de ce que Granit prend en charge"
+    ],
+    "rassure": "Démo de 20 min · sans engagement"
+  },
+  "moteur": {
+    "model": "claude-opus-5-5",
+    "genereLe": "2026-12-17T13:28:38.242Z",
+    "avertissements": [
+      "aucune citation (facultative)",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567907",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783",
+      "source non vérifiable (403) : https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/pratique-tiers-payant/tiers-payant-examen-bucco-dentaire-soins",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581"
+    ],
+    "relecture": {
+      "verdict": "humain",
+      "tours": 2,
+      "model": "claude-opus-5-5",
+      "le": "2026-12-17T13:34:59.570Z"
+    }
+  }
+}

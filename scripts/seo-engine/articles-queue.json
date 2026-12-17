@@ -4190,7 +4190,7 @@
       "prise en charge prothèse dentaire mutuelle"
     ],
     "searchVolume": 0,
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Pilier métier",
     "parentSlug": "tiers-payant-professionnels-de-sante",
@@ -4285,7 +4285,8 @@
       "dentaire"
     ],
     "auteur": "laura",
-    "unsplashQuery": "dental clinic reception"
+    "unsplashQuery": "dental clinic reception",
+    "publishedAt": "2026-12-17"
   },
   {
     "id": "F0",

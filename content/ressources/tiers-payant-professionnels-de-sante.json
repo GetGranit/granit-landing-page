@@ -213,6 +213,11 @@
       "slug": "rapprochement-bancaire-tiers-payant",
       "anchor": "rapprochement bancaire du tiers payant",
       "type": "enfant"
+    },
+    {
+      "slug": "tiers-payant-dentaire",
+      "anchor": "tiers payant dentaire",
+      "type": "enfant"
     }
   ],
   "remplace": [],

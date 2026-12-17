@@ -220,6 +220,11 @@
       "slug": "rapprochement-bancaire-tiers-payant",
       "anchor": "Rapprochement bancaire du tiers payant : méthode et tableau de suivi",
       "type": "soeur"
+    },
+    {
+      "slug": "tiers-payant-dentaire",
+      "anchor": "Tiers payant dentaire : du devis à l'encaissement, pour cabinets et centres dentaires",
+      "type": "soeur"
     }
   ],
   "remplace": [],
