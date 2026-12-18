@@ -4354,6 +4354,78 @@
     "auteur": "laura"
   },
   {
+    "id": "X8",
+    "slug": "securiser-acces-portails-tiers-payant",
+    "category": "conformite",
+    "title": "Sécuriser les accès aux portails de tiers payant : la checklist d'équipe après la sanction de la CNIL",
+    "primaryKeyword": "sécuriser accès portail tiers payant",
+    "keywordCluster": [
+      "sécurité portail mutuelle",
+      "double authentification portail tiers payant",
+      "compte nominatif portail almerys viamedis",
+      "fuite de données tiers payant",
+      "mot de passe portail mutuelle"
+    ],
+    "searchVolume": 0,
+    "unsplashQuery": "office computer security password",
+    "status": "pending",
+    "wave": 4,
+    "level": "Fille",
+    "parentSlug": "tiers-payant-professionnels-de-sante",
+    "reader": "Gérant ou direction administrative d'une structure de santé, et personne chargée du tiers payant (magasin d'optique, centre auditif, cabinet ou centre dentaire, centre de santé, officine, clinique, laboratoire)",
+    "role": "Crédibilité",
+    "granitData": "—",
+    "cta": "Parlons de votre tiers payant",
+    "toValidate": "Actualité issue de la veille : https://app.notion.com/p/43aba273162f8164a59cd0bf16b1fec4 — source : https://www.mlex.com/mlex/data-privacy-security/articles/2568109. Pas de date d'effet. À vérifier : la sanction n'est pas encore prononcée (8 M€ pour Viamedis et 6 M€ pour Almerys sont des propositions du rapporteur, rapportées par L'Agefi) : ne présenter aucun montant comme définitif, ne rien chiffrer sans source datée. Le vol de janvier 2024 est parti d'un compte de professionnel de santé hameçonné : citer la CNIL ou une source primaire. Double authentification « désormais imposée par Almerys » : à confirmer. Article multi-métiers, exemples tirés de chaque métier de `verticales`. Granit : simple offre hors optique et audio, aucune affirmation de sécurité non validée (HDS à trancher avant toute mention).",
+    "primaryKeywordMeasured": false,
+    "faqQuestions": [
+      "Comment sécuriser l'accès de l'équipe aux portails des mutuelles ?",
+      "Faut-il un compte nominatif par collaborateur sur Almerys ou Viamedis ?",
+      "Que faire quand un salarié quitte la structure ?",
+      "Que faire si l'on soupçonne un identifiant de portail compromis ?",
+      "Où sont les identifiants des portails : sur un post-it, un tableur partagé ?"
+    ],
+    "internalLinks": [
+      {
+        "id": "T0",
+        "slug": "tiers-payant-professionnels-de-sante",
+        "anchor": "tiers payant des professionnels de santé",
+        "type": "parent"
+      },
+      {
+        "id": "A0",
+        "slug": "portails-tiers-payant",
+        "anchor": "portails de tiers payant",
+        "type": "transverse"
+      },
+      {
+        "id": "A2",
+        "slug": "portail-almerys",
+        "anchor": "portail Almerys",
+        "type": "sœur"
+      },
+      {
+        "id": "A1",
+        "slug": "portail-viamedis",
+        "anchor": "portail Viamedis",
+        "type": "sœur"
+      },
+      {
+        "id": "V3",
+        "slug": "cyberattaque-officine-reflexes-72-heures",
+        "anchor": "réflexes des 72 premières heures après une cyberattaque",
+        "type": "transverse"
+      }
+    ],
+    "verticales": [
+      "optique",
+      "dentaire",
+      "centres",
+      "pharmacie",
+      "cliniques"
+    ]
+  },
+  {
     "id": "AU0",
     "slug": "tiers-payant-audioprothesiste",
     "category": "guide-tiers-payant",
