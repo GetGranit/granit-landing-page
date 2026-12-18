@@ -4297,7 +4297,7 @@
     "keywordCluster": [],
     "searchVolume": 0,
     "unsplashQuery": "dictionary glossary desk",
-    "status": "pending",
+    "status": "published",
     "wave": 2,
     "level": "Pilier",
     "parentSlug": "tiers-payant-professionnels-de-sante",
@@ -4351,7 +4351,8 @@
       "pharmacie",
       "cliniques"
     ],
-    "auteur": "laura"
+    "auteur": "laura",
+    "publishedAt": "2026-12-18"
   },
   {
     "id": "X8",

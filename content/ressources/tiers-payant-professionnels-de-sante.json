@@ -218,6 +218,11 @@
       "slug": "tiers-payant-dentaire",
       "anchor": "tiers payant dentaire",
       "type": "enfant"
+    },
+    {
+      "slug": "glossaire-tiers-payant",
+      "anchor": "glossaire du tiers payant",
+      "type": "enfant"
     }
   ],
   "remplace": [],

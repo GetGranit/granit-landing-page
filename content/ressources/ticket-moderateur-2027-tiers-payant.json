@@ -309,6 +309,11 @@
       "slug": "tiers-payant-dentaire",
       "anchor": "tiers payant dentaire",
       "type": "soeur"
+    },
+    {
+      "slug": "glossaire-tiers-payant",
+      "anchor": "Glossaire du tiers payant : AMO, AMC, NOEMIE, DRE, PEC et les autres sigles",
+      "type": "soeur"
     }
   ],
   "remplace": [],

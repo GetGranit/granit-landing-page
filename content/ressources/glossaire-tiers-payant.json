@@ -1,0 +1,227 @@
+{
+  "slug": "glossaire-tiers-payant",
+  "id": "F0",
+  "category": "glossaire",
+  "categoryName": "Glossaire",
+  "type": "standard",
+  "plateforme": null,
+  "title": "Glossaire du tiers payant : AMO, AMC, NOEMIE, DRE, PEC et les autres sigles",
+  "seoTitle": "Glossaire tiers payant : AMO, AMC, NOEMIE, DRE, PEC",
+  "primaryKeyword": "glossaire tiers payant",
+  "keywordCluster": [],
+  "parentSlug": "tiers-payant-professionnels-de-sante",
+  "level": "Pilier",
+  "author": null,
+  "reviewer": null,
+  "datePublished": "2026-12-18",
+  "dateModified": "2026-12-18",
+  "checkedOn": null,
+  "wordCount": 2613,
+  "readTime": 11,
+  "metaDescription": "Le glossaire du tiers payant pour l'accueil et la facturation : AMO, AMC, PEC, FSE, ARL, NOEMIE, DRE définis en une phrase, avec un exemple par métier.",
+  "contentHtml": "<p><strong>Ce glossaire du tiers payant définit les sigles d'une journée de facturation : AMO, AMC, OCAM, PEC, DPEC, FSE, ARL, NOEMIE, DRE, Inter-AMC et ROC.</strong> Chaque terme est défini en une phrase, puis illustré par métier : optique et audio, dentaire, centres de santé, officine, clinique et laboratoire. Le but n'est pas d'apprendre des sigles par cœur. C'est de savoir à quelle étape du dossier chacun se situe, et donc où chercher quand un paiement manque.</p><p>Le point de départ est simple. Le tiers payant est la dispense d'avance de frais : le patient ne paie pas tout ou partie de la somme. Le professionnel est payé directement par l'Assurance maladie, la complémentaire ou les deux, selon <a href=\"https://www.service-public.fr/particuliers/vosdroits/F167\">service-public.fr</a>. Tous les sigles qui suivent décrivent une étape de ce paiement indirect.</p><div class=\"key-takeaways\"><strong>L'essentiel</strong><ul><li>L'AMO est la part de la Sécurité sociale, l'AMC celle de la complémentaire. L'OCAM est l'organisme qui porte cette AMC (mutuelle, institution de prévoyance ou société d'assurance).</li><li>Les sigles suivent le trajet d'une facture : PEC avant l'acte, FSE ou DRE à la facturation. Viennent ensuite l'ARL à la réception du lot, NOEMIE au retour, puis le lettrage du virement.</li><li>En dispense d'avance de frais, la FSE se transmet dans les 8 jours ouvrés (article R161-47 du code de la sécurité sociale).</li><li>Un ARL positif ne veut pas dire « payé » : seul le retour confirme le paiement ou le rejet.</li><li>Pour chaque rejet, notez l'étape et le motif exact avant de corriger : c'est ce qui dit quoi reprendre.</li></ul></div><h2 id=\"amo-amc-ocam\">Que veulent dire AMO, AMC et OCAM ?</h2><p>L'AMO (assurance maladie obligatoire) est la part du remboursement payée par la Sécurité sociale, via la caisse du patient. L'AMC (assurance maladie complémentaire) est la part payée par la complémentaire santé du patient. L'OCAM (organisme complémentaire d'assurance maladie) désigne l'organisme qui porte cette AMC : une mutuelle, une institution de prévoyance ou une société d'assurance.</p><p>Les mêmes notions changent de nom selon le logiciel ou le portail. RO (régime obligatoire) et RC (régime complémentaire) peuvent apparaître sur les écrans de facturation. On parle aussi de part obligatoire et de part complémentaire. À l'accueil, on dit aussi « la Sécu » et « la mutuelle », même quand l'organisme n'est pas une mutuelle au sens juridique.</p><p>Deux termes complètent ce trio. Le ticket modérateur est la partie du tarif de base que l'AMO ne rembourse pas. La complémentaire le couvre en tout ou partie, selon le contrat. Le reste à charge est ce que le patient paie lui-même, une fois la part AMO et la part AMC déduites.</p><h3>Ce que AMO et AMC recouvrent dans chaque métier</h3><div class=\"tbl\"><table><tr><th>Métier</th><th>Part AMO</th><th>Part AMC</th></tr><tr><td>Optique et audio</td><td>Remboursée sur la base des codes LPP (liste des produits et prestations)</td><td>Selon le contrat du client, demandée par une PEC sur un portail de tiers payant</td></tr><tr><td>Dentaire</td><td>Sur les actes cotés en CCAM (classification commune des actes médicaux)</td><td>Selon le panier 100 % Santé retenu sur le devis et le contrat du patient</td></tr><tr><td>Centre de santé</td><td>Tiers payant obligatoire sur cette part, selon l'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567936\">article L6323-1-7 du code de la santé publique</a></td><td>Selon les accords passés avec les complémentaires, dont Inter-AMC</td></tr><tr><td>Officine</td><td>Carte Vitale exigée pour le tiers payant depuis juin 2025, sauf exceptions, selon <a href=\"https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation\">ameli.fr</a></td><td>Lue sur l'attestation de la complémentaire du patient</td></tr><tr><td>Clinique et laboratoire</td><td>Facturée sur le séjour ou sur les actes de biologie</td><td>Clinique : demande de prise en charge hospitalière ; laboratoire : selon la complémentaire</td></tr></table></div><p>Deux autres sigles reviennent sur les attestations : la C2S (complémentaire santé solidaire) et l'AME (aide médicale de l'État). Pour la C2S, la part complémentaire peut être gérée par la caisse ou par un organisme choisi par l'assuré. Lisez l'attestation avant de facturer : c'est elle qui dit à qui envoyer la part complémentaire.</p><h2 id=\"tiers-payant-integral\">Tiers payant ou tiers payant intégral : quelle différence ?</h2><p>Le tiers payant partiel ne dispense le patient que de la part AMO. Le tiers payant intégral le dispense de la part AMO et de la part AMC. Dans le premier cas, le patient paie la part complémentaire puis se fait rembourser par sa complémentaire. Dans le second, la structure attend deux paiements pour la même facture.</p><p>Cette différence se voit sur la trésorerie. En tiers payant intégral, une facture donne deux flux, vers deux organismes différents, avec deux retours à suivre et deux virements à pointer. Une part peut être payée et l'autre rejetée : la facture n'est soldée que lorsque les deux parts le sont. Le guide du <a href=\"/ressources/tiers-payant-professionnels-de-sante\">tiers payant des professionnels de santé</a> détaille ce fonctionnement d'ensemble.</p><h3>Exemples par métier</h3><ul><li><strong>Dentaire :</strong> l'EBD (examen bucco-dentaire de prévention) est en tiers payant intégral, AMO et AMC, depuis le 1er avril 2025, selon <a href=\"https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/pratique-tiers-payant/tiers-payant-examen-bucco-dentaire-soins\">ameli.fr</a>. Les soins consécutifs ne le sont que pour les 3-24 ans.</li><li><strong>Centre de santé :</strong> le tiers payant sur la part AMO est une obligation ; la part AMC dépend des accords avec les complémentaires.</li><li><strong>Officine :</strong> le tiers payant contre génériques lie la dispense d'avance à l'acceptation du générique, comme l'explique <a href=\"https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/tiers-payant-generiques\">ameli.fr</a>.</li><li><strong>Optique et audio :</strong> le tiers payant intégral passe par la PEC de la complémentaire. En audio, la carte Vitale est exigée pour le tiers payant depuis le 1er janvier 2025, selon l'<a href=\"https://www.ameli.fr/professionnel-de-la-lpplatm/textes-reference/conventions-nationales-avenants/la-convention-des-audioprothesistes-et-ses-avenants/avenant-1-la-convention-des-audioprothesistes-lutte-contre-la-fraude\">avenant 1 à la convention des audioprothésistes</a>.</li><li><strong>Clinique :</strong> le forfait journalier hospitalier est dû aussi le jour de sortie, selon <a href=\"https://www.ameli.fr/assure/remboursements/reste-charge/forfait-hospitalier\">ameli.fr</a>. Il fait partie des lignes à vérifier au bureau des entrées avant de facturer la part complémentaire.</li></ul><h2 id=\"pec-dpec\">Qu'est-ce qu'une PEC et une DPEC ?</h2><p>Une PEC (prise en charge) est l'accord d'une complémentaire sur le montant qu'elle paiera pour un acte, un équipement ou un séjour, avant la facture. La DPEC (demande de prise en charge) est la demande envoyée pour obtenir cet accord. Dans la pratique, on dit aussi « faire une PEC » pour dire « envoyer la demande ».</p><p>La réponse prend un statut, par exemple : accord, accord sous réserve (une pièce manque ou un montant est revu), en instance (la demande attend un traitement) ou refus. C'est ce statut, pas le devis, qui dit ce que la complémentaire paiera. Les libellés exacts changent d'un portail à l'autre : gardez celui qui s'affiche, mot pour mot.</p><h3>Où se fait la demande selon le métier</h3><ul><li><strong>Optique et audio :</strong> sur le portail de la plateforme de tiers payant indiquée sur la carte du client (Almerys, Viamedis, Santéclair, Kalixia…), à partir du devis normalisé. Notre <a href=\"/ressources/portails-tiers-payant\">annuaire des portails de tiers payant</a> détaille chaque écran, et l'outil <a href=\"/ressources/mutuelle-quel-portail\">ma mutuelle passe par quel portail</a> aide à trouver le bon.</li><li><strong>Dentaire :</strong> à partir du devis prothétique ou du plan de traitement d'orthodontie, envoyé à la complémentaire. En orthodontie, la facturation suit les semestres de traitement.</li><li><strong>Centre de santé :</strong> les mêmes demandes qu'en cabinet, selon les spécialités du centre, par exemple le dentaire ou l'ophtalmologie.</li><li><strong>Clinique :</strong> la demande de prise en charge hospitalière part vers la complémentaire à l'admission. Sa réponse est un engagement de paiement, qui fixe ce qu'elle réglera sur le séjour.</li><li><strong>Officine et laboratoire :</strong> pas de demande préalable dans le cas général. Les droits se lisent sur la carte Vitale et sur l'attestation de la complémentaire.</li></ul><h2 id=\"fse-sesam-vitale-arl\">Que veulent dire FSE, SESAM-Vitale et ARL ?</h2><p>La FSE (feuille de soins électronique) est la facture transmise à l'Assurance maladie sous forme de fichier, depuis le logiciel du professionnel. SESAM-Vitale est le système qui permet de la produire et de la sécuriser avec la carte Vitale du patient et la carte du professionnel. L'ARL (accusé de réception logique) est la réponse de la caisse qui confirme qu'un lot de FSE est arrivé et peut être lu.</p><p>Le délai d'envoi se compte en jours ouvrés. Selon l'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783\">article R161-47 du code de la sécurité sociale</a>, en dispense d'avance de frais, la FSE est transmise dans les 8 jours ouvrés. Un dépassement n'entraîne pas de déchéance. Le même article prévoit la conservation des FSE et des ARL pendant au moins 90 jours.</p><p>Un ARL peut être positif ou négatif. Un ARL négatif signale un lot qui n'a pas pu être traité. Les FSE qu'il contient doivent alors être réémises, comme le rappelle la page d'<a href=\"https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi\">ameli.fr sur la télétransmission des FSE</a>. Un lot est un ensemble de FSE envoyées ensemble. Un concentrateur est l'intermédiaire technique qui peut acheminer ces lots vers les caisses, par exemple pour un laboratoire.</p><p>Le mode dégradé désigne une facturation faite sans lecture de la carte Vitale du patient. Il suit des règles particulières et touche directement le tiers payant. En officine, la carte Vitale est exigée depuis juin 2025, avec des exceptions : AME, nourrissons de moins de 3 mois, résidents d'EHPAD, demandeurs d'asile. En audio, elle l'est depuis le 1er janvier 2025.</p><div class=\"callout callout--warn\"><p><strong>Le piège :</strong> un ARL positif dit que le lot est reçu et lisible, pas que la facture sera payée. Le paiement ou le rejet arrive plus tard, dans le retour.</p></div><h2 id=\"noemie\">Qu'est-ce que NOEMIE et que dit un retour ?</h2><p>NOEMIE (norme ouverte d'échanges entre la maladie et les intervenants extérieurs) est le format des retours de l'Assurance maladie. Elle les envoie au logiciel du professionnel après traitement des factures. Un retour NOEMIE dit, facture par facture, ce qui a été payé, ce qui a été rejeté et pour quel motif. C'est lui, et non l'ARL, qui confirme le paiement.</p><p>Le logiciel lit ces retours et met à jour le statut de chaque facture. Quand le montant payé diffère du montant facturé, on parle d'écart ; quand la facture n'est pas payée, de rejet. Les pages consultées ne donnent pas de liste publique des libellés de rejet : tant que le motif n'est pas lu, chaque cause reste une hypothèse. Le guide sur le <a href=\"/ressources/codes-rejets-noemie\">rejet NOEMIE</a> détaille comment corriger et relancer.</p><p>Une facture AMO passe donc par quatre étapes : envoi de la FSE en lot, ARL de la caisse, retour NOEMIE, rapprochement du virement.</p><div data-figure=\"trajet-facture\"></div><p>Les complémentaires renvoient elles aussi leurs réponses, par leurs propres canaux ou par les plateformes de tiers payant. Les noms varient d'un organisme à l'autre ; la logique reste la même : un statut par facture, à rapprocher du virement reçu.</p><h2 id=\"dre-inter-amc-roc\">Que désignent DRE, Inter-AMC et ROC ?</h2><p>La DRE (demande de remboursement électronique) est le flux qui transmet la part complémentaire d'une facture à l'organisme complémentaire. Inter-AMC est le dispositif commun des complémentaires pour le tiers payant. Un professionnel ou un centre y adhère par contrat, puis envoie ses DRE dans ce cadre. ROC (remboursement des organismes complémentaires) est le dispositif prévu pour les établissements de santé.</p><p>Le <a href=\"https://www.tpcomplementaire.fr/iamcps/telechargerDocument?filename=CSTE-SPECIMEN.pdf\">contrat Inter-AMC, dans son spécimen « Centre de santé »</a>, prévoit un paiement sous 7 jours ouvrés après une DRE conforme. Il fixe aussi une demande au plus tard 2 ans après les soins. Ce sont des engagements du contrat, pas une règle fixée par la loi. Lisez votre propre contrat avant de vous y référer dans une relance.</p><p>En dentaire, l'EBD montre l'ordre à respecter : adhérer à Inter-AMC, puis attendre 5 jours avant les premières DRE, selon la page ameli.fr citée plus haut. En centre de santé, la part complémentaire peut passer par Inter-AMC.</p><p>Pour les établissements, ROC regroupe plusieurs services, dont IDB (identification des droits du bénéficiaire), SIM et CLC, décrits sur <a href=\"https://www.sesam-vitale.fr/roc-es\">sesam-vitale.fr</a>. En clinique privée, le dispositif en était à ses débuts : la <a href=\"https://www.fhpmco.fr/2025/07/21/roc-place-aux-cliniques-et-hopitaux-prives/\">FHP-MCO</a> évoquait deux établissements pilotes à la rentrée 2025, sans obligation. Tant que votre établissement n'est pas raccordé, la demande de prise en charge hospitalière et l'engagement de paiement restent la règle.</p><h2 id=\"rejet-retour-bordereau\">Rejet, retour, bordereau : quel mot pour quoi ?</h2><p>Un rejet est une facture que l'organisme refuse de payer en l'état, avec un motif. Un retour est le message qui transporte la réponse, positive ou négative. Un bordereau est la liste des factures réglées par un même virement : c'est lui qui dit quelles factures un virement solde.</p><p>Trois termes servent ensuite au suivi. Le lettrage consiste à associer chaque ligne d'un virement à la facture qu'elle règle ; la méthode du <a href=\"/ressources/rapprochement-bancaire-tiers-payant\">rapprochement bancaire du tiers payant</a> le détaille. Un impayé est une facture ni payée ni rejetée après le délai attendu. La balance âgée classe les créances de tiers payant par ancienneté. Le titulaire d'officine ou la direction y voit ce qui vieillit, comme le montre notre article sur la <a href=\"/ressources/officine-balance-agee-tiers-payant\">balance âgée en officine</a>.</p><h3>Traiter un rejet, dans l'ordre</h3><ol class=\"steps\"><li><strong>Lire le motif exact.</strong> Notez le libellé tel qu'il s'affiche, avec l'étape où il apparaît (ARL, retour NOEMIE, réponse de la complémentaire).</li><li><strong>Vérifier la donnée en cause.</strong> Droits du patient, numéro d'adhérent, code de l'acte ou du produit, date des soins.</li><li><strong>Corriger et renvoyer.</strong> Réémettre la facture corrigée, sans doubler la part déjà payée par l'autre organisme.</li><li><strong>Pointer le paiement.</strong> Retrouver la facture sur le bordereau du virement suivant et la lettrer.</li></ol><p>Quand ces rejets s'accumulent, la lecture du motif et le renvoi peuvent manquer de temps. En optique et en audio, des agents <a href=\"/metiers\">Granit</a> reprennent les rejets dans les logiciels que l'équipe utilise déjà. Ils lisent le motif, corrigent, renvoient puis pointent les virements. Dans les autres métiers, ce travail peut leur être confié sur les rejets.</p><h2 id=\"sigles-par-metier\">Quels termes du tiers payant sont propres à chaque métier ?</h2><p>Les sigles communs ne suffisent pas : chaque métier a ses propres termes, qui peuvent expliquer un rejet. Le tableau ci-dessous en donne une sélection, avec ce qu'ils désignent. Pour le 100 % Santé, la page de <a href=\"https://www.service-public.fr/particuliers/vosdroits/F34729\">service-public.fr</a> présente les paniers des trois secteurs concernés.</p><div class=\"tbl\"><table><tr><th>Métier</th><th>Termes</th><th>Ce qu'ils désignent</th></tr><tr><td>Optique</td><td>Devis normalisé, panier A / panier B, codes LPP</td><td>Le devis remis avant l'équipement ; l'offre 100 % Santé (A) ou à tarifs libres (B) ; les codes qui identifient verres et monture</td></tr><tr><td>Audio</td><td>Classe I / classe II, essai, ADRi</td><td>L'offre 100 % Santé (classe I) ou à tarifs libres (classe II) ; la période d'essai avant la facture ; la consultation en ligne des droits AMO</td></tr><tr><td>Dentaire</td><td>Reste à charge zéro, maîtrisé, tarifs libres ; EBD ; semestre</td><td>Les trois paniers 100 % Santé ; l'examen bucco-dentaire de prévention ; l'unité de facturation de l'orthodontie</td></tr><tr><td>Centre de santé</td><td>Agrément ARS, accord national, rémunération forfaitaire</td><td>L'autorisation exigée pour certaines activités ; l'accord signé avec l'Assurance maladie ; le financement qui s'ajoute aux actes</td></tr><tr><td>Officine</td><td>LGO, tiers payant contre génériques, lot</td><td>Le logiciel de gestion d'officine ; la dispense d'avance liée au générique ; l'ensemble de FSE envoyé en une fois</td></tr><tr><td>Clinique</td><td>Admission, FINESS, code DMT, norme B2</td><td>L'entrée du patient ; le numéro de l'établissement ; la discipline médico-tarifaire ; le format de facturation à l'Assurance maladie</td></tr><tr><td>Laboratoire</td><td>Concentrateur, lettrage, facturation aux établissements</td><td>L'intermédiaire de télétransmission ; l'association paiement-facture ; les analyses facturées à une clinique ou un hôpital</td></tr></table></div><p>Un même mot peut changer de sens d'un métier à l'autre. « Lot » désigne un envoi de FSE en officine ou au laboratoire ; « panier » désigne une offre 100 % Santé en optique et en dentaire. Dans une équipe qui facture pour plusieurs activités, mieux vaut préciser le contexte à chaque fois.</p><h2 id=\"termes-2027\">Quels termes pèseront plus en 2027 ?</h2><p>Les termes liés à la part complémentaire vont compter davantage à partir du 1er janvier 2027. Le <a href=\"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581\">décret n° 2026-809</a> relève la participation de l'assuré à cette date. Concrètement, une part plus grande de chaque facture se joue côté complémentaire. Plus de montants passent par une DRE, une PEC ou un portail, donc plus de montants exposés à un rejet AMC.</p><p>Les mots à surveiller sont donc : ticket modérateur, part complémentaire, reste à charge, DRE et réponse de la complémentaire. Les textes consultés ne fixent pas encore le taux applicable : ne vous fiez à aucun chiffre tant qu'il n'est pas publié. L'article sur le <a href=\"/ressources/ticket-moderateur-2027-tiers-payant\">ticket modérateur 2027</a> suit ce que les textes changent pour le tiers payant.</p><div class=\"callout callout--tip\"><p><strong>Le bon réflexe :</strong> pour chaque rejet, notez le sigle de l'étape (PEC, FSE, ARL, NOEMIE, DRE) et le motif exact. En quelques semaines, vous voyez à quelle étape vos dossiers bloquent, et donc où agir en premier.</p></div><p>Ce glossaire suit la logique d'un dossier : un sigle correspond à une étape, une étape à un document, un document à une vérification. Quand un paiement manque, la première question n'est pas « que s'est-il passé ? », mais « à quelle étape le dossier s'est-il arrêté ? ».</p>",
+  "tocItems": [
+    {
+      "id": "amo-amc-ocam",
+      "label": "AMO, AMC et OCAM"
+    },
+    {
+      "id": "tiers-payant-integral",
+      "label": "Tiers payant ou tiers payant intégral"
+    },
+    {
+      "id": "pec-dpec",
+      "label": "PEC et DPEC"
+    },
+    {
+      "id": "fse-sesam-vitale-arl",
+      "label": "FSE, SESAM-Vitale et ARL"
+    },
+    {
+      "id": "noemie",
+      "label": "NOEMIE et les retours"
+    },
+    {
+      "id": "dre-inter-amc-roc",
+      "label": "DRE, Inter-AMC et ROC"
+    },
+    {
+      "id": "rejet-retour-bordereau",
+      "label": "Rejet, retour, bordereau"
+    },
+    {
+      "id": "sigles-par-metier",
+      "label": "Les termes propres à chaque métier"
+    },
+    {
+      "id": "termes-2027",
+      "label": "Les termes qui pèseront plus en 2027"
+    }
+  ],
+  "faqItems": [
+    {
+      "question": "Que veulent dire AMO, AMC et OCAM ?",
+      "answer": "L'AMO (assurance maladie obligatoire) est la part du remboursement payée par la Sécurité sociale. L'AMC (assurance maladie complémentaire) est la part payée par la complémentaire santé du patient. L'OCAM (organisme complémentaire d'assurance maladie) est l'organisme qui porte cette AMC : une mutuelle, une institution de prévoyance ou une société d'assurance."
+    },
+    {
+      "question": "Qu'est-ce qu'une DPEC ?",
+      "answer": "Une DPEC est une demande de prise en charge, envoyée à une complémentaire avant la facture. Elle sert à savoir ce qu'elle paiera sur un acte, un équipement ou un séjour. La réponse prend un statut, par exemple accord, accord sous réserve, en instance ou refus. C'est ce statut, et non le devis, qui engage la complémentaire."
+    },
+    {
+      "question": "Qu'est-ce que NOEMIE ?",
+      "answer": "NOEMIE (norme ouverte d'échanges entre la maladie et les intervenants extérieurs) est le format des retours de l'Assurance maladie. Elle les envoie au logiciel du professionnel après traitement des factures. Un retour NOEMIE indique, facture par facture, ce qui a été payé, ce qui a été rejeté et pour quel motif. C'est lui qui confirme le paiement, pas l'accusé de réception du lot."
+    },
+    {
+      "question": "Quelle différence entre tiers payant et tiers payant intégral ?",
+      "answer": "Le tiers payant partiel dispense le patient d'avancer la seule part AMO, celle de la Sécurité sociale. Le tiers payant intégral le dispense aussi de la part AMC, celle de la complémentaire. En tiers payant intégral, la structure attend donc deux paiements pour une même facture, avec deux retours à suivre."
+    },
+    {
+      "question": "Qu'est-ce qu'un ARL ?",
+      "answer": "L'ARL (accusé de réception logique) est la réponse de la caisse qui confirme qu'un lot de feuilles de soins électroniques est arrivé et peut être lu. Un ARL négatif signale un lot non traité : les FSE qu'il contient doivent être réémises. Un ARL positif ne garantit pas le paiement, qui est confirmé plus tard par le retour."
+    }
+  ],
+  "sources": [
+    {
+      "label": "service-public.fr · Tiers payant",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F167"
+    },
+    {
+      "label": "legifrance.gouv.fr · Article L6323-1-7 du code de la santé publique",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567936"
+    },
+    {
+      "label": "ameli.fr · Pharmacien : modalités et règles de facturation du tiers payant",
+      "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation"
+    },
+    {
+      "label": "ameli.fr · Tiers payant de l'examen bucco-dentaire et des soins",
+      "url": "https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/pratique-tiers-payant/tiers-payant-examen-bucco-dentaire-soins"
+    },
+    {
+      "label": "ameli.fr · Tiers payant contre génériques",
+      "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/tiers-payant-generiques"
+    },
+    {
+      "label": "ameli.fr · Avenant 1 à la convention des audioprothésistes",
+      "url": "https://www.ameli.fr/professionnel-de-la-lpplatm/textes-reference/conventions-nationales-avenants/la-convention-des-audioprothesistes-et-ses-avenants/avenant-1-la-convention-des-audioprothesistes-lutte-contre-la-fraude"
+    },
+    {
+      "label": "ameli.fr · Forfait hospitalier",
+      "url": "https://www.ameli.fr/assure/remboursements/reste-charge/forfait-hospitalier"
+    },
+    {
+      "label": "legifrance.gouv.fr · Article R161-47 du code de la sécurité sociale",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783"
+    },
+    {
+      "label": "ameli.fr · Télétransmission des FSE : mode d'emploi",
+      "url": "https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi"
+    },
+    {
+      "label": "tpcomplementaire.fr · Contrat Inter-AMC, spécimen Centre de santé",
+      "url": "https://www.tpcomplementaire.fr/iamcps/telechargerDocument?filename=CSTE-SPECIMEN.pdf"
+    },
+    {
+      "label": "sesam-vitale.fr · ROC pour les établissements de santé",
+      "url": "https://www.sesam-vitale.fr/roc-es"
+    },
+    {
+      "label": "fhpmco.fr · ROC : place aux cliniques et hôpitaux privés",
+      "url": "https://www.fhpmco.fr/2025/07/21/roc-place-aux-cliniques-et-hopitaux-prives/"
+    },
+    {
+      "label": "service-public.fr · 100 % Santé",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F34729"
+    },
+    {
+      "label": "legifrance.gouv.fr · Décret n° 2026-809",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581"
+    }
+  ],
+  "figures": [
+    {
+      "id": "trajet-facture",
+      "type": "flux",
+      "titre": "Le trajet d'une facture AMO en tiers payant",
+      "legende": "Chaque sigle est une étape : c'est le retour NOEMIE, pas l'ARL, qui dit si la facture est payée.",
+      "colonnes": [],
+      "elements": [
+        {
+          "label": "Structure de santé",
+          "detail": "FSE télétransmise en lot",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Caisse AMO",
+          "detail": "ARL : le lot est reçu et lisible",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Retour NOEMIE",
+          "detail": "Payé, rejeté ou écart, facture par facture",
+          "valeurs": [],
+          "focus": true
+        },
+        {
+          "label": "Rapprochement",
+          "detail": "Virement lettré avec la facture",
+          "valeurs": [],
+          "focus": false
+        }
+      ]
+    }
+  ],
+  "internalLinks": [
+    {
+      "id": "T0",
+      "slug": "tiers-payant-professionnels-de-sante",
+      "anchor": "tiers payant des professionnels de santé",
+      "type": "parent"
+    }
+  ],
+  "liensEntrants": [],
+  "remplace": [],
+  "verticales": [
+    "optique",
+    "dentaire",
+    "centres",
+    "pharmacie",
+    "cliniques"
+  ],
+  "encart": {
+    "titre": "Vos rejets et vos prises en charge, repris pour vous",
+    "fin": "Les rejets et les demandes de prise en charge, Granit peut s'en occuper.",
+    "texteFin": "Vous gardez vos patients. Granit peut reprendre vos rejets, envoyer vos demandes de prise en charge et suivre les réponses.",
+    "etapes": [
+      "Vous nous montrez ce qui reste dehors",
+      "On regarde ensemble ce qui peut être repris",
+      "Vous décidez de ce que Granit prend en charge"
+    ],
+    "rassure": "Démo de 20 min · sans engagement"
+  },
+  "moteur": {
+    "model": "claude-opus-5-5",
+    "genereLe": "2026-12-18T13:01:58.988Z",
+    "avertissements": [
+      "aucune citation (facultative)",
+      "source non vérifiable (403) : https://www.ameli.fr/professionnel-de-la-lpplatm/textes-reference/conventions-nationales-avenants/la-convention-des-audioprothesistes-et-ses-avenants/avenant-1-la-convention-des-audioprothesistes-lutte-contre-la-fraude",
+      "source non vérifiable (403) : https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/tiers-payant-generiques",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783",
+      "source non vérifiable (403) : https://www.ameli.fr/pharmacien/exercice-professionnel/pratique-tiers-payant/modalites-regles-facturation",
+      "source non vérifiable (403) : https://www.ameli.fr/assure/remboursements/reste-charge/forfait-hospitalier",
+      "source non vérifiable (403) : https://www.ameli.fr/pharmacien/exercice-professionnel/teletransmission/teletransmission/teletransmission-fse-mode-emploi",
+      "source non vérifiable (403) : https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/pratique-tiers-payant/tiers-payant-examen-bucco-dentaire-soins",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567936",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581",
+      "source non vérifiable (TimeoutError) : https://www.tpcomplementaire.fr/iamcps/telechargerDocument?filename=CSTE-SPECIMEN.pdf"
+    ],
+    "relecture": {
+      "verdict": "pret",
+      "tours": 1,
+      "model": "claude-opus-5-5",
+      "le": "2026-12-18T13:06:05.050Z"
+    }
+  }
+}

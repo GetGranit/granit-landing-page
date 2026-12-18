@@ -221,6 +221,11 @@
       "slug": "tiers-payant-dentaire",
       "anchor": "Tiers payant dentaire : du devis à l'encaissement, pour cabinets et centres dentaires",
       "type": "soeur"
+    },
+    {
+      "slug": "glossaire-tiers-payant",
+      "anchor": "Glossaire du tiers payant optique",
+      "type": "soeur"
     }
   ],
   "remplace": [

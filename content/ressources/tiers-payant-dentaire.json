@@ -237,7 +237,13 @@
       "type": "outil"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "glossaire-tiers-payant",
+      "anchor": "Glossaire du tiers payant : AMO, AMC, NOEMIE, DRE, PEC et les autres sigles",
+      "type": "soeur"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "dentaire"
