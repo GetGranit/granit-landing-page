@@ -4427,6 +4427,188 @@
     ]
   },
   {
+    "id": "Y14",
+    "slug": "carte-mutuelle-2027-verifier-taux-avant-tiers-payant",
+    "category": "guide-tiers-payant",
+    "title": "Carte mutuelle 2027 : les 3 vérifications avant de faire le tiers payant",
+    "primaryKeyword": "carte mutuelle 2027 tiers payant",
+    "keywordCluster": [
+      "carte tiers payant 2027",
+      "taux de remboursement 1er janvier 2027",
+      "vérifier les droits mutuelle 2027",
+      "nouveaux taux Sécurité sociale 2027"
+    ],
+    "searchVolume": 0,
+    "unsplashQuery": "health insurance card",
+    "status": "pending",
+    "wave": 4,
+    "level": "Fille",
+    "parentSlug": "tiers-payant-professionnels-de-sante",
+    "reader": "Responsable du tiers payant d'une officine, d'un centre dentaire ou de santé, d'un magasin d'optique ou d'un centre auditif, au comptoir ou à l'accueil",
+    "role": "Trafic",
+    "granitData": "—",
+    "cta": "Parlons de votre tiers payant",
+    "toValidate": "Actualité issue de la veille : https://app.notion.com/p/43dba273162f81e0a111ef8379b9d858 — source : https://www.pharma365.fr/je-m-informe/actualites/remboursement-des-medicaments-imbroglio-sur-les-taux-a-quelques-jours-du-1er-janvier/. Date d'effet : 01/01/2027. À vérifier : taux de l'arrêté du 18 décembre (JO du 19) : 15 % (SMR modéré), 5 % (SMR faible), 50 % (soins dentaires et LPP) ; alerte Viamedis sur des cartes 2027 éditées avant ces taux ; réponse de la Cnam à la demande de tolérance de la FSPF (non connue). Article multi-métiers : exemples tirés de chaque métier de `verticales`, sans répéter le plan anti-rejet officine déjà publié (lien). Granit : simple offre, aucune affirmation non validée.",
+    "primaryKeywordMeasured": false,
+    "faqQuestions": [
+      "Pourquoi la carte mutuelle 2027 peut-elle afficher un taux périmé ?",
+      "Comment vérifier les droits d'un patient en ligne avant de facturer en tiers payant ?",
+      "Que change le passage à 50 % pour les soins dentaires et les produits LPP ?",
+      "Que faire si un rejet arrive en janvier à cause d'un taux de carte erroné ?",
+      "Y a-t-il une période de tolérance sans rejet pour les officines en janvier 2027 ?"
+    ],
+    "internalLinks": [
+      {
+        "id": "T0",
+        "slug": "tiers-payant-professionnels-de-sante",
+        "anchor": "tiers payant des professionnels de santé",
+        "type": "parent"
+      },
+      {
+        "id": "Y13",
+        "slug": "taux-medicaments-1er-janvier-2027-rejets-officine",
+        "anchor": "plan anti-rejet de l'officine au 1er janvier 2027",
+        "type": "sœur"
+      },
+      {
+        "id": "X1",
+        "slug": "ticket-moderateur-2027-tiers-payant",
+        "anchor": "ticket modérateur 2027",
+        "type": "sœur"
+      },
+      {
+        "id": "Y12",
+        "slug": "patient-change-mutuelle-janvier-verifier-droits",
+        "anchor": "vérifier les droits d'un patient qui change de mutuelle",
+        "type": "sœur"
+      }
+    ],
+    "verticales": [
+      "pharmacie",
+      "dentaire",
+      "centres",
+      "optique"
+    ]
+  },
+  {
+    "id": "Y15",
+    "slug": "optique-dossiers-2026-2027-checklist-facturation",
+    "category": "gerer-son-tiers-payant",
+    "title": "Vendu en décembre, livré en janvier : la checklist optique pour ne perdre aucun dossier",
+    "primaryKeyword": "optique dossiers janvier 2027 prise en charge 50 %",
+    "keywordCluster": [
+      "opticien 1er janvier 2027",
+      "date de délivrance prise en charge optique",
+      "second devis panier A",
+      "Itelis fermeture fin d'année",
+      "prise en charge optique 2027"
+    ],
+    "searchVolume": 0,
+    "unsplashQuery": "optician glasses store",
+    "status": "pending",
+    "wave": 4,
+    "level": "Fille",
+    "parentSlug": "tiers-payant-opticien",
+    "reader": "Opticien ou responsable de magasin d'optique, et audioprothésiste, qui gère les commandes en attente de livraison à la fin de l'année",
+    "role": "Trafic",
+    "granitData": "—",
+    "cta": "Parlons de votre tiers payant",
+    "toValidate": "Actualité issue de la veille : https://app.notion.com/p/43dba273162f8127989fd478dc0aec78 — source : https://www.acuite.fr/actualites/profession/baisse-du-ro-en-2027-un-casse-tete-administratif-a339558. Date d'effet : 01/01/2027. À vérifier : c'est la date de délivrance qui compte ; second devis signé en panier A (consigne Amelipro) ; calendrier Itelis (création de dossiers arrêtée le 19/12, facturation jusqu'au 29/12 au soir, annulation des dossiers non facturés les 30 et 31/12, reprise progressive à partir du 04/01) ; calendriers des autres plateformes non connus ; règle audio selon le SDA (200 € au lieu de 240 € par oreille pour un adulte). Rédiger vite : la fenêtre se ferme avec la fin décembre. Granit : simple offre, aucune affirmation non validée.",
+    "primaryKeywordMeasured": false,
+    "faqQuestions": [
+      "Quelle date compte pour le taux de 50 % : la vente ou la délivrance ?",
+      "Faut-il refaire la prise en charge d'une commande vendue en décembre et livrée en janvier ?",
+      "Un second devis est-il nécessaire en panier A pour un dossier à cheval sur 2026-2027 ?",
+      "Que deviennent les dossiers non facturés à la fermeture des portails fin décembre ?",
+      "Que change le passage à 50 % pour l'audioprothésiste ?"
+    ],
+    "internalLinks": [
+      {
+        "id": "G0",
+        "slug": "tiers-payant-opticien",
+        "anchor": "tiers payant opticien",
+        "type": "parent"
+      },
+      {
+        "id": "Y7",
+        "slug": "codes-lpp-individuels-2027-eviter-rejets",
+        "anchor": "codes LPP individuels en 2027",
+        "type": "sœur"
+      },
+      {
+        "id": "Y9",
+        "slug": "aides-auditives-2027-devis-prise-en-charge",
+        "anchor": "aides auditives au 1er janvier 2027",
+        "type": "sœur"
+      },
+      {
+        "id": "X1",
+        "slug": "ticket-moderateur-2027-tiers-payant",
+        "anchor": "ticket modérateur 2027",
+        "type": "transverse"
+      }
+    ],
+    "verticales": [
+      "optique"
+    ]
+  },
+  {
+    "id": "Y16",
+    "slug": "ebd-part-mutuelle-impayee-centre-dentaire-relance",
+    "category": "rejets",
+    "title": "Examen bucco-dentaire : la part mutuelle rejetée vaut-elle une relance ?",
+    "primaryKeyword": "examen bucco-dentaire rejet mutuelle",
+    "keywordCluster": [
+      "EBD part mutuelle impayée",
+      "examen bucco-dentaire tiers payant",
+      "EBD rejet complémentaire",
+      "relance part mutuelle dentaire",
+      "vérification des droits dentiste"
+    ],
+    "searchVolume": 0,
+    "unsplashQuery": "dental clinic reception",
+    "status": "pending",
+    "wave": 4,
+    "level": "Fille",
+    "parentSlug": "tiers-payant-dentaire",
+    "reader": "Gérant ou responsable administratif d'un centre dentaire ou d'un centre de santé avec activité dentaire, et personne à l'accueil qui facture l'examen bucco-dentaire",
+    "role": "Trafic",
+    "granitData": "—",
+    "cta": "Parlons de votre tiers payant",
+    "toValidate": "Actualité issue de la veille : https://app.notion.com/p/43dba273162f81759303e6bec85d6021 — source : https://lescdf.fr/articles-et-doc/politique/ebd-revenir-a-ce-qui-fonctionnait/. Pas de date d'effet. À vérifier : taux de rejet exact et rapport complet de la mission (non connus) ; recours en baisse de 25 à 18 % et plus d'un quart des praticiens ayant renoncé en deux ans (propos rapportés par les CDF) ; vérification des droits par QR code promise par les complémentaires d'ici fin 2027 ; conseil de facturer une consultation simple sans attestation : le présenter comme une suggestion, pas comme une règle. Ne chiffrer aucun coût de relance sans hypothèses affichées. Granit : simple offre, aucune affirmation non validée.",
+    "primaryKeywordMeasured": false,
+    "faqQuestions": [
+      "Pourquoi la part mutuelle de l'examen bucco-dentaire est-elle souvent rejetée ?",
+      "Quelles pièces demander à l'accueil avant de facturer un EBD en tiers payant ?",
+      "Une relance vaut-elle le coup pour une part mutuelle de 16 € ?",
+      "Que faire si le patient n'a pas son attestation de droits ?"
+    ],
+    "internalLinks": [
+      {
+        "id": "D0",
+        "slug": "tiers-payant-dentaire",
+        "anchor": "tiers payant dentaire",
+        "type": "parent"
+      },
+      {
+        "id": "R4",
+        "slug": "dentaire-paniers-100-sante-tiers-payant",
+        "anchor": "paniers 100 % Santé dentaire",
+        "type": "sœur"
+      },
+      {
+        "id": "B0",
+        "slug": "rejet-tiers-payant",
+        "anchor": "rejet de tiers payant",
+        "type": "transverse"
+      }
+    ],
+    "verticales": [
+      "dentaire",
+      "centres"
+    ]
+  },
+  {
     "id": "AU0",
     "slug": "tiers-payant-audioprothesiste",
     "category": "guide-tiers-payant",
