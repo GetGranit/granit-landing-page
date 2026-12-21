@@ -1,0 +1,249 @@
+{
+  "slug": "securiser-acces-portails-tiers-payant",
+  "id": "X8",
+  "category": "conformite",
+  "categoryName": "Conformité",
+  "type": "standard",
+  "plateforme": null,
+  "title": "Sécuriser les accès aux portails de tiers payant : la checklist d'équipe après la sanction de la CNIL",
+  "seoTitle": "Sécuriser l'accès aux portails de tiers payant : checklist",
+  "primaryKeyword": "sécuriser accès portail tiers payant",
+  "keywordCluster": [
+    "sécurité portail mutuelle",
+    "double authentification portail tiers payant",
+    "compte nominatif portail almerys viamedis",
+    "fuite de données tiers payant",
+    "mot de passe portail mutuelle"
+  ],
+  "parentSlug": "tiers-payant-professionnels-de-sante",
+  "level": "Fille",
+  "author": null,
+  "reviewer": null,
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "checkedOn": null,
+  "wordCount": 2161,
+  "readTime": 9,
+  "metaDescription": "Un compte par personne, la double authentification, des accès fermés au départ d'un salarié : la checklist pour sécuriser l'accès aux portails de tiers payant.",
+  "contentHtml": "<p><strong>Pour sécuriser l'accès aux portails de tiers payant, aucun identifiant ne se partage. Un compte par personne, un second facteur dès que le portail le propose, des accès fermés le jour du départ.</strong> Le reste découle de ces trois règles. Un portail de tiers payant est l'espace professionnel d'une plateforme comme Almerys ou Viamedis, ou celui d'une mutuelle. Il affiche l'identité, les droits et parfois les actes de vos patients. Celui qui détient l'identifiant de votre structure voit ce que vous voyez, et peut agir en votre nom.</p><p>La porte d'entrée d'un portail reste le poste de travail de l'accueil, du back-office ou du bureau des entrées. C'est là que les accès se protègent. Cette checklist sert au gérant comme à la personne qui fait le tiers payant au quotidien, quel que soit le métier.</p><div class=\"key-takeaways\"><strong>L'essentiel</strong><ul><li>Un identifiant de portail ouvre des données de santé et des paiements : il se protège comme les clés du coffre.</li><li>Un compte nominatif par collaborateur, jamais un identifiant commun à toute l'équipe.</li><li>La double authentification s'active partout où le portail la propose, sur un appareil de la structure.</li><li>Le jour d'un départ, les accès se ferment avant la fin de la journée, portail par portail.</li><li>Ce mois-ci : faites l'inventaire des portails, des comptes et des personnes qui s'y connectent.</li></ul></div><h2 id=\"pourquoi-securiser-acces-portails\">Pourquoi sécuriser l'accès aux portails de tiers payant ?</h2><p>Parce qu'un identifiant de portail donne accès à des données de santé et à des flux d'argent. Avec lui, on consulte les droits d'un patient, on dépose une demande de prise en charge ou on suit des règlements. Tout cela se fait au nom de votre structure.</p><p>Le risque ne vient pas seulement d'un pirate lointain. Il peut venir d'un geste ordinaire :</p><ul><li>un mot de passe noté sur un papier près de l'écran ;</li><li>un faux courriel qui imite la page de connexion d'une plateforme (l'hameçonnage) ;</li><li>un ancien salarié dont le compte est resté ouvert ;</li><li>un poste partagé où la session reste connectée toute la journée.</li></ul><p>Chacun de ces cas suffit à exposer des données de patients.</p><p>Une fuite de données de tiers payant touche les patients d'abord, mais elle touche aussi votre structure. Il faut comprendre ce qui s'est passé, prévenir les bonnes personnes, vérifier les dossiers déposés et parfois répondre aux questions des patients. Tout ce temps sort de la journée de travail.</p><p>L'enjeu va grandir. Les évolutions du ticket modérateur en 2027 renforcent la part des complémentaires : pour le détail, voir <a href=\"/ressources/ticket-moderateur-2027-tiers-payant\">ce que les décrets d'août 2026 changent pour votre tiers payant</a>. Plus d'argent transite par ces portails, plus leur accès compte.</p><h2 id=\"qui-a-acces-par-metier\">Qui se connecte à quel portail, métier par métier ?</h2><p>La première étape est de savoir qui se connecte, et où. Cette liste n'a pas toujours de responsable : les accès se créent au fil des conventionnements et des embauches. Les situations diffèrent selon le métier.</p><div class=\"tbl\"><table><tr><th>Métier</th><th>Où se fait le tiers payant</th><th>Qui peut se connecter</th></tr><tr><td>Optique, audio</td><td>Portails des plateformes (Almerys, Viamedis, Santéclair, Kalixia, Carte Blanche…) pour les prises en charge (PEC)</td><td>Opticienne, conseiller de vente, audioprothésiste, gestionnaire tiers payant, parfois le gérant</td></tr><tr><td>Dentaire</td><td>Demandes de prise en charge (DPEC) auprès des complémentaires, sur leurs espaces ou leurs plateformes, pour les devis prothétiques et l'orthodontie</td><td>Assistante dentaire, secrétaire, coordinatrice de centre</td></tr><tr><td>Centres de santé, ophtalmologie</td><td>Espaces des complémentaires pour la part mutuelle, en plus de la télétransmission vers l'Assurance maladie</td><td>Agents d'accueil, chargée de facturation, parfois plusieurs personnes par site</td></tr><tr><td>Pharmacie</td><td>Logiciel de gestion d'officine (LGO) pour la plupart des flux, espaces des complémentaires pour certains droits et retours</td><td>Préparateurs, pharmacien adjoint, personne chargée des retours et des rejets</td></tr><tr><td>Cliniques, laboratoires</td><td>Demandes de prise en charge hospitalière au bureau des entrées, espaces des complémentaires, concentrateur côté laboratoire</td><td>Agents du bureau des entrées, gestionnaires de facturation, accueil du laboratoire</td></tr></table></div><p>Pour faire cet inventaire, une ligne par accès suffit. Elle note le portail, l'adresse de connexion, le titulaire du compte et l'adresse courriel rattachée. Elle note aussi le téléphone qui reçoit les codes et la date de création. La page sur les <a href=\"/ressources/portails-tiers-payant\">portails de tiers payant</a> aide à ne pas en oublier. Cet inventaire ne contient aucun mot de passe : il dit qui a quoi, pas comment entrer.</p><p>Point à vérifier : l'adresse courriel rattachée au compte. Si c'est la boîte personnelle d'une ancienne salariée, c'est elle qui reçoit les liens de réinitialisation. Rattachez chaque compte à une adresse de la structure.</p><h2 id=\"compte-nominatif-par-collaborateur\">Faut-il un compte nominatif par collaborateur ?</h2><p>Oui. Un compte nominatif, c'est un identifiant qui correspond à une seule personne. C'est la seule façon de savoir qui a fait quoi, et de fermer un accès sans bloquer toute l'équipe.</p><p>Avec un identifiant commun, trois problèmes apparaissent. Personne ne peut dire qui a déposé une demande erronée ou consulté un dossier. Changer le mot de passe au départ d'un salarié oblige à prévenir tout le monde, donc on ne le change pas. Et le mot de passe circule : par SMS, sur un papier, dans une conversation de groupe.</p><p>Sur un compte nominatif portail Almerys ou Viamedis, comme sur les autres espaces pro, regardez d'abord ce que le portail permet. Certains rattachent plusieurs utilisateurs à une même structure, d'autres raisonnent par établissement. Les fiches du <a href=\"/ressources/portail-almerys\">portail Almerys</a> et du <a href=\"/ressources/portail-viamedis\">portail Viamedis</a> décrivent l'accès à leur espace professionnel. Si le portail ne prévoit qu'un compte par structure, demandez à la plateforme s'il existe des accès secondaires.</p><h3>Quand le compte unique est imposé</h3><p>S'il n'y a vraiment qu'un identifiant par structure, réduisez le cercle. Deux ou trois personnes le connaissent, pas toute l'équipe. Tenez un registre simple des personnes qui le détiennent. Changez le mot de passe à chaque départ de l'une d'elles, sans exception.</p><h2 id=\"double-authentification-portail\">Faut-il activer la double authentification partout ?</h2><p>Oui, partout où le portail la propose. La double authentification demande, en plus du mot de passe, un code reçu ou généré sur un appareil. Un mot de passe volé ne suffit donc plus à entrer.</p><p>C'est une protection directe contre l'hameçonnage. Un faux courriel peut récupérer un mot de passe. Il récupère beaucoup plus difficilement le code affiché sur un téléphone que le pirate n'a pas entre les mains. Sur l'espace pro Viamedis, par exemple, la connexion demande un e-mail, un mot de passe, puis le code d'une application d'authentification (<a href=\"https://www.viamedis.net/ViamedisNet/page/accueil/index\">viamedis.net</a>).</p><p>La double authentification sur un portail de tiers payant pose une question pratique : sur quel appareil arrive le code ? Si c'est le téléphone personnel d'une salariée, l'équipe est bloquée quand elle est absente, et l'accès part avec elle si elle quitte la structure. Préférez un appareil de la structure ou une application d'authentification installée pour chaque titulaire de compte, sur un téléphone professionnel.</p><ul><li>Optique et audio : un téléphone du magasin ou du centre, rangé au back-office, pour les comptes de l'équipe.</li><li>Dentaire : le téléphone du cabinet, à l'accueil, plutôt que celui du titulaire.</li><li>Centres de santé, cliniques : un appareil par titulaire, rattaché au service de facturation ou au bureau des entrées.</li><li>Pharmacie : un téléphone de l'officine, gardé au back-office, pas celui du titulaire.</li></ul><p>Gardez les codes de secours, quand le portail en fournit, dans le même endroit protégé que les mots de passe. Sans eux, un téléphone perdu peut bloquer les demandes pendant plusieurs jours.</p><h2 id=\"ou-ranger-identifiants\">Où ranger les mots de passe des portails mutuelle ?</h2><p>Dans un gestionnaire de mots de passe, avec un accès par personne. Ni sur un post-it, ni dans un tableur partagé, ni dans le navigateur d'un poste commun.</p><p>Un gestionnaire de mots de passe est un coffre chiffré : chaque personne ouvre le sien, et le gérant décide quels identifiants sont partagés avec qui. Il génère des mots de passe longs et différents pour chaque portail. Le jour d'un départ, on retire l'accès au coffre en une fois.</p><div class=\"callout callout--warn\"><p><strong>Le piège :</strong> le tableur « codes mutuelles » sur le disque partagé. Il est pratique et connu de toute l'équipe. Il est aussi lisible par toute personne qui accède au poste ou au disque, y compris un intrus.</p></div><p>Quelques règles pour le mot de passe de portail mutuelle lui-même :</p><ul><li>un mot de passe différent pour chaque portail, jamais celui de la messagerie ;</li><li>une longue phrase plutôt qu'un mot court avec des chiffres ;</li><li>aucun mot de passe envoyé par SMS, par courriel ou dans une messagerie de groupe ;</li><li>pas d'enregistrement automatique dans le navigateur d'un poste partagé par plusieurs personnes.</li></ul><p>Sur les postes partagés (accueil d'un centre de santé, comptoir d'officine, bureau des entrées), ajoutez une règle simple. On se déconnecte du portail en quittant le poste. La session de l'ordinateur se verrouille après quelques minutes d'inactivité.</p><h2 id=\"depart-salarie-portails\">Que faire quand un salarié quitte la structure ?</h2><p>Fermer ses accès le jour même, portail par portail, à partir de l'inventaire. Un compte qui reste ouvert après un départ est une faille, surtout quand personne n'est chargé de le fermer.</p><ol class=\"steps\"><li><strong>Ouvrir l'inventaire des accès.</strong> Repérer tous les portails où la personne a un compte, ou dont elle connaît le mot de passe.</li><li><strong>Désactiver ses comptes nominatifs.</strong> Depuis l'administration de l'espace pro si le portail le permet, sinon en écrivant à la plateforme.</li><li><strong>Changer les mots de passe partagés.</strong> Tous ceux qu'elle connaissait, y compris celui d'un compte unique de structure.</li><li><strong>Récupérer l'appareil de double authentification.</strong> Ou retirer son téléphone des méthodes de connexion.</li><li><strong>Retirer son accès au gestionnaire de mots de passe et à la messagerie.</strong> Puis rediriger les courriels des portails vers une adresse de la structure.</li><li><strong>Noter la date de fermeture dans l'inventaire.</strong> C'est la preuve que les accès ont été coupés.</li></ol><p>La même règle vaut pour les départs moins visibles : un intérimaire en fin de mission, un stagiaire, un remplaçant d'été. Elle vaut aussi pour une collaboratrice qui change de site dans un groupe. Dans un groupe multi-sites, prévoyez qu'un changement de site ferme les accès de l'ancien site.</p><h2 id=\"identifiant-compromis\">Que faire si un identifiant de portail est compromis ?</h2><p>Changer le mot de passe tout de suite, depuis un autre poste, puis prévenir la plateforme et vérifier ce qui a été fait avec le compte. Le doute suffit pour agir : on n'attend pas d'en être certain.</p><p>Les signaux qui doivent alerter :</p><ul><li>une connexion que personne ne reconnaît ;</li><li>un courriel de réinitialisation que personne n'a demandé ;</li><li>une demande de prise en charge que personne n'a déposée ;</li><li>un changement de coordonnées sur l'espace pro ;</li><li>un collaborateur qui a saisi ses identifiants sur une page arrivée par courriel.</li></ul><ol class=\"steps\"><li><strong>Changer le mot de passe depuis un autre poste.</strong> Le poste d'origine peut être infecté.</li><li><strong>Activer ou réinitialiser la double authentification.</strong> Pour que l'ancien mot de passe, s'il a fuité, ne serve plus à rien.</li><li><strong>Prévenir la plateforme.</strong> Ses coordonnées figurent dans la section contact de chaque fiche portail.</li><li><strong>Vérifier l'activité récente.</strong> Demandes déposées, dossiers consultés, coordonnées bancaires et adresses de contact du compte.</li><li><strong>Garder les preuves.</strong> Le courriel suspect, les captures d'écran, les heures, sans données de patient dans les échanges.</li><li><strong>Alerter la direction et votre prestataire informatique.</strong> Ils évaluent l'étendue et les démarches à faire.</li></ol><div data-figure=\"reflexes-identifiant-compromis\"></div><p>Si le problème dépasse un compte (poste bloqué, messagerie inaccessible), prévenez tout de suite votre prestataire informatique avant de reprendre les dépôts.</p><p>Pour vérifier l'activité, vos propres traces comptent. En dispense d'avance de frais, l'article <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783\">R161-47 du code de la sécurité sociale</a> encadre la transmission des feuilles de soins électroniques (FSE). Il encadre aussi la conservation des FSE et des accusés de réception (ARL). Rapprocher ces traces de l'historique du portail aide à repérer un dépôt qui ne vient pas de vous.</p><h2 id=\"checklist-equipe-portails\">Quelle checklist suivre chaque mois avec l'équipe ?</h2><p>Une revue de dix minutes par mois suffit à garder les accès propres. Le gérant ou la direction administrative la mène avec la personne qui fait le tiers payant.</p><ul><li>L'inventaire est à jour : chaque portail, chaque compte, chaque titulaire.</li><li>Aucun compte ouvert au nom d'une personne partie.</li><li>Chaque compte est rattaché à une adresse courriel de la structure.</li><li>La double authentification est active partout où elle est proposée.</li><li>Les codes arrivent sur un appareil de la structure, pas sur un téléphone personnel.</li><li>Aucun mot de passe sur papier, dans un tableur ou dans une messagerie.</li><li>L'équipe sait reconnaître un faux courriel de plateforme et sait qui prévenir.</li></ul><div class=\"callout callout--tip\"><p><strong>Le bon réflexe :</strong> on n'ouvre jamais un portail depuis un lien reçu par courriel. On passe par le favori enregistré ou par l'adresse notée dans l'inventaire.</p></div><p>Confier une partie du tiers payant à un tiers ne dispense pas de ces règles : elle oblige à les appliquer aussi au prestataire. Demandez qui se connecte à vos portails, avec quels comptes, et ce qui est enregistré à chaque action. L'article sur <a href=\"/ressources/logs-agent-sante\">ce qu'un agent doit journaliser en environnement de santé</a> détaille ce qu'il faut attendre. C'est aussi la règle chez <a href=\"/metiers\">Granit</a> : en optique et en audio, des agents déposent les prises en charge sur les portails. Chaque dossier est tracé : ce qui a été fait, quand, et pourquoi un dossier attend.</p><p>Ces accès font partie du fonctionnement global du tiers payant de votre structure, décrit dans le guide du <a href=\"/ressources/tiers-payant-professionnels-de-sante\">tiers payant des professionnels de santé</a>. Les sécuriser tient en quatre gestes : un inventaire, des comptes nominatifs, un second facteur et une routine de départ.</p>",
+  "tocItems": [
+    {
+      "id": "pourquoi-securiser-acces-portails",
+      "label": "Pourquoi sécuriser l'accès aux portails"
+    },
+    {
+      "id": "qui-a-acces-par-metier",
+      "label": "Qui se connecte, métier par métier"
+    },
+    {
+      "id": "compte-nominatif-par-collaborateur",
+      "label": "Un compte nominatif par collaborateur"
+    },
+    {
+      "id": "double-authentification-portail",
+      "label": "La double authentification"
+    },
+    {
+      "id": "ou-ranger-identifiants",
+      "label": "Où ranger les mots de passe"
+    },
+    {
+      "id": "depart-salarie-portails",
+      "label": "Le départ d'un salarié"
+    },
+    {
+      "id": "identifiant-compromis",
+      "label": "Un identifiant compromis"
+    },
+    {
+      "id": "checklist-equipe-portails",
+      "label": "La checklist mensuelle de l'équipe"
+    }
+  ],
+  "faqItems": [
+    {
+      "question": "Comment sécuriser l'accès de l'équipe aux portails des mutuelles ?",
+      "answer": "Donnez un compte nominatif à chaque personne qui se connecte et activez la double authentification partout où le portail la propose. Rangez les mots de passe dans un gestionnaire de mots de passe. Tenez un inventaire des portails et des titulaires de comptes, et fermez les accès le jour même de chaque départ."
+    },
+    {
+      "question": "Faut-il un compte nominatif par collaborateur sur Almerys ou Viamedis ?",
+      "answer": "Oui, dès que le portail le permet : c'est la seule façon de savoir qui a fait quoi et de fermer un accès sans bloquer l'équipe. Vérifiez dans l'espace professionnel si plusieurs utilisateurs peuvent être rattachés à votre structure, sinon interrogez la plateforme. Si un seul identifiant est imposé, limitez-le à deux ou trois personnes et changez le mot de passe à chaque départ."
+    },
+    {
+      "question": "Que faire quand un salarié quitte la structure ?",
+      "answer": "Fermez ses accès le jour même, portail par portail, à partir de l'inventaire des comptes. Désactivez ses comptes nominatifs, changez les mots de passe partagés qu'il connaissait et retirez son téléphone de la double authentification. Notez la date de fermeture pour garder une preuve."
+    },
+    {
+      "question": "Que faire si l'on soupçonne un identifiant de portail compromis ?",
+      "answer": "Changez le mot de passe tout de suite depuis un autre poste et activez ou réinitialisez la double authentification. Prévenez la plateforme, puis vérifiez les demandes déposées et les coordonnées du compte. Gardez les preuves et alertez la direction et votre prestataire informatique."
+    },
+    {
+      "question": "Où sont les identifiants des portails : sur un post-it, un tableur partagé ?",
+      "answer": "Ni l'un ni l'autre : un post-it ou un tableur partagé est lisible par toute personne qui accède au poste ou au disque. Les identifiants se rangent dans un gestionnaire de mots de passe, avec un accès par personne. Le gérant décide quels identifiants sont partagés et avec qui."
+    }
+  ],
+  "sources": [
+    {
+      "label": "viamedis.net · Espace professionnel, connexion",
+      "url": "https://www.viamedis.net/ViamedisNet/page/accueil/index"
+    },
+    {
+      "label": "legifrance.gouv.fr · Article R161-47 du code de la sécurité sociale",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783"
+    }
+  ],
+  "figures": [
+    {
+      "id": "reflexes-identifiant-compromis",
+      "type": "etapes",
+      "titre": "Identifiant compromis : les réflexes dans l'ordre",
+      "legende": "Le mot de passe change d'abord, depuis un autre poste : tout le reste vient après.",
+      "colonnes": [],
+      "elements": [
+        {
+          "label": "Changer le mot de passe",
+          "detail": "Depuis un autre poste que celui d'origine",
+          "valeurs": [],
+          "focus": true
+        },
+        {
+          "label": "Second facteur",
+          "detail": "Activer ou réinitialiser la double authentification",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Prévenir la plateforme",
+          "detail": "Contacts dans la fiche du portail",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Vérifier l'activité",
+          "detail": "Demandes déposées, coordonnées du compte",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Garder les preuves",
+          "detail": "Courriel suspect, captures, heures",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Alerter la direction",
+          "detail": "Et le prestataire informatique",
+          "valeurs": [],
+          "focus": false
+        }
+      ]
+    }
+  ],
+  "couverture": {
+    "scene": "controles",
+    "titre": "Accès aux portails",
+    "repere": "Checklist d’équipe",
+    "elements": [
+      {
+        "label": "Compte nominatif",
+        "etat": "fait"
+      },
+      {
+        "label": "Second facteur",
+        "etat": "fait"
+      },
+      {
+        "label": "Mot de passe partagé",
+        "etat": "alerte"
+      },
+      {
+        "label": "Départ d’un salarié",
+        "etat": "attente"
+      }
+    ],
+    "badge": null,
+    "marque": null,
+    "accroche": {
+      "debut": "Un identifiant partagé,",
+      "fin": "c’est une porte ouverte."
+    },
+    "en": {
+      "titre": "Portal access",
+      "repere": "Team checklist",
+      "labels": [
+        "Named account",
+        "Second factor",
+        "Shared password",
+        "Employee departure"
+      ],
+      "badge": null
+    }
+  },
+  "internalLinks": [
+    {
+      "id": "T0",
+      "slug": "tiers-payant-professionnels-de-sante",
+      "anchor": "tiers payant des professionnels de santé",
+      "type": "parent"
+    },
+    {
+      "id": "A0",
+      "slug": "portails-tiers-payant",
+      "anchor": "portails de tiers payant",
+      "type": "transverse"
+    },
+    {
+      "id": "A2",
+      "slug": "portail-almerys",
+      "anchor": "portail Almerys",
+      "type": "sœur"
+    },
+    {
+      "id": "A1",
+      "slug": "portail-viamedis",
+      "anchor": "portail Viamedis",
+      "type": "sœur"
+    },
+    {
+      "id": "V3",
+      "slug": "cyberattaque-officine-reflexes-72-heures",
+      "anchor": "réflexes des 72 premières heures après une cyberattaque",
+      "type": "transverse"
+    }
+  ],
+  "liensEntrants": [],
+  "remplace": [],
+  "verticales": [
+    "optique",
+    "dentaire",
+    "centres",
+    "pharmacie",
+    "cliniques"
+  ],
+  "encart": {
+    "titre": "Vos rejets et vos prises en charge, repris pour vous",
+    "fin": "Les rejets et les demandes de prise en charge, Granit peut s'en occuper.",
+    "texteFin": "Vous gardez vos patients. Granit peut reprendre vos rejets, envoyer vos demandes de prise en charge et suivre les réponses.",
+    "etapes": [
+      "Vous nous montrez ce qui reste dehors",
+      "On regarde ensemble ce qui peut être repris",
+      "Vous décidez de ce que Granit prend en charge"
+    ],
+    "rassure": "Démo de 20 min · sans engagement"
+  },
+  "moteur": {
+    "model": "claude-opus-5-5",
+    "genereLe": "2026-12-21T15:48:03.899Z",
+    "avertissements": [
+      "aucune citation (facultative)",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783",
+      "source non vérifiable (TimeoutError) : https://www.viamedis.net/ViamedisNet/page/accueil/index"
+    ],
+    "relecture": {
+      "verdict": "humain",
+      "tours": 2,
+      "model": "claude-opus-5-5",
+      "le": "2026-12-21T15:53:42.385Z"
+    }
+  }
+}

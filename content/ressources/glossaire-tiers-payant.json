@@ -181,7 +181,13 @@
       "type": "parent"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "securiser-acces-portails-tiers-payant",
+      "anchor": "Sécuriser les accès aux portails de tiers payant : la checklist d'équipe après la sanction de la CNIL",
+      "type": "soeur"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "optique",

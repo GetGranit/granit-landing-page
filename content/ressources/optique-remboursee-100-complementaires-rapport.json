@@ -230,6 +230,11 @@
       "slug": "glossaire-tiers-payant",
       "anchor": "Glossaire du tiers payant : AMO, AMC, NOEMIE, DRE, PEC et les autres sigles",
       "type": "soeur"
+    },
+    {
+      "slug": "securiser-acces-portails-tiers-payant",
+      "anchor": "Sécuriser les accès aux portails de tiers payant : la checklist d'équipe après la sanction de la CNIL",
+      "type": "soeur"
     }
   ],
   "remplace": [],

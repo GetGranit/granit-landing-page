@@ -4369,7 +4369,7 @@
     ],
     "searchVolume": 0,
     "unsplashQuery": "office computer security password",
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": "tiers-payant-professionnels-de-sante",
@@ -4424,7 +4424,8 @@
       "centres",
       "pharmacie",
       "cliniques"
-    ]
+    ],
+    "publishedAt": "2026-12-21"
   },
   {
     "id": "Y14",
