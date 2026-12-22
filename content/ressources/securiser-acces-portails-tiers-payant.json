@@ -211,7 +211,13 @@
       "type": "transverse"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "carte-mutuelle-2027-verifier-taux-avant-tiers-payant",
+      "anchor": "Carte mutuelle 2027 : les 3 vérifications avant de faire le tiers payant",
+      "type": "soeur"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "optique",

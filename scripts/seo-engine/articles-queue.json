@@ -4441,7 +4441,7 @@
     ],
     "searchVolume": 0,
     "unsplashQuery": "health insurance card",
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": "tiers-payant-professionnels-de-sante",
@@ -4489,7 +4489,8 @@
       "dentaire",
       "centres",
       "optique"
-    ]
+    ],
+    "publishedAt": "2026-12-22"
   },
   {
     "id": "Y15",
