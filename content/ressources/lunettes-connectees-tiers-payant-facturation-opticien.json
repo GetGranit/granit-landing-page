@@ -147,7 +147,13 @@
       "type": "transverse"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "optique-dossiers-2026-2027-checklist-facturation",
+      "anchor": "Vendu en décembre, livré en janvier : la checklist optique pour ne perdre aucun dossier",
+      "type": "soeur"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "optique"

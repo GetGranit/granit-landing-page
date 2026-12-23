@@ -4507,7 +4507,7 @@
     ],
     "searchVolume": 0,
     "unsplashQuery": "optician glasses store",
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": "tiers-payant-opticien",
@@ -4552,7 +4552,8 @@
     ],
     "verticales": [
       "optique"
-    ]
+    ],
+    "publishedAt": "2026-12-23"
   },
   {
     "id": "Y16",
