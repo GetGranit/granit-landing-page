@@ -4570,7 +4570,7 @@
     ],
     "searchVolume": 0,
     "unsplashQuery": "dental clinic reception",
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": "tiers-payant-dentaire",
@@ -4609,7 +4609,8 @@
     "verticales": [
       "dentaire",
       "centres"
-    ]
+    ],
+    "publishedAt": "2026-12-24"
   },
   {
     "id": "Y18",

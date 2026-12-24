@@ -1,0 +1,191 @@
+{
+  "slug": "ebd-part-mutuelle-impayee-centre-dentaire-relance",
+  "id": "Y16",
+  "category": "rejets",
+  "categoryName": "Rejets et corrections",
+  "type": "resolution",
+  "plateforme": null,
+  "title": "Examen bucco-dentaire : la part mutuelle rejetée vaut-elle une relance ?",
+  "seoTitle": "Examen bucco-dentaire : rejet mutuelle, faut-il relancer ?",
+  "primaryKeyword": "examen bucco-dentaire rejet mutuelle",
+  "keywordCluster": [
+    "EBD part mutuelle impayée",
+    "examen bucco-dentaire tiers payant",
+    "EBD rejet complémentaire",
+    "relance part mutuelle dentaire",
+    "vérification des droits dentiste"
+  ],
+  "parentSlug": "tiers-payant-dentaire",
+  "level": "Fille",
+  "author": null,
+  "reviewer": null,
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "checkedOn": null,
+  "wordCount": 2221,
+  "readTime": 10,
+  "metaDescription": "Un rejet mutuelle sur un examen bucco-dentaire se corrige dès que la cause est connue. Voyez où vérifier, quoi renvoyer et quand relancer la complémentaire.",
+  "contentHtml": "<p><strong>Un rejet de la part mutuelle sur un examen bucco-dentaire se relance dès que sa cause est corrigeable. C'est la cause qui décide, pas le montant.</strong> Depuis le 1er avril 2025, l'EBD se facture en tiers payant intégral, part obligatoire et part complémentaire comprises. Chaque rejet de la complémentaire laisse donc une ligne impayée que personne d'autre ne réglera. Un dossier corrigé règle une ligne ; une cause laissée en place se reproduit sur chaque EBD suivant.</p><div class=\"key-takeaways\"><strong>L'essentiel</strong><ul><li>L'EBD est en tiers payant intégral (AMO et AMC) depuis le 1er avril 2025, selon ameli.fr. La part complémentaire passe par une DRE après adhésion à l'Inter-AMC.</li><li>Les causes probables d'un rejet se vérifient dans cet ordre : droits complémentaires, identité du bénéficiaire, date d'adhésion Inter-AMC, cadre des soins consécutifs, doublon.</li><li>Le contrat Inter-AMC des centres de santé (spécimen publié) prévoit un paiement sous 7 jours ouvrés après une DRE conforme. Au-delà, sans paiement ni retour, la relance est justifiée. Vérifiez la clause du contrat signé par votre cabinet ou votre centre.</li><li>Une petite part se relance quand la cause est corrigeable ; regroupez les rejets par cause plutôt que de les traiter un par un.</li><li>La prévention se joue à l'accueil : une carte de tiers payant en cours de validité, vérifiée le jour de l'examen.</li></ul></div><h2 id=\"ebd-rejet-le-cas\">Que recouvre un rejet de la part mutuelle d'un EBD ?</h2><p><strong>Un rejet de la part mutuelle d'un EBD est une facture à moitié réglée. L'Assurance maladie a payé sa part, mais la part complémentaire revient refusée ou n'arrive jamais.</strong> L'EBD (examen bucco-dentaire) est l'examen de prévention bucco-dentaire pris en charge par l'Assurance maladie. Depuis le 1er avril 2025, il se facture en tiers payant intégral, comme l'indique la page <a href=\"https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/pratique-tiers-payant/tiers-payant-examen-bucco-dentaire-soins\">ameli.fr consacrée au tiers payant de l'examen bucco-dentaire</a>.</p><p>Deux organismes interviennent. L'AMO (assurance maladie obligatoire) règle la part obligatoire à partir de la FSE (feuille de soins électronique). L'AMC (assurance maladie complémentaire, la mutuelle) règle la part complémentaire à partir d'une DRE (demande de remboursement électronique). Pour l'EBD, ce circuit complémentaire passe par l'Inter-AMC, le dispositif commun aux complémentaires pour le tiers payant. Les sigles sont repris dans le <a href=\"/ressources/glossaire-tiers-payant\">glossaire du tiers payant</a>.</p><p>Concrètement, le cas se présente de deux façons selon la structure :</p><ul><li><strong>En cabinet ou en centre dentaire</strong>, l'assistante ou la secrétaire voit la part AMO payée sur le retour. La ligne AMC apparaît en rejet dans le logiciel de facturation.</li><li><strong>En centre de santé avec activité dentaire</strong>, la chargée de facturation constate l'écart au lettrage. Le virement de la caisse est là, celui de la complémentaire manque. Le centre applique déjà le tiers payant sur la part AMO, obligatoire en centre de santé selon l'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567936\">article L6323-1-7 du code de la santé publique</a>.</li></ul><p>Le circuit ci-dessous montre où la part complémentaire peut se perdre. Le point qui décide de la suite se situe au tout début, à l'accueil.</p><div data-figure=\"circuit-ebd\"></div><p>Pour la vue d'ensemble du circuit dentaire, voir la page sur le <a href=\"/ressources/tiers-payant-dentaire\">tiers payant dentaire</a>.</p><h2 id=\"ebd-rejet-ce-que-vous-voyez\">Où apparaît le rejet de la part complémentaire ?</h2><p><strong>Le rejet apparaît dans le retour de la complémentaire, lu par votre logiciel de facturation, ou par l'absence de paiement sur le relevé bancaire.</strong> Il y a donc deux situations à distinguer : le rejet explicite, avec un motif, et le silence, sans paiement ni retour.</p><p>Dans le premier cas, le logiciel affiche un statut de rejet sur la ligne AMC, qui peut être accompagné d'un motif. Aucun texte public ne fixe la liste des libellés de rejet des complémentaires : chaque organisme formule les siens. Lisez donc le motif tel qu'il est écrit, sans le traduire de mémoire. C'est lui qui dit quoi corriger.</p><p>Dans le second cas, rien ne s'affiche. La facture reste en attente, la part AMO est payée, la part AMC ne bouge pas. Cette situation ne déclenche aucune alerte. Elle se repère seulement au pointage des virements, d'où l'intérêt d'un suivi régulier, décrit dans la page sur le <a href=\"/ressources/rapprochement-bancaire-tiers-payant\">rapprochement bancaire du tiers payant</a>.</p><p>Dans les deux cas, notez trois informations avant toute action. La première est la date de l'examen, la deuxième l'organisme complémentaire indiqué sur la carte du patient. La troisième est le motif exact ou, à défaut, la date d'envoi de la DRE.</p><h2 id=\"ebd-rejet-causes\">Examen bucco-dentaire : pourquoi ce rejet mutuelle ?</h2><p><strong>Cinq causes probables se vérifient, de la plus rapide à contrôler à la plus longue. Ce sont les droits complémentaires, l'identité du bénéficiaire, l'adhésion Inter-AMC, le cadre des soins consécutifs et le doublon.</strong> Aucune n'est garantie : en l'absence de libellés officiels, on parle de causes probables, à confirmer avec le motif affiché.</p><div class=\"tbl\"><table><tr><th>Cause probable</th><th>Où vérifier</th><th>Correction</th></tr><tr><td>Droits complémentaires non ouverts le jour de l'examen (contrat résilié, nouvelle mutuelle, carte périmée)</td><td>Carte de tiers payant du patient : organisme, dates de validité, numéro AMC</td><td>Obtenir la carte valide à la date de l'examen, corriger l'organisme, renvoyer la DRE</td></tr><tr><td>Bénéficiaire mal identifié (ayant droit, nom, date de naissance)</td><td>Fiche patient dans le logiciel et carte de tiers payant</td><td>Aligner la fiche sur la carte, puis renvoyer</td></tr><tr><td>DRE envoyée avant d'être opérationnel sur l'Inter-AMC</td><td>Date d'adhésion de la structure et date des premières DRE</td><td>Renvoyer les DRE concernées une fois le délai passé</td></tr><tr><td>Soins consécutifs facturés hors du cadre du tiers payant intégral</td><td>Âge du patient, situation de grossesse, actes facturés avec l'EBD</td><td>Refacturer les soins hors cadre selon les règles habituelles</td></tr><tr><td>Doublon (DRE déjà envoyée ou déjà payée)</td><td>Historique de la facture et relevé de paiement</td><td>Ne pas renvoyer : rapprocher le paiement existant</td></tr></table></div><p><strong>Les droits complémentaires</strong> viennent en premier parce que c'est la cause la plus simple à contrôler. Un patient qui a changé de complémentaire présente parfois l'ancienne carte. Les vérifications à faire sont détaillées dans la page sur le <a href=\"/ressources/patient-change-mutuelle-janvier-verifier-droits\">patient qui change de mutuelle en janvier</a>.</p><p><strong>L'adhésion Inter-AMC</strong> concerne surtout les structures qui viennent de démarrer le tiers payant de l'EBD. Selon ameli.fr, le chirurgien-dentiste adhère à l'Inter-AMC, puis attend 5 jours avant d'envoyer ses premières DRE. Une DRE partie trop tôt peut revenir rejetée sans que le dossier patient soit en cause.</p><p><strong>Le cadre des soins consécutifs</strong> est le piège le plus propre au dentaire. Toujours selon ameli.fr, les soins réalisés à la suite de l'EBD ne sont en tiers payant que pour les patients de 3 à 24 ans. Pour les femmes enceintes, seul l'examen l'est. Un soin ajouté hors de ce cadre peut faire revenir la ligne complémentaire.</p><h2 id=\"ebd-rejet-corriger\">Comment corriger et renvoyer la part mutuelle d'un EBD ?</h2><p><strong>La méthode la plus sûre est de corriger la cause avant de renvoyer : une DRE renvoyée à l'identique revient rejetée pour le même motif.</strong> Suivez ces étapes dans l'ordre, dossier par dossier, puis cause par cause.</p><ol class=\"steps\"><li><strong>Relever le motif exact.</strong> Copiez le libellé affiché par le logiciel, avec la date de l'examen et l'organisme complémentaire.</li><li><strong>Vérifier les droits à la date de l'examen.</strong> Comparez la carte de tiers payant enregistrée avec celle du patient : organisme, numéro AMC, dates de validité.</li><li><strong>Contrôler la fiche du bénéficiaire.</strong> Nom, date de naissance et rang d'ayant droit doivent correspondre à la carte.</li><li><strong>Vérifier le cadre de la facture.</strong> Âge du patient, grossesse, soins facturés avec l'examen : seul ce qui entre dans le tiers payant intégral reste sur la DRE.</li><li><strong>Contrôler l'historique.</strong> Assurez-vous qu'aucune DRE n'a déjà été payée pour cet examen, pour éviter un doublon.</li><li><strong>Corriger, puis renvoyer.</strong> Modifiez la donnée en cause dans le logiciel et renvoyez la DRE. Notez la date du nouvel envoi.</li><li><strong>Classer le rejet par cause.</strong> Une même cause sur plusieurs dossiers signale un problème d'accueil ou de paramétrage, à corriger une fois pour toutes.</li></ol><div class=\"callout callout--tip\"><p><strong>Le bon réflexe :</strong> traitez les rejets par lot de même motif. Dix rejets pour carte périmée se règlent avec une seule consigne à l'accueil ; dix rejets traités un par un ne changent rien à la cause.</p></div><p>Quand ces rejets s'accumulent à côté des rendez-vous et des devis, leur reprise peut passer après le reste. Granit peut reprendre ces rejets à votre place : lecture du motif, correction et nouvel envoi, avec un suivi de la réponse de la complémentaire.</p><h3>Avant la prochaine facture : ce que l'accueil demande</h3><p>Plusieurs de ces corrections peuvent s'éviter le jour de l'examen. À l'accueil, demandez :</p><ul><li>la carte Vitale ou l'attestation de droits à l'Assurance maladie ;</li><li>la carte de tiers payant de la complémentaire, en cours de validité à la date de l'examen ;</li><li>l'identité exacte du bénéficiaire, surtout pour un enfant rattaché à un parent ;</li><li>la situation de grossesse le cas échéant, puisqu'elle limite le tiers payant à l'examen seul.</li></ul><p>Les points à contrôler sur la carte sont détaillés dans la page <a href=\"/ressources/carte-mutuelle-2027-verifier-taux-avant-tiers-payant\">carte mutuelle 2027 : les vérifications avant de faire le tiers payant</a>.</p><h2 id=\"ebd-rejet-preuves\">Quelles preuves garder pour chaque EBD rejeté ?</h2><p><strong>Gardez de quoi montrer que les droits étaient ouverts le jour de l'examen et que la DRE a été envoyée, puis renvoyée.</strong> Ce sont ces éléments qui comptent en cas de relance ou de désaccord avec la complémentaire.</p><ul><li>La copie ou le scan de la carte de tiers payant présentée le jour de l'examen.</li><li>La date de l'examen et la facture correspondante.</li><li>Le motif de rejet tel qu'il est affiché, avec sa date.</li><li>La date du premier envoi de la DRE et celle du nouvel envoi après correction.</li><li>La correction faite, en une ligne (exemple : organisme complémentaire mis à jour).</li></ul><p>En centre de santé, rangez ces preuves au même endroit que le lettrage. La personne qui pointe les virements retrouve ainsi le dossier sans le reconstituer. En cabinet, une note dans le dossier de facturation du patient suffit, à condition d'être datée.</p><h2 id=\"ebd-rejet-delai\">Au bout de combien de temps relancer la part mutuelle ?</h2><p><strong>Relancez quand le délai de paiement prévu par le contrat Inter-AMC est dépassé. Le spécimen publié pour les centres de santé prévoit 7 jours ouvrés après une DRE conforme.</strong> Ce délai figure dans le <a href=\"https://www.tpcomplementaire.fr/iamcps/telechargerDocument?filename=CSTE-SPECIMEN.pdf\">contrat Inter-AMC, spécimen « Centre de santé »</a>. Vérifiez la clause du contrat signé par votre cabinet ou votre centre. C'est un engagement contractuel entre les complémentaires et la structure, pas une règle légale.</p><p>Ce même contrat prévoit que la demande de paiement est faite au plus tard 2 ans après les soins. Là encore, il s'agit d'une clause du contrat, pas d'un délai fixé par la loi. Il donne une marge réelle, mais un rejet laissé de côté plusieurs mois devient difficile à documenter. La carte a pu changer, le patient peut ne pas revenir.</p><p>Côté part obligatoire, l'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783\">article R161-47 du code de la sécurité sociale</a> fixe un délai de transmission de la FSE. En dispense d'avance de frais, il est de 8 jours ouvrés. Un dépassement n'entraîne pas de déchéance, mais il retarde tout le circuit. Une FSE envoyée tard, c'est aussi une part complémentaire qui arrive tard.</p><p>Un rythme simple tient sur trois repères. Contrôlez chaque semaine les parts AMC en attente. Relancez toute DRE conforme restée sans paiement au-delà de 7 jours ouvrés. Faites chaque mois une revue des rejets par cause.</p><h2 id=\"ebd-relance-vaut-le-coup\">Une relance vaut-elle le coup sur une petite part mutuelle ?</h2><p><strong>Oui, dès que la cause est corrigeable. La part d'un EBD est faible, mais la même cause revient sur chaque examen tant qu'elle n'est pas traitée.</strong> Le calcul ne se fait pas sur une ligne, il se fait sur l'ensemble des EBD de l'année.</p><p>Deux raisons plaident pour la relance. D'abord, un rejet non traité ne disparaît pas : la ligne reste ouverte dans la comptabilité et fausse le suivi des impayés. Ensuite, chaque rejet corrigé apprend quelque chose à l'accueil, et la cause suivante est évitée.</p><p>La relance ne vaut pas le coup dans un seul cas : quand le dossier ne peut pas être corrigé. Par exemple, un patient sans complémentaire valide le jour de l'examen. Il vaut alors mieux classer le dossier avec sa raison que de le renvoyer en boucle.</p><div class=\"callout callout--warn\"><p><strong>Le piège :</strong> renvoyer une DRE sans rien changer. Elle revient rejetée pour le même motif, et l'historique du dossier devient illisible pour la personne qui le reprendra.</p></div><p>Pour le gérant, la bonne question n'est donc pas « combien rapporte cette relance ? », mais « combien de rejets ont la même cause ce mois-ci ? ». Une cause qui revient se corrige à la source, à l'accueil ou dans le paramétrage du logiciel. Le même raisonnement vaut pour les autres actes dentaires, notamment les <a href=\"/ressources/dentaire-paniers-100-sante-tiers-payant\">paniers 100 % Santé dentaire</a>, où les montants en jeu sont plus élevés.</p><h2 id=\"ebd-rejet-escalader\">Quand escalader, et vers qui ?</h2><p><strong>Escaladez quand une DRE corrigée revient rejetée pour le même motif, ou quand une DRE conforme reste sans paiement ni retour après la relance.</strong> À ce stade, le problème ne vient probablement plus du dossier, mais du paramétrage ou de l'organisme.</p><ul><li><strong>Vers la complémentaire ou l'opérateur indiqué sur la carte de tiers payant</strong>, quand le motif concerne les droits du patient ou un dossier précis. Joignez les preuves listées plus haut.</li><li><strong>Vers l'Inter-AMC ou votre éditeur de logiciel</strong>, quand tous les EBD d'une même période reviennent rejetés. La cause est alors l'adhésion ou le paramétrage, pas le patient.</li><li><strong>Vers la caisse d'Assurance maladie</strong>, quand c'est la part obligatoire qui bloque, puisque la part complémentaire dépend du bon traitement de la FSE.</li></ul><p>En interne, l'escalade va aussi vers le gérant ou la direction du centre. Le titulaire d'un cabinet dentaire arbitre entre relance et abandon d'une ligne. Dans un centre de santé, la direction suit le recouvrement et décide si une cause récurrente justifie de revoir l'organisation de l'accueil. Dans les deux cas, une revue mensuelle des rejets par cause suffit à repérer ce qui doit remonter.</p>",
+  "tocItems": [
+    {
+      "id": "ebd-rejet-le-cas",
+      "label": "Le rejet de la part mutuelle d'un EBD"
+    },
+    {
+      "id": "ebd-rejet-ce-que-vous-voyez",
+      "label": "Où apparaît le rejet"
+    },
+    {
+      "id": "ebd-rejet-causes",
+      "label": "Les causes probables du rejet"
+    },
+    {
+      "id": "ebd-rejet-corriger",
+      "label": "Corriger et renvoyer la DRE"
+    },
+    {
+      "id": "ebd-rejet-preuves",
+      "label": "Les preuves à garder"
+    },
+    {
+      "id": "ebd-rejet-delai",
+      "label": "Quand relancer la complémentaire"
+    },
+    {
+      "id": "ebd-relance-vaut-le-coup",
+      "label": "Une petite part vaut-elle une relance"
+    },
+    {
+      "id": "ebd-rejet-escalader",
+      "label": "Quand escalader, et vers qui"
+    }
+  ],
+  "faqItems": [
+    {
+      "question": "Pourquoi la part mutuelle de l'examen bucco-dentaire est-elle rejetée ?",
+      "answer": "Cinq causes sont probables : droits complémentaires non ouverts le jour de l'examen, bénéficiaire mal identifié, DRE envoyée trop tôt après l'adhésion Inter-AMC. S'y ajoutent les soins consécutifs facturés hors du cadre du tiers payant intégral, et le doublon. Le motif affiché par le logiciel reste la référence pour savoir quoi corriger."
+    },
+    {
+      "question": "Quelles pièces demander à l'accueil avant de facturer un EBD en tiers payant ?",
+      "answer": "Demandez la carte Vitale ou l'attestation de droits à l'Assurance maladie. Demandez aussi la carte de tiers payant de la complémentaire, valide à la date de l'examen. Vérifiez l'identité exacte du bénéficiaire, surtout pour un enfant rattaché à un parent. Notez aussi une éventuelle grossesse, car le tiers payant ne couvre alors que l'examen."
+    },
+    {
+      "question": "Une relance vaut-elle le coup pour une petite part mutuelle sur un EBD ?",
+      "answer": "Oui, dès que la cause du rejet est corrigeable. La part d'un examen est faible, mais la même cause se répète sur chaque EBD tant qu'elle n'est pas traitée. Le plus efficace est de regrouper les rejets par motif et de corriger la cause à l'accueil ou dans le paramétrage."
+    },
+    {
+      "question": "Que faire si le patient n'a pas sa carte de tiers payant ?",
+      "answer": "Sans carte de tiers payant valide, rien ne permet de vérifier les droits complémentaires du patient le jour de l'examen. Notez-le dans le dossier et demandez la carte avant d'envoyer la DRE. Si les droits ne peuvent pas être établis, classez le dossier avec sa raison plutôt que d'envoyer une demande qui reviendra rejetée."
+    },
+    {
+      "question": "Au bout de combien de temps relancer la part mutuelle d'un EBD ?",
+      "answer": "Le contrat Inter-AMC des centres de santé (spécimen publié) prévoit un paiement sous 7 jours ouvrés après une DRE conforme. Au-delà, sans paiement ni retour, la relance est justifiée. Vérifiez la clause du contrat signé par votre cabinet ou votre centre, car ce délai est contractuel, pas légal."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ameli.fr · Tiers payant de l'examen bucco-dentaire et des soins",
+      "url": "https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/pratique-tiers-payant/tiers-payant-examen-bucco-dentaire-soins"
+    },
+    {
+      "label": "legifrance.gouv.fr · Article L6323-1-7 du code de la santé publique",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567936"
+    },
+    {
+      "label": "tpcomplementaire.fr · Contrat Inter-AMC, spécimen Centre de santé",
+      "url": "https://www.tpcomplementaire.fr/iamcps/telechargerDocument?filename=CSTE-SPECIMEN.pdf"
+    },
+    {
+      "label": "legifrance.gouv.fr · Article R161-47 du code de la sécurité sociale",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783"
+    }
+  ],
+  "figures": [
+    {
+      "id": "circuit-ebd",
+      "type": "flux",
+      "titre": "Le circuit de la part mutuelle d'un EBD",
+      "legende": "La part complémentaire se joue à l'accueil : une carte non vérifiée ressort en rejet au bout du circuit.",
+      "colonnes": [],
+      "elements": [
+        {
+          "label": "Accueil",
+          "detail": "Carte de tiers payant vérifiée à la date de l'examen",
+          "valeurs": [],
+          "focus": true
+        },
+        {
+          "label": "Facture de l'EBD",
+          "detail": "FSE pour l'AMO, DRE pour l'AMC",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Complémentaire",
+          "detail": "Paiement ou rejet de la part AMC",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Pointage",
+          "detail": "Rejet corrigé ou part en attente relancée",
+          "valeurs": [],
+          "focus": false
+        }
+      ]
+    }
+  ],
+  "internalLinks": [
+    {
+      "id": "D0",
+      "slug": "tiers-payant-dentaire",
+      "anchor": "tiers payant dentaire",
+      "type": "parent"
+    },
+    {
+      "id": "R4",
+      "slug": "dentaire-paniers-100-sante-tiers-payant",
+      "anchor": "paniers 100 % Santé dentaire",
+      "type": "sœur"
+    },
+    {
+      "id": "B0",
+      "slug": "rejet-tiers-payant",
+      "anchor": "rejet de tiers payant",
+      "type": "transverse"
+    }
+  ],
+  "liensEntrants": [],
+  "remplace": [],
+  "verticales": [
+    "dentaire",
+    "centres"
+  ],
+  "encart": {
+    "titre": "Vos rejets et vos prises en charge, repris pour vous",
+    "fin": "Les rejets et les demandes de prise en charge, Granit peut s'en occuper.",
+    "texteFin": "Vous gardez vos patients. Granit peut reprendre vos rejets, envoyer vos demandes de prise en charge et suivre les réponses.",
+    "etapes": [
+      "Vous nous montrez ce qui reste dehors",
+      "On regarde ensemble ce qui peut être repris",
+      "Vous décidez de ce que Granit prend en charge"
+    ],
+    "rassure": "Démo de 20 min · sans engagement"
+  },
+  "moteur": {
+    "model": "claude-opus-5-5",
+    "genereLe": "2026-12-24T14:07:38.825Z",
+    "avertissements": [
+      "aucune citation (facultative)",
+      "source non vérifiable (403) : https://www.ameli.fr/chirurgien-dentiste/exercice-liberal/facturation-remuneration/pratique-tiers-payant/tiers-payant-examen-bucco-dentaire-soins",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567936"
+    ],
+    "relecture": {
+      "verdict": "humain",
+      "tours": 2,
+      "model": "claude-opus-5-5",
+      "le": "2026-12-24T14:13:14.142Z"
+    }
+  }
+}
