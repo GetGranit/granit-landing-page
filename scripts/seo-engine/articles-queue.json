@@ -4612,6 +4612,84 @@
     ]
   },
   {
+    "id": "Y18",
+    "slug": "reseaux-operateurs-tiers-payant-janvier-2027-sp-sante-carte-blanche",
+    "category": "rejets",
+    "title": "Janvier 2027 : SP Santé, Carte Blanche, Itelis, quel opérateur de tiers payant pour quelle carte ?",
+    "primaryKeyword": "changement opérateur tiers payant janvier 2027",
+    "keywordCluster": [
+      "SP Santé remplace Viamedis",
+      "CGRM tiers payant 2027",
+      "Kalivia Carte Blanche 2027",
+      "IRCEM Itelis réseau optique",
+      "nouvelle carte mutuelle 2027 opérateur"
+    ],
+    "searchVolume": 0,
+    "unsplashQuery": "health insurance card reader",
+    "status": "pending",
+    "wave": 4,
+    "level": "Fille",
+    "parentSlug": "tiers-payant-professionnels-de-sante",
+    "reader": "Opticien, audioprothésiste, responsable de centre dentaire ou de centre de santé, pharmacien titulaire, responsable de facturation de clinique ou de laboratoire, qui fait du tiers payant sur des contrats gérés par CGRM, Kalivia ou IRCEM et doit savoir vers quel opérateur envoyer prises en charge et factures en janvier",
+    "role": "Trafic",
+    "granitData": "—",
+    "cta": "Parlons de votre tiers payant",
+    "toValidate": "Actualité issue de la veille : https://app.notion.com/p/440ba273162f81b9a046f3e89cff3933 — source : https://cherche-une-bonne-mutuelle.fr/mutuelles-complementaires-301145-reseau-de-soins-lircem-passe-chez-itelis-cgrm-chez-carte-blanche-au-1er-janvier-2027-ce-qui-change-pour-lassure. Date d'effet : 1er janvier 2027. À vérifier : périmètre exact des contrats CGRM concernés ; SP Santé opérateur unique à la place de Viamedis pour ces contrats ; contrats du réseau Kalivia vers Carte Blanche (nouvelle carte envoyée depuis le 10 décembre) ; IRCEM sorti de Kalixia le 26 octobre, rejoint Itelis en optique et audio, i-Santé restant son opérateur de TP ; garanties inchangées selon les organismes ; remboursement parfois moindre hors réseau ; dossiers commencés en décembre et livrés en janvier à revérifier. Ne pas annoncer de taux de rejet. Granit : simple offre, aucune affirmation non validée.",
+    "primaryKeywordMeasured": false,
+    "faqQuestions": [
+      "Quel opérateur de tiers payant utiliser en janvier 2027 pour un contrat géré par CGRM ?",
+      "Que faire d'une prise en charge envoyée à Viamedis avec l'ancienne carte ?",
+      "Comment reconnaître la nouvelle carte Carte Blanche d'un patient du réseau Kalivia ?",
+      "Un magasin partenaire Kalixia ou Kalivia reste-t-il dans le réseau du patient ?",
+      "Faut-il revérifier les dossiers commencés en décembre et livrés en janvier ?"
+    ],
+    "internalLinks": [
+      {
+        "id": "T0",
+        "slug": "tiers-payant-professionnels-de-sante",
+        "anchor": "tiers payant",
+        "type": "parent"
+      },
+      {
+        "id": "A3",
+        "slug": "portail-sp-sante",
+        "anchor": "portail SP Santé",
+        "type": "sœur"
+      },
+      {
+        "id": "A1",
+        "slug": "portail-viamedis",
+        "anchor": "portail Viamedis",
+        "type": "sœur"
+      },
+      {
+        "id": "Y14",
+        "slug": "carte-mutuelle-2027-verifier-taux-avant-tiers-payant",
+        "anchor": "carte mutuelle 2027",
+        "type": "sœur"
+      },
+      {
+        "id": "Y5",
+        "slug": "carte-blanche-reseau-optique-2027-signer",
+        "anchor": "réseau Carte Blanche 2027",
+        "type": "sœur"
+      },
+      {
+        "id": "Y12",
+        "slug": "patient-change-mutuelle-janvier-verifier-droits",
+        "anchor": "changement de mutuelle en janvier",
+        "type": "sœur"
+      }
+    ],
+    "verticales": [
+      "optique",
+      "dentaire",
+      "centres",
+      "pharmacie",
+      "cliniques"
+    ]
+  },
+  {
     "id": "Y17",
     "slug": "mutuelle-justificatif-chambre-particuliere-clinique",
     "category": "rejets",
