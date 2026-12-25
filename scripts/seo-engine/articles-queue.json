@@ -4627,7 +4627,7 @@
     ],
     "searchVolume": 0,
     "unsplashQuery": "health insurance card reader",
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": "tiers-payant-professionnels-de-sante",
@@ -4688,7 +4688,8 @@
       "centres",
       "pharmacie",
       "cliniques"
-    ]
+    ],
+    "publishedAt": "2026-12-25"
   },
   {
     "id": "Y19",
