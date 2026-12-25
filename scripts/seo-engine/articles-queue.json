@@ -4691,6 +4691,67 @@
     ]
   },
   {
+    "id": "Y19",
+    "slug": "audioprothese-devis-signe-avant-31-decembre-taux-60",
+    "category": "guide-tiers-payant",
+    "title": "Audioprothèse : le devis signé avant le 31 décembre garde le remboursement à 60 %, que faire de vos dossiers en cours ?",
+    "primaryKeyword": "devis audioprothèse 31 décembre 2026 taux 60 %",
+    "keywordCluster": [
+      "remboursement aide auditive 60 % 50 %",
+      "devis signé avant le 31 décembre audioprothèse",
+      "aide auditive 1er janvier 2027 devis en cours",
+      "prise en charge mutuelle audio nouveau taux"
+    ],
+    "searchVolume": 0,
+    "unsplashQuery": "hearing aid consultation",
+    "status": "pending",
+    "wave": 4,
+    "level": "Fille",
+    "parentSlug": "tiers-payant-audioprothesiste",
+    "reader": "Audioprothésiste, responsable de centre auditif ou assistante chargée du tiers payant, qui a des essais et des devis en cours au 31 décembre 2026",
+    "role": "Trafic",
+    "granitData": "—",
+    "cta": "Parlons de votre tiers payant",
+    "toValidate": "Actualité issue de la veille : https://app.notion.com/p/441ba273162f814eb26ac2a538b728d1 — source : https://www.ouiemagazine.net/2026/12/23/3-precisions-importantes-nouveau-taux-remboursement/. Date d'effet : 1er janvier 2027. À vérifier : selon la page LPP d'Ameli mise à jour le 21 décembre, le taux de 60 % s'applique au devis signé après l'essai au plus tard le 31 décembre 2026, même si l'appareil est remis en 2027 ; taux de 50 % à partir du 1er janvier ; écarts annoncés (40 € par oreille pour un adulte, 140 € avant 20 ans) à revérifier sur Ameli le jour de la rédaction ; la notice à afficher ne mentionne pas encore le taux de 50 % ; règle différente de l'optique (date de remise). Complète l'article publié aides-auditives-2027-devis-prise-en-charge (écrit avant ces précisions). Ne pas affirmer que des rejets surviendront ; aucune affirmation non validée sur Granit. Relecture humaine obligatoire.",
+    "primaryKeywordMeasured": false,
+    "faqQuestions": [
+      "Quel devis d'audioprothèse garde le remboursement à 60 % après le 31 décembre 2026 ?",
+      "La date de remise de l'appareil compte-t-elle pour le taux de remboursement ?",
+      "Que faire d'un patient encore en essai sans devis signé au 31 décembre ?",
+      "Faut-il refaire la demande de prise en charge à la mutuelle sur les dossiers à cheval ?",
+      "Quelle différence de règle entre l'optique et l'audio au 1er janvier 2027 ?"
+    ],
+    "internalLinks": [
+      {
+        "id": "Y19a",
+        "slug": "tiers-payant-audioprothesiste",
+        "anchor": "tiers payant audioprothésiste",
+        "type": "parent"
+      },
+      {
+        "id": "Y19b",
+        "slug": "aides-auditives-2027-devis-prise-en-charge",
+        "anchor": "aides auditives au 1er janvier 2027",
+        "type": "sœur"
+      },
+      {
+        "id": "Y19c",
+        "slug": "audioprothese-renouvellement-tiers-payant",
+        "anchor": "renouvellement d'appareillage",
+        "type": "transverse"
+      },
+      {
+        "id": "Y19d",
+        "slug": "ticket-moderateur-2027-tiers-payant",
+        "anchor": "ticket modérateur 2027",
+        "type": "transverse"
+      }
+    ],
+    "verticales": [
+      "optique"
+    ]
+  },
+  {
     "id": "Y17",
     "slug": "mutuelle-justificatif-chambre-particuliere-clinique",
     "category": "rejets",
