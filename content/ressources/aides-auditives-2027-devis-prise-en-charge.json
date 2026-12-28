@@ -144,7 +144,13 @@
       "type": "transverse"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "audioprothese-devis-signe-avant-31-decembre-taux-60",
+      "anchor": "Audioprothèse : le devis signé avant le 31 décembre garde le remboursement à 60 %, que faire de vos dossiers en cours ?",
+      "type": "soeur"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "optique"

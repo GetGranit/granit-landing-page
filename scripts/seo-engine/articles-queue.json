@@ -4705,7 +4705,7 @@
     ],
     "searchVolume": 0,
     "unsplashQuery": "hearing aid consultation",
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": "tiers-payant-audioprothesiste",
@@ -4750,7 +4750,8 @@
     ],
     "verticales": [
       "optique"
-    ]
+    ],
+    "publishedAt": "2026-12-28"
   },
   {
     "id": "Y17",
