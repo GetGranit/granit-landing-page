@@ -4767,7 +4767,7 @@
     ],
     "searchVolume": 0,
     "unsplashQuery": "hospital admission desk",
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Fille",
     "parentSlug": "tiers-payant-professionnels-de-sante",
@@ -4806,7 +4806,8 @@
     ],
     "verticales": [
       "cliniques"
-    ]
+    ],
+    "publishedAt": "2026-12-29"
   },
   {
     "id": "AU0",

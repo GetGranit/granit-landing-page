@@ -220,7 +220,13 @@
       "type": "sœur"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "mutuelle-justificatif-chambre-particuliere-clinique",
+      "anchor": "Chambre particulière : une mutuelle réclame le formulaire signé, que répondre et que conserver ?",
+      "type": "soeur"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "optique",
