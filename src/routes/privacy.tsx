@@ -38,7 +38,7 @@ const content: Record<"fr" | "en", Content> = {
     ],
     sections: [
       { title: "1. Rôles", body: [
-        "Pour les données que le Client confie au Service (données de ses patients, de ses magasins, de ses comptes sur des plateformes tierces), le Prestataire agit en qualité de Sous-traitant (art. 28 RGPD) et le Client est Responsable de traitement, conformément à l'article 9 des CGV.",
+        "Pour les données que le Client confie au Service (données de ses patients, de ses magasins, de ses comptes sur des plateformes tierces), le Prestataire agit en qualité de Sous-traitant (art. 28 RGPD) et le Client est Responsable de traitement, conformément à l'article 11 des CGV.",
         "Pour les données de ses propres contacts (utilisateurs de l'application, demandes de démo), le Prestataire est Responsable de traitement.",
       ] },
       { title: "2. Données traitées", body: [
@@ -61,14 +61,14 @@ const content: Record<"fr" | "en", Content> = {
         "Les données de santé sont traitées pour le compte du Client dans le cadre de l'article 9 du RGPD et du Code de la santé publique.",
       ] },
       { title: "5. Sous-traitants et partage", body: [
-        "Le Prestataire ne cède, ne revend ni n'exploite les données à des fins propres. Il recourt à des prestataires techniques (hébergement, modèles d'intelligence artificielle) dans les conditions de l'article 5 des CGV : hébergement au sein de l'Union européenne, niveau de sécurité et de conformité maintenu. Les données sont également transmises aux plateformes que le Client demande d'utiliser pour son compte, et aux autorités lorsque la loi l'impose.",
+        "Le Prestataire ne cède, ne revend ni n'exploite les données à des fins propres. Il recourt à des prestataires techniques (hébergement, modèles d'intelligence artificielle) dans les conditions de l'article 12 des CGV : hébergement au sein de l'Union européenne, niveau de sécurité et de conformité maintenu. Les données sont également transmises aux plateformes que le Client demande d'utiliser pour son compte, et aux autorités lorsque la loi l'impose.",
       ] },
       { title: "6. Hébergement et sécurité", body: [
-        "Les données sont hébergées au sein de l'Union européenne, sur une infrastructure certifiée HDS, sans transfert hors UE. Elles sont chiffrées en transit et au repos, les accès sont restreints selon le principe du moindre privilège et chaque action d'agent est journalisée.",
+        "Les données sont hébergées au sein de l'Union européenne, sur une infrastructure certifiée HDS. Elles sont chiffrées en transit et au repos, les accès sont restreints selon le principe du moindre privilège et chaque action d'agent est journalisée.",
         "Aucune donnée patient n'est utilisée pour entraîner des modèles tiers ; les modèles utilisés sont hébergés en Europe.",
       ] },
       { title: "7. Durées de conservation", body: [
-        "• Données du Service : pendant la durée du contrat, puis restituées et supprimées dans les 30 jours suivant sa fin (article 10 des CGV).",
+        "• Données du Service : pendant la durée du contrat, puis restituées et supprimées dans les 30 jours suivant sa fin (article 15 des CGV).",
         "• Accès et jetons d'autorisation : jusqu'à leur révocation par le Client ou la fin du contrat.",
         "• Contacts commerciaux : 3 ans après le dernier échange.",
       ] },
@@ -93,7 +93,7 @@ const content: Record<"fr" | "en", Content> = {
     ],
     sections: [
       { title: "1. Roles", body: [
-        "For data the Client entrusts to the Service (data on its patients, its stores and its accounts on third-party platforms), the Provider acts as Processor (art. 28 GDPR) and the Client is the Controller, in accordance with article 9 of the GTC.",
+        "For data the Client entrusts to the Service (data on its patients, its stores and its accounts on third-party platforms), the Provider acts as Processor (art. 28 GDPR) and the Client is the Controller, in accordance with article 11 of the GTC.",
         "For data about its own contacts (application users, demo requests), the Provider is the Controller.",
       ] },
       { title: "2. Data processed", body: [
@@ -116,14 +116,14 @@ const content: Record<"fr" | "en", Content> = {
         "Health data is processed on behalf of the Client under article 9 GDPR and the French Public Health Code.",
       ] },
       { title: "5. Processors and sharing", body: [
-        "The Provider does not transfer, resell or exploit data for its own purposes. It uses technical providers (hosting, artificial intelligence models) under the conditions of article 5 of the GTC: hosting within the European Union, security and compliance levels maintained. Data is also sent to the platforms the Client asks the Service to use on its behalf, and to authorities when required by law.",
+        "The Provider does not transfer, resell or exploit data for its own purposes. It uses technical providers (hosting, artificial intelligence models) under the conditions of article 12 of the GTC: hosting within the European Union, security and compliance levels maintained. Data is also sent to the platforms the Client asks the Service to use on its behalf, and to authorities when required by law.",
       ] },
       { title: "6. Hosting and security", body: [
-        "Data is hosted within the European Union, on HDS-certified infrastructure (French certification for health data hosting), with no transfer outside the EU. It is encrypted in transit and at rest, access follows the least-privilege principle and every agent action is logged.",
+        "Data is hosted within the European Union, on HDS-certified infrastructure (French certification for health data hosting). It is encrypted in transit and at rest, access follows the least-privilege principle and every agent action is logged.",
         "No patient data is used to train third-party models; the models used are hosted in Europe.",
       ] },
       { title: "7. Retention periods", body: [
-        "• Service data: for the duration of the contract, then returned and deleted within 30 days after its end (article 10 of the GTC).",
+        "• Service data: for the duration of the contract, then returned and deleted within 30 days after its end (article 15 of the GTC).",
         "• Access credentials and authorization tokens: until revoked by the Client or the end of the contract.",
         "• Business contacts: 3 years after the last exchange.",
       ] },
