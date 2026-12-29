@@ -32,6 +32,7 @@ import { Route as ActualitesSlugRouteImport } from './routes/actualites.$slug'
 import { Route as AgentsIndexRouteImport } from './routes/agents.index'
 import { Route as AgentsMetierRouteImport } from './routes/agents.$metier'
 import { Route as BlogSplatRouteImport } from './routes/blog.$'
+import { Route as CgvVersionRouteImport } from './routes/cgv_.$version'
 import { Route as EnIndexRouteImport } from './routes/en.index'
 import { Route as EnCgvRouteImport } from './routes/en.cgv'
 import { Route as MetiersIndexRouteImport } from './routes/metiers.index'
@@ -166,6 +167,11 @@ const BlogSplatRoute = BlogSplatRouteImport.update({
   path: '/blog/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CgvVersionRoute = CgvVersionRouteImport.update({
+  id: '/cgv_/$version',
+  path: '/cgv/$version',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const EnIndexRoute = EnIndexRouteImport.update({
   id: '/en/',
   path: '/en/',
@@ -282,6 +288,7 @@ export interface FileRoutesByFullPath {
   '/actualites/$slug': typeof ActualitesSlugRoute
   '/agents/$metier': typeof AgentsMetierRoute
   '/blog/$': typeof BlogSplatRoute
+  '/cgv/$version': typeof CgvVersionRoute
   '/en/cgv': typeof EnCgvRoute
   '/metiers/$metier': typeof MetiersMetierRoute
   '/outils/cout-tiers-payant': typeof OutilsCoutTiersPayantRoute
@@ -323,6 +330,7 @@ export interface FileRoutesByTo {
   '/actualites/$slug': typeof ActualitesSlugRoute
   '/agents/$metier': typeof AgentsMetierRoute
   '/blog/$': typeof BlogSplatRoute
+  '/cgv/$version': typeof CgvVersionRoute
   '/en/cgv': typeof EnCgvRoute
   '/metiers/$metier': typeof MetiersMetierRoute
   '/outils/cout-tiers-payant': typeof OutilsCoutTiersPayantRoute
@@ -367,6 +375,7 @@ export interface FileRoutesById {
   '/actualites/$slug': typeof ActualitesSlugRoute
   '/agents/$metier': typeof AgentsMetierRoute
   '/blog/$': typeof BlogSplatRoute
+  '/cgv_/$version': typeof CgvVersionRoute
   '/en/cgv': typeof EnCgvRoute
   '/metiers/$metier': typeof MetiersMetierRoute
   '/outils/cout-tiers-payant': typeof OutilsCoutTiersPayantRoute
@@ -412,6 +421,7 @@ export interface FileRouteTypes {
     | '/actualites/$slug'
     | '/agents/$metier'
     | '/blog/$'
+    | '/cgv/$version'
     | '/en/cgv'
     | '/metiers/$metier'
     | '/outils/cout-tiers-payant'
@@ -453,6 +463,7 @@ export interface FileRouteTypes {
     | '/actualites/$slug'
     | '/agents/$metier'
     | '/blog/$'
+    | '/cgv/$version'
     | '/en/cgv'
     | '/metiers/$metier'
     | '/outils/cout-tiers-payant'
@@ -496,6 +507,7 @@ export interface FileRouteTypes {
     | '/actualites/$slug'
     | '/agents/$metier'
     | '/blog/$'
+    | '/cgv_/$version'
     | '/en/cgv'
     | '/metiers/$metier'
     | '/outils/cout-tiers-payant'
@@ -539,6 +551,7 @@ export interface RootRouteChildren {
   TarifsRoute: typeof TarifsRoute
   AgentsMetierRoute: typeof AgentsMetierRoute
   BlogSplatRoute: typeof BlogSplatRoute
+  CgvVersionRoute: typeof CgvVersionRoute
   EnCgvRoute: typeof EnCgvRoute
   MetiersMetierRoute: typeof MetiersMetierRoute
   OutilsCoutTiersPayantRoute: typeof OutilsCoutTiersPayantRoute
@@ -717,6 +730,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/$'
       fullPath: '/blog/$'
       preLoaderRoute: typeof BlogSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cgv_/$version': {
+      id: '/cgv_/$version'
+      path: '/cgv/$version'
+      fullPath: '/cgv/$version'
+      preLoaderRoute: typeof CgvVersionRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/en/': {
@@ -901,6 +921,7 @@ const rootRouteChildren: RootRouteChildren = {
   TarifsRoute: TarifsRoute,
   AgentsMetierRoute: AgentsMetierRoute,
   BlogSplatRoute: BlogSplatRoute,
+  CgvVersionRoute: CgvVersionRoute,
   EnCgvRoute: EnCgvRoute,
   MetiersMetierRoute: MetiersMetierRoute,
   OutilsCoutTiersPayantRoute: OutilsCoutTiersPayantRoute,

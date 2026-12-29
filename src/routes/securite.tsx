@@ -139,7 +139,7 @@ const content: Record<"fr" | "en", Content> = {
         k: "Rôles",
         v: "Vous êtes responsable de traitement, Granit est sous-traitant (article 28 du RGPD).",
         src: "cgv",
-        ref: "CGV, article 9",
+        ref: "CGV, article 11",
       },
       {
         k: "Incident",
@@ -151,7 +151,7 @@ const content: Record<"fr" | "en", Content> = {
         k: "Restitution",
         v: "Vos données en CSV ou JSON, sur demande et au plus tard 30 jours après la fin du contrat, puis supprimées.",
         src: "cgv",
-        ref: "CGV, article 10",
+        ref: "CGV, article 15",
       },
       {
         k: "Vos droits",
@@ -253,7 +253,7 @@ const content: Record<"fr" | "en", Content> = {
         k: "Roles",
         v: "You are the data controller, Granit is the processor (GDPR article 28).",
         src: "cgv",
-        ref: "Terms, article 9",
+        ref: "Terms, article 11",
       },
       {
         k: "Incident",
@@ -265,7 +265,7 @@ const content: Record<"fr" | "en", Content> = {
         k: "Return",
         v: "Your data in CSV or JSON, on request and no later than 30 days after the contract ends, then deleted.",
         src: "cgv",
-        ref: "Terms, article 10",
+        ref: "Terms, article 15",
       },
       {
         k: "Your rights",

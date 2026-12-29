@@ -161,7 +161,7 @@ const staticPages = [
     priority: "0.5",
     freq: "monthly",
   },
-  { path: "/cgv", files: ["src/routes/cgv.tsx"], priority: "0.3", freq: "yearly" },
+  { path: "/cgv", files: ["src/routes/cgv.tsx", "content/cgv"], priority: "0.3", freq: "yearly" },
   { path: "/privacy", files: ["src/routes/privacy.tsx"], priority: "0.3", freq: "yearly" },
 ];
 
