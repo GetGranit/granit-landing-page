@@ -183,7 +183,13 @@
       "type": "sœur"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "tiers-payant-audioprothesiste",
+      "anchor": "Tiers payant audioprothésiste : de la prise en charge mutuelle au paiement",
+      "type": "soeur"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "cliniques"

@@ -4826,7 +4826,7 @@
       "devis normalisé audioprothèse"
     ],
     "searchVolume": 0,
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Pilier métier",
     "parentSlug": "tiers-payant-professionnels-de-sante",
@@ -4921,7 +4921,8 @@
       "optique"
     ],
     "auteur": "laura",
-    "unsplashQuery": "hearing aid consultation"
+    "unsplashQuery": "hearing aid consultation",
+    "publishedAt": "2026-12-30"
   },
   {
     "id": "S0",

@@ -1,0 +1,243 @@
+{
+  "slug": "tiers-payant-audioprothesiste",
+  "id": "AU0",
+  "category": "guide-tiers-payant",
+  "categoryName": "Guide du tiers payant",
+  "type": "standard",
+  "plateforme": null,
+  "title": "Tiers payant audioprothésiste : de la prise en charge mutuelle au paiement",
+  "seoTitle": "Tiers payant audioprothésiste : de la PEC au paiement",
+  "primaryKeyword": "tiers payant audioprothésiste",
+  "keywordCluster": [
+    "tiers payant appareil auditif",
+    "prise en charge mutuelle appareil auditif",
+    "audioprothésiste mutuelle",
+    "carte vitale tiers payant audioprothèse",
+    "facturation aide auditive fin d'essai",
+    "part AMO part AMC aide auditive",
+    "réseaux de soins audioprothésiste",
+    "devis normalisé audioprothèse"
+  ],
+  "parentSlug": "tiers-payant-professionnels-de-sante",
+  "level": "Pilier métier",
+  "author": null,
+  "reviewer": null,
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "checkedOn": null,
+  "wordCount": 2179,
+  "readTime": 9,
+  "metaDescription": "Du devis à la fin d'essai, voici comment un audioprothésiste fait le tiers payant : carte Vitale, prise en charge mutuelle, facture et pointage des virements.",
+  "contentHtml": "<p><strong>Le tiers payant audioprothésiste se joue en trois temps. D'abord la prise en charge de la mutuelle, avant l'appareillage. Puis la facture, à la fin de l'essai. Enfin le pointage des paiements de la Sécurité sociale et de la mutuelle.</strong> Depuis le 1er janvier 2025, il suppose aussi la carte Vitale du patient.</p><div class=\"key-takeaways\"><strong>L'essentiel</strong><ul><li>La part AMO (Sécurité sociale) passe par la feuille de soins électronique et la carte Vitale. La part AMC (mutuelle) peut passer par une demande de prise en charge sur le portail de la plateforme de la carte de tiers payant.</li><li>Depuis le 1er janvier 2025, l'avenant 1 à la convention des audioprothésistes exige la carte Vitale pour le tiers payant, hors AME et personnes détenues.</li><li>La facture se fait après un essai d'au moins 30 jours, jamais à la signature du devis.</li><li>La participation de l'assuré sur les aides auditives peut changer au 1er janvier 2027 : le taux 2027 reste à confirmer.</li><li>Avant chaque rendez-vous de facturation, vérifiez que l'accord de prise en charge est toujours valable et que les droits sont toujours ouverts.</li></ul></div><h2 id=\"qui-paie-quoi\">Qui paie quoi sur une aide auditive en tiers payant ?</h2><p>Sur une aide auditive, deux financeurs se partagent la dépense : l'assurance maladie obligatoire (AMO, la Sécurité sociale) et l'assurance maladie complémentaire (AMC, la mutuelle). Le tiers payant consiste à encaisser ces deux parts directement auprès d'eux : le patient ne règle au centre que son reste à charge.</p><p>Les deux parts ne suivent pas le même chemin. La part AMO, aussi appelée part RO (régime obligatoire), part avec la feuille de soins électronique (FSE) transmise par votre logiciel via SESAM-Vitale. La part AMC, ou part RC (régime complémentaire), dépend de la mutuelle du patient. Elle dépend aussi, le cas échéant, de la plateforme de tiers payant qui gère ses prises en charge.</p><div class=\"tbl\"><table><tr><th>Part</th><th>Qui la paie</th><th>Comment elle arrive au centre</th></tr><tr><td>Part AMO (RO)</td><td>La caisse d'Assurance maladie du patient</td><td>FSE avec carte Vitale, retours NOEMIE, virement de la caisse</td></tr><tr><td>Part AMC (RC)</td><td>La mutuelle, ou la plateforme qui la gère</td><td>Accord de prise en charge, facture, virement de la mutuelle ou de la plateforme</td></tr><tr><td>Reste à charge</td><td>Le patient</td><td>Encaissé au centre le jour de la facturation</td></tr></table></div><p>La répartition dépend de la classe de l'équipement. En classe I, celle du 100 % Santé, l'appareil n'a pas de reste à charge pour un patient couvert par un contrat responsable. La page <a href=\"https://www.ameli.fr/professionnel-de-la-lpplatm/exercice-professionnel/facturation/aide-auditive-dans-le-cadre-du-100-sante\">ameli.fr sur les aides auditives du 100 % Santé</a> le rappelle. En classe II, les prix sont libres : la part AMC dépend des garanties du contrat et un reste à charge est possible.</p><p>La mutuelle complète la part AMO selon le contrat. Pour vous, ce qui compte est la ligne de partage entre RO et RC sur chaque facture : c'est elle que vous retrouverez au moment du pointage.</p><p>Un dernier point de vocabulaire : la prise en charge s'apprécie par oreille. Un appareillage binaural, c'est deux équipements, deux lignes et deux droits à vérifier. C'est vrai en particulier lors d'un <a href=\"/ressources/audioprothese-renouvellement-tiers-payant\">renouvellement d'appareil auditif</a>, où une oreille peut être éligible et l'autre non.</p><h2 id=\"tiers-payant-obligatoire\">Le tiers payant audioprothésiste est-il obligatoire ?</h2><p>Les pages consultées ne posent pas d'obligation générale de tiers payant pour l'audioprothésiste. Vérifiez le cas du 100 % Santé sur la <a href=\"https://www.ameli.fr/professionnel-de-la-lpplatm/exercice-professionnel/facturation/aide-auditive-dans-le-cadre-du-100-sante\">page ameli.fr consacrée aux aides auditives</a>. Le montant d'une aide auditive rend l'avance de frais lourde pour un patient.</p><p>Il existe une exception à connaître : les bénéficiaires de la Complémentaire santé solidaire (CSS) n'ont pas à avancer les frais. La page <a href=\"https://www.service-public.fr/particuliers/vosdroits/F167\">service-public.fr sur le tiers payant</a> décrit ce dispositif. Pour la facturation d'une aide auditive à un bénéficiaire de la CSS, référez-vous à la page ameli.fr sur les aides auditives du 100 % Santé.</p><p>Côté mutuelle, le tiers payant passe par un cadre contractuel. Pour encaisser la part AMC d'un adhérent, votre centre doit en général être conventionné avec la plateforme de tiers payant qui gère sa mutuelle. Certaines plateformes sont aussi des réseaux de soins : l'adhésion au réseau peut conditionner le tiers payant ou le niveau de remboursement de l'adhérent. Lisez la convention de chaque plateforme avant de promettre au patient qu'il n'avancera rien.</p><h2 id=\"carte-vitale-2025\">Pourquoi la carte Vitale est-elle exigée depuis 2025 ?</h2><p>Depuis le 1er janvier 2025, la carte Vitale du patient est obligatoire pour pratiquer le tiers payant sur une aide auditive. Cette règle vient de l'<a href=\"https://www.ameli.fr/professionnel-de-la-lpplatm/textes-reference/conventions-nationales-avenants/la-convention-des-audioprothesistes-et-ses-avenants/avenant-1-la-convention-des-audioprothesistes-lutte-contre-la-fraude\">avenant 1 à la convention des audioprothésistes, consacré à la lutte contre la fraude</a>, signé le 4 novembre 2024.</p><p>Deux exceptions sont prévues : les bénéficiaires de l'aide médicale de l'État (AME) et les personnes détenues. Pour tous les autres patients, pas de carte Vitale, pas de tiers payant. Le même avenant encadre l'usage de l'ADRi (acquisition des droits intégrée). Ce service interroge en ligne, depuis votre logiciel, les droits AMO du patient à la date du jour.</p><p>Concrètement, la carte Vitale se demande dès le rendez-vous de devis, pas le jour de la facturation. Un patient qui vient la chercher « la prochaine fois » repousse la facture et, si l'accord de la mutuelle expire entre-temps, tout le dossier.</p><div class=\"callout callout--warn\"><p><strong>Le piège :</strong> une photocopie ou une attestation de droits ne remplace pas la carte Vitale pour le tiers payant en audio. Notez dans le dossier, dès le devis, que la carte a été présentée et lue.</p></div><h2 id=\"prise-en-charge-mutuelle\">Comment obtenir la prise en charge de la mutuelle ?</h2><p>La prise en charge (PEC) de la mutuelle s'obtient avant l'appareillage, sur le portail de la plateforme indiquée sur la carte de tiers payant du patient. C'est l'accord de PEC, pas le devis, qui engage la mutuelle sur un montant.</p><ol class=\"steps\"><li><strong>Lire la carte de tiers payant.</strong> Le logo ou le nom de la plateforme, le numéro d'organisme et les dates de validité y figurent. En cas de doute, l'outil <a href=\"/ressources/mutuelle-quel-portail\">ma mutuelle passe par quel portail</a> aide à retrouver le bon portail.</li><li><strong>Vérifier les droits à la date prévue de facturation.</strong> Une carte valable aujourd'hui peut expirer pendant l'essai, notamment en fin d'année.</li><li><strong>Préparer les pièces.</strong> Le devis normalisé, l'ordonnance et les références des équipements, oreille par oreille.</li><li><strong>Saisir la demande sur le portail.</strong> Organisme choisi dans le sélecteur, bénéficiaire, classe, montants : les champs doivent correspondre exactement au devis.</li><li><strong>Lire la réponse.</strong> Accord, accord sous réserve de pièces, en instance ou refus : chaque statut appelle un geste différent.</li><li><strong>Garder la preuve.</strong> Le numéro d'accord et la date de fin de validité de la PEC, enregistrés dans le dossier du patient.</li></ol><p>Le devis normalisé est le document type que vous remettez au patient avant toute vente d'aide auditive. Il présente l'offre de classe I et, le cas échéant, l'équipement de classe II proposé, avec la part prise en charge et le reste à charge. Il sert de base à la demande de PEC : un écart entre le devis signé et la demande saisie suffit à bloquer le dossier.</p><h3>Accord, accord sous réserve, en instance, refus</h3><p>Un accord fixe la part que la mutuelle s'engage à payer, pour une durée donnée. Un accord sous réserve attend une pièce : tant qu'elle n'est pas fournie, l'accord ne vaut rien. Un dossier en instance n'a pas encore été traité. Un refus porte un motif : c'est lui qui dit s'il faut corriger la saisie, compléter le dossier ou renoncer au tiers payant mutuelle.</p><h3>Le cas des réseaux de soins audioprothésiste</h3><p>Quand la mutuelle du patient s'appuie sur un réseau de soins, la demande passe par le portail de ce réseau, avec ses propres règles. Si votre centre n'en est pas membre, le tiers payant sur la part mutuelle peut ne pas être possible. Le remboursement de l'adhérent peut aussi être différent. Vérifiez ce point avant de présenter le devis, pas après.</p><h2 id=\"facturer-fin-essai\">Quand facturer une aide auditive : devis ou fin d'essai ?</h2><p>Une aide auditive se facture à la fin de l'essai, jamais à la signature du devis. L'<a href=\"https://www.ameli.fr/professionnel-de-la-lpplatm/textes-reference/conventions-nationales-avenants/la-convention-des-audioprothesistes-et-ses-avenants/avenant-1-la-convention-des-audioprothesistes-lutte-contre-la-fraude\">avenant 1 à la convention</a> impose un essai d'au moins 30 jours avant la facture.</p><p>Entre le devis et la facture, il se passe donc au moins un mois, parfois plus avec les réglages. C'est pendant ce temps qu'un dossier se fragilise : l'accord de PEC peut arriver à échéance, le patient changer de mutuelle, ses droits AMO évoluer. La facture doit refléter la situation du jour de la facturation, pas celle du jour du devis.</p><p>Le jour de la facture, trois choses se font en parallèle. La FSE part vers l'AMO avec la carte Vitale lue. La part mutuelle suit le circuit prévu par la plateforme, rattachée à l'accord de PEC. Le patient règle son éventuel reste à charge au centre.</p><div data-figure=\"parcours-aide-auditive\"></div><div class=\"callout callout--tip\"><p><strong>Le bon réflexe :</strong> la veille du rendez-vous de facturation, ouvrez l'accord de PEC sur le portail et vérifiez sa date de fin, le bénéficiaire et les montants. Un accord expiré se redemande avant que le patient ne soit en face de vous.</p></div><p>Si le patient rend l'appareil pendant l'essai, aucune facture n'est émise. Annulez alors la PEC ou laissez-la expirer, selon les règles du portail. Vous ne gardez ainsi aucun accord ouvert sans suite dans vos tableaux de suivi.</p><h2 id=\"suivre-paiement\">Comment suivre le paiement des parts AMO et AMC ?</h2><p>Le paiement se suit en rapprochant chaque virement reçu des factures émises, part AMO d'un côté, part AMC de l'autre. Une facture n'est soldée que lorsque les deux parts sont arrivées et correspondent aux montants attendus.</p><p>Pour la part AMO, les retours NOEMIE de l'Assurance maladie indiquent si chaque facture a été payée, rejetée ou payée partiellement. NOEMIE est la norme d'échange qui renvoie ces informations à votre logiciel. Un rejet AMO porte un code : la <a href=\"/ressources/codes-rejets-noemie\">liste des codes rejets NOEMIE</a> aide à le lire.</p><p>Pour la part AMC, un virement de mutuelle ou de plateforme peut regrouper plusieurs factures en un seul montant. Il faut alors le ventiler avec le relevé de la plateforme pour savoir ce qui est payé, ce qui manque et ce qui a été réduit. La méthode est détaillée dans notre page sur le <a href=\"/ressources/rapprochement-bancaire-tiers-payant\">rapprochement bancaire du tiers payant</a>.</p><p>Une part attendue qui n'arrive pas se relance, mais pas trop tôt ni trop tard : les repères sont dans notre article sur <a href=\"/ressources/quand-relancer-mutuelle\">quand relancer une mutuelle</a>. Un écart peut ne se découvrir qu'au pointage, des semaines après la facture. Sa cause remonte pourtant à la PEC ou au jour de la facturation.</p><p>Quand ces dossiers s'accumulent, le suivi passe après les rendez-vous patients. Ce travail peut être confié à <a href=\"/metiers\">Granit</a> : des agents déposent les demandes de prise en charge sur les portails et en suivent la réponse. Ils signalent ce qu'il faut vérifier avant la facturation, puis rapprochent les virements Sécurité sociale et mutuelle des factures et listent les écarts.</p><h2 id=\"janvier-2027\">Que change le 1er janvier 2027 pour vos devis ?</h2><p>Au 1er janvier 2027, la participation de l'assuré sur les aides auditives peut changer, et avec elle le partage entre part AMO et part AMC. Les pages consultées ne donnent pas encore le taux applicable en 2027.</p><p>Le risque pour vos dossiers est simple : un devis signé en 2026 et facturé en 2027, après l'essai, avec une PEC calculée sur l'ancienne répartition.</p><ul><li>Repérez les dossiers dont l'essai se termine après le 31 décembre.</li><li>Vérifiez, pour chacun, la date de l'accord de PEC et les montants qu'il retient.</li><li>Surveillez les consignes des plateformes sur les demandes à refaire ou à conserver.</li><li>Prévenez les patients concernés que leur reste à charge peut évoluer en classe II.</li></ul><p>Les effets détaillés pour vos factures sont suivis dans notre page sur le <a href=\"/ressources/ticket-moderateur-2027-tiers-payant\">ticket modérateur 2027</a>, mise à jour au fil des textes. Pour les devis en cours, voir <a href=\"/ressources/aides-auditives-2027-devis-prise-en-charge\">les points à vérifier sur vos devis d'aides auditives en 2027</a>.</p><h2 id=\"erreurs-dossier-audio\">Quelles erreurs bloquent un dossier d'aide auditive ?</h2><p>Avant l'envoi, cinq points se vérifient : la carte Vitale, les droits, la mutuelle saisie, la validité de l'accord et la date de facture. Le tableau ci-dessous les relie à l'endroit où les vérifier, avec le pointage des virements.</p><div class=\"tbl\"><table><tr><th>Cause</th><th>Où vérifier</th><th>Correction</th></tr><tr><td>Carte Vitale absente le jour de la facture</td><td>Dossier patient, note du rendez-vous de devis</td><td>Reporter la facture ou sortir du tiers payant, hors AME et détenus</td></tr><tr><td>Droits AMO ou mutuelle fermés pendant l'essai</td><td>ADRi, carte de tiers payant, portail de la plateforme</td><td>Mettre à jour les droits, redemander la PEC si la mutuelle a changé</td></tr><tr><td>Mutuelle mal saisie dans le logiciel</td><td>Fiche patient du logiciel, numéro d'organisme de la carte</td><td>Corriger l'organisme, puis renvoyer la facture</td></tr><tr><td>Accord de PEC expiré à la facturation</td><td>Portail, date de fin de l'accord</td><td>Refaire une demande avant le rendez-vous</td></tr><tr><td>Facture émise avant la fin de l'essai</td><td>Date de délivrance et date de facture</td><td>Respecter les 30 jours minimum avant toute facture</td></tr><tr><td>Virement groupé non ventilé</td><td>Relevé de la plateforme, relevé bancaire</td><td>Rapprocher facture par facture, isoler les écarts</td></tr></table></div><p>Une erreur sur l'organisme complémentaire est trompeuse. La PEC peut avoir été accordée sur le bon portail, alors que la facture part avec une autre mutuelle dans le logiciel. Le rejet arrive alors sur la part AMC seule, parfois des semaines plus tard.</p><p>Pour le cadre général, notre page sur le <a href=\"/ressources/tiers-payant-professionnels-de-sante\">tiers payant des professionnels de santé</a> reprend les règles communes à tous les métiers. Gardez le motif exact affiché par le portail ou par le retour NOEMIE : c'est lui qui dit quoi corriger.</p>",
+  "tocItems": [
+    {
+      "id": "qui-paie-quoi",
+      "label": "Qui paie quoi sur une aide auditive"
+    },
+    {
+      "id": "tiers-payant-obligatoire",
+      "label": "Le tiers payant est-il obligatoire ?"
+    },
+    {
+      "id": "carte-vitale-2025",
+      "label": "La carte Vitale exigée depuis 2025"
+    },
+    {
+      "id": "prise-en-charge-mutuelle",
+      "label": "Obtenir la prise en charge mutuelle"
+    },
+    {
+      "id": "facturer-fin-essai",
+      "label": "Facturer à la fin de l'essai"
+    },
+    {
+      "id": "suivre-paiement",
+      "label": "Suivre les paiements AMO et AMC"
+    },
+    {
+      "id": "janvier-2027",
+      "label": "Ce qui change au 1er janvier 2027"
+    },
+    {
+      "id": "erreurs-dossier-audio",
+      "label": "Les erreurs qui bloquent un dossier"
+    }
+  ],
+  "faqItems": [
+    {
+      "question": "Le tiers payant est-il obligatoire chez l'audioprothésiste ?",
+      "answer": "Les textes consultés ne posent pas d'obligation générale de tiers payant pour l'audioprothésiste ; le cas du 100 % Santé se vérifie sur ameli.fr. Les bénéficiaires de la Complémentaire santé solidaire n'ont en revanche pas à avancer les frais. Pour la part mutuelle, le tiers payant dépend aussi de votre conventionnement avec la plateforme de la mutuelle du patient."
+    },
+    {
+      "question": "La carte Vitale est-elle obligatoire chez l'audioprothésiste ?",
+      "answer": "Oui pour pratiquer le tiers payant : depuis le 1er janvier 2025, l'avenant 1 à la convention des audioprothésistes exige la carte Vitale du patient. Les exceptions concernent les bénéficiaires de l'aide médicale de l'État et les personnes détenues. Mieux vaut la demander dès le rendez-vous de devis."
+    },
+    {
+      "question": "Quand facturer une aide auditive : au devis ou après l'essai ?",
+      "answer": "Une aide auditive se facture après l'essai, jamais à la signature du devis. La convention impose un essai d'au moins 30 jours avant la facture. Avant le rendez-vous de facturation, vérifiez que l'accord de prise en charge de la mutuelle et les droits du patient sont toujours valables."
+    },
+    {
+      "question": "Comment se faire payer la part mutuelle d'un appareil auditif ?",
+      "answer": "La part mutuelle se prépare avant l'appareillage, par une demande de prise en charge. Elle se fait sur le portail de la plateforme indiquée sur la carte de tiers payant du patient. À la facture, la part mutuelle est rattachée à cet accord, puis payée par virement, parfois groupé. Il reste à rapprocher ce virement des factures pour repérer les écarts et relancer si besoin."
+    },
+    {
+      "question": "Combien de temps un devis d'audioprothèse est-il valable ?",
+      "answer": "La durée de validité figure sur le devis normalisé remis au patient : c'est elle qui fait foi. L'accord de prise en charge de la mutuelle a sa propre date de fin, fixée par la plateforme, qui peut tomber avant la fin de l'essai. Pour un devis signé en 2026 et facturé en 2027, vérifiez aussi l'effet d'un éventuel changement de participation de l'assuré au 1er janvier 2027."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ameli.fr · Aide auditive dans le cadre du 100 % Santé",
+      "url": "https://www.ameli.fr/professionnel-de-la-lpplatm/exercice-professionnel/facturation/aide-auditive-dans-le-cadre-du-100-sante"
+    },
+    {
+      "label": "service-public.fr · Tiers payant",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F167"
+    },
+    {
+      "label": "ameli.fr · Avenant 1 à la convention des audioprothésistes : lutte contre la fraude",
+      "url": "https://www.ameli.fr/professionnel-de-la-lpplatm/textes-reference/conventions-nationales-avenants/la-convention-des-audioprothesistes-et-ses-avenants/avenant-1-la-convention-des-audioprothesistes-lutte-contre-la-fraude"
+    }
+  ],
+  "figures": [
+    {
+      "id": "parcours-aide-auditive",
+      "type": "etapes",
+      "titre": "Un dossier d'aide auditive, du devis au virement",
+      "legende": "La facture ne part qu'après l'essai : c'est là que l'accord de PEC et la carte Vitale se vérifient.",
+      "colonnes": [],
+      "elements": [
+        {
+          "label": "Devis signé",
+          "detail": "Devis normalisé, ordonnance, carte Vitale lue",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "PEC mutuelle",
+          "detail": "Accord sur le portail de la plateforme",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Essai",
+          "detail": "30 jours minimum avant toute facture",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Facture fin d'essai",
+          "detail": "FSE à l'AMO, part mutuelle liée à l'accord",
+          "valeurs": [],
+          "focus": true
+        },
+        {
+          "label": "Pointage",
+          "detail": "Virements AMO et AMC rapprochés des factures",
+          "valeurs": [],
+          "focus": false
+        }
+      ]
+    }
+  ],
+  "couverture": {
+    "scene": "boucles",
+    "titre": "Tiers payant audio",
+    "repere": "Du devis au virement",
+    "elements": [
+      {
+        "label": "PEC mutuelle",
+        "etat": "fait"
+      },
+      {
+        "label": "Essai",
+        "etat": "attente"
+      },
+      {
+        "label": "Virements",
+        "etat": "alerte"
+      }
+    ],
+    "badge": null,
+    "marque": null,
+    "accroche": {
+      "debut": "Du devis signé",
+      "fin": "au virement pointé."
+    },
+    "en": {
+      "titre": "Hearing aid billing",
+      "repere": "Quote to payment",
+      "labels": [
+        "Insurer approval",
+        "Trial",
+        "Payments"
+      ],
+      "badge": null
+    }
+  },
+  "internalLinks": [
+    {
+      "id": "T0",
+      "slug": "tiers-payant-professionnels-de-sante",
+      "anchor": "tiers payant des professionnels de santé",
+      "type": "parent"
+    },
+    {
+      "id": "R5",
+      "slug": "audioprothese-renouvellement-tiers-payant",
+      "anchor": "renouvellement d'appareil auditif",
+      "type": "enfant"
+    },
+    {
+      "id": "G0",
+      "slug": "tiers-payant-opticien",
+      "anchor": "tiers payant opticien",
+      "type": "sœur"
+    },
+    {
+      "id": "X1",
+      "slug": "ticket-moderateur-2027-tiers-payant",
+      "anchor": "ticket modérateur 2027",
+      "type": "sœur"
+    },
+    {
+      "id": "C0",
+      "slug": "rapprochement-bancaire-tiers-payant",
+      "anchor": "rapprochement bancaire du tiers payant",
+      "type": "transverse"
+    },
+    {
+      "id": "C3",
+      "slug": "codes-rejets-noemie",
+      "anchor": "liste des codes rejets NOEMIE",
+      "type": "transverse"
+    },
+    {
+      "id": "C2",
+      "slug": "quand-relancer-mutuelle",
+      "anchor": "quand relancer une mutuelle",
+      "type": "transverse"
+    }
+  ],
+  "liensEntrants": [],
+  "remplace": [],
+  "verticales": [
+    "optique"
+  ],
+  "moteur": {
+    "model": "claude-opus-5-5",
+    "genereLe": "2026-12-30T06:35:00.614Z",
+    "avertissements": [
+      "9 liens internes (3 à 8 visés)",
+      "aucune citation (facultative)",
+      "source non vérifiable (403) : https://www.ameli.fr/professionnel-de-la-lpplatm/textes-reference/conventions-nationales-avenants/la-convention-des-audioprothesistes-et-ses-avenants/avenant-1-la-convention-des-audioprothesistes-lutte-contre-la-fraude",
+      "source non vérifiable (403) : https://www.ameli.fr/professionnel-de-la-lpplatm/exercice-professionnel/facturation/aide-auditive-dans-le-cadre-du-100-sante"
+    ],
+    "relecture": {
+      "verdict": "humain",
+      "tours": 1,
+      "model": "claude-opus-5-5",
+      "le": "2026-12-30T06:38:44.162Z"
+    }
+  }
+}
