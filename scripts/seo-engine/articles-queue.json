@@ -4941,7 +4941,7 @@
       "centre de santé multi-sites"
     ],
     "searchVolume": 0,
-    "status": "pending",
+    "status": "published",
     "wave": 4,
     "level": "Pilier métier",
     "parentSlug": "tiers-payant-professionnels-de-sante",
@@ -5033,7 +5033,8 @@
     "unsplashQuery": "medical center reception",
     "remplace": [
       "groupes-multi-sites-pilotage"
-    ]
+    ],
+    "publishedAt": "2026-12-31"
   },
   {
     "id": "A10",

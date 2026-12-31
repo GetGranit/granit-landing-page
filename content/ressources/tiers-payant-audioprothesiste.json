@@ -219,7 +219,13 @@
       "type": "transverse"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "tiers-payant-centre-de-sante",
+      "anchor": "Tiers payant en centre de santé : obligations, part mutuelle, rejets et paiements",
+      "type": "soeur"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "optique"

@@ -339,6 +339,11 @@
       "slug": "tiers-payant-audioprothesiste",
       "anchor": "tiers payant audioprothésiste",
       "type": "soeur"
+    },
+    {
+      "slug": "tiers-payant-centre-de-sante",
+      "anchor": "Tiers payant en centre de santé : obligations, part mutuelle, rejets et paiements",
+      "type": "soeur"
     }
   ],
   "remplace": [],

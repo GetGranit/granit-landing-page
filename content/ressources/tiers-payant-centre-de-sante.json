@@ -1,0 +1,284 @@
+{
+  "slug": "tiers-payant-centre-de-sante",
+  "id": "S0",
+  "category": "guide-tiers-payant",
+  "categoryName": "Guide du tiers payant",
+  "type": "standard",
+  "plateforme": null,
+  "title": "Tiers payant en centre de santé : obligations, part mutuelle, rejets et paiements",
+  "seoTitle": "Tiers payant en centre de santé : obligations et rejets",
+  "primaryKeyword": "tiers payant centre de santé",
+  "keywordCluster": [
+    "gestion tiers payant centre de santé",
+    "facturation centre de santé",
+    "logiciel facturation centre de santé",
+    "tiers payant complémentaire centre de santé",
+    "rejets tiers payant centre de santé",
+    "rapprochement bancaire centre de santé",
+    "retour NOEMIE centre de santé",
+    "centre de santé multi-sites"
+  ],
+  "parentSlug": "tiers-payant-professionnels-de-sante",
+  "level": "Pilier métier",
+  "author": null,
+  "reviewer": null,
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "checkedOn": null,
+  "wordCount": 2042,
+  "readTime": 9,
+  "metaDescription": "Le tiers payant en centre de santé suit des règles précises : part AMO obligatoire, part mutuelle sous contrat. Voici comment suivre rejets et paiements.",
+  "contentHtml": "<p><strong>En centre de santé, le tiers payant est obligatoire sur la part prise en charge par l'Assurance maladie obligatoire (AMO). Aucun dépassement d'honoraires n'y est permis.</strong> La part mutuelle, elle, dépend des contrats que le centre a signés avec les organismes complémentaires (AMC). Le tiers payant en centre de santé se joue donc sur deux circuits. La feuille de soins électronique (FSE) va vers la caisse. La demande de remboursement électronique (DRE) va vers la complémentaire. Chacun a ses délais, ses retours et ses rejets.</p><div class=\"key-takeaways\"><strong>L'essentiel</strong><ul><li>L'article L6323-1-7 du Code de la santé publique impose le tiers payant sur la part AMO et interdit les dépassements d'honoraires en centre de santé.</li><li>La part mutuelle n'est pas couverte par cette obligation : elle dépend des conventions du centre, par exemple le contrat Inter-AMC.</li><li>La FSE doit partir sous 8 jours ouvrés en dispense d'avance de frais (article R161-47 du Code de la sécurité sociale).</li><li>Le contrat Inter-AMC, dans son spécimen « Centre de santé », prévoit un paiement sous 7 jours ouvrés après une DRE conforme. C'est un engagement contractuel, pas une règle légale.</li><li>Un rejet non suivi est un impayé : tenez une liste unique des rejets AMO et AMC, avec un responsable et une date de relance.</li></ul></div><h2 id=\"loi-tiers-payant-centre-sante\">Que dit la loi sur le tiers payant en centre de santé ?</h2><p>La loi fixe deux règles simples : tiers payant sur la part AMO, pas de dépassement d'honoraires. Elles figurent à l'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567936\">article L6323-1-7 du Code de la santé publique</a>, dans sa version en vigueur depuis le 21 mai 2023. Le même article interdit d'exiger du patient le paiement intégral de soins qui n'ont pas encore été dispensés.</p><p>Concrètement, le patient ne fait pas l'avance de la part remboursée par sa caisse. Le centre facture cette part directement à l'Assurance maladie. Le patient règle seulement ce qui reste à sa charge, sauf si sa complémentaire est elle aussi prise en tiers payant. Cette dispense d'avance de frais vaut pour tout le centre, quels que soient le praticien et l'acte.</p><p>La relation avec l'Assurance maladie passe par l'<a href=\"https://www.ameli.fr/exercice-coordonne/textes-reference/accord-national/accord-national-centres-sante\">accord national des centres de santé</a>. Le texte actuel a été signé le 28 août 2025, réputé approuvé le 1er octobre 2025, puis publié au <a href=\"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052391780\">Journal officiel du 15 octobre 2025</a>. C'est lui qui encadre la rémunération forfaitaire et les engagements du gestionnaire envers la caisse. Gardez-en la version à jour dans le dossier de la direction : c'est la référence en cas de désaccord avec la caisse.</p><h3>Le cas des centres d'ophtalmologie</h3><p>Les centres qui exercent l'ophtalmologie, l'orthoptie ou le dentaire relèvent d'un <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567907\">agrément de l'agence régionale de santé (ARS)</a>. La <a href=\"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047561943\">loi du 19 mai 2023</a> a créé cette exigence et fixé une échéance au 21 novembre 2025 pour les centres déjà ouverts. Pour la facturation, la règle du tiers payant reste la même : part AMO en tiers payant, actes CCAM et actes d'orthoptie au tarif opposable.</p><p>Pour replacer ces règles dans le cadre général, voyez notre guide du <a href=\"/ressources/tiers-payant-professionnels-de-sante\">tiers payant des professionnels de santé</a>.</p><h2 id=\"circuit-dossier-caisse-mutuelle\">Comment circule un dossier entre caisse et mutuelle ?</h2><p>Un dossier suit deux flux en parallèle : la FSE pour la caisse, la DRE pour la complémentaire. Les deux partent du logiciel de facturation du centre, puis reviennent sous forme d'accusés et de retours.</p><p>La FSE (feuille de soins électronique) porte la part AMO. Le lot est d'abord confirmé par un ARL (accusé de réception logique), qui dit seulement que la caisse a bien reçu le fichier. Le paiement ou le rejet arrive ensuite dans un retour NOEMIE (norme d'échange de l'Assurance maladie). Ce retour détaille, facture par facture, ce qui a été réglé et ce qui ne l'a pas été.</p><p>La DRE (demande de remboursement électronique) porte la part complémentaire. Elle suit le circuit prévu par la convention qui lie le centre à l'organisme complémentaire ou à son opérateur de tiers payant. Le retour arrive à son propre rythme, qui peut différer de celui de la caisse. C'est pour cela qu'une même consultation peut être payée côté AMO et rester ouverte côté AMC.</p><div data-figure=\"circuit-facture-centre\"></div><p>Retenez la différence entre ARL et retour : un ARL positif ne veut pas dire que la facture est payée. Seul le retour, puis le virement rapproché, ferme le dossier.</p><h2 id=\"part-mutuelle-centre-sante\">Comment fonctionne le tiers payant sur la part mutuelle ?</h2><p>Le tiers payant sur la part mutuelle n'est pas imposé par l'article L6323-1-7 : il dépend des contrats signés par le centre. Sans convention avec l'organisme complémentaire ou son opérateur, la part AMC reste à la charge du patient, qui se fait rembourser ensuite.</p><p>Il existe deux voies principales. La première est le conventionnement direct, mutuelle par mutuelle ou opérateur par opérateur, chacun avec ses propres formulaires. La seconde est le contrat Inter-AMC, proposé sur <a href=\"https://www.tpcomplementaire.fr/iamcps/telechargerDocument?filename=CSTE-SPECIMEN.pdf\">tpcomplementaire.fr</a>, qui existe en version spécifique « Centre de santé ». Il donne un cadre commun aux complémentaires qui y participent.</p><p>Dans tous les cas, c'est la carte de tiers payant du patient qui dit ce qui est possible. Elle indique l'organisme, la période de validité et les domaines de soins couverts. À l'accueil, la vérification se fait à chaque passage, et pas seulement au premier rendez-vous : un patient peut changer de complémentaire en cours d'année. Les vérifications à faire en début d'année sont détaillées dans notre article sur le <a href=\"/ressources/patient-change-mutuelle-janvier-verifier-droits\">patient qui change de mutuelle en janvier</a>.</p><h3>Le cas de la C2S</h3><p>Pour un patient en complémentaire santé solidaire (C2S), vérifiez l'attestation avant de facturer. Notez dans le dossier qui gère sa part complémentaire.</p><div class=\"callout callout--tip\"><p><strong>Le bon réflexe :</strong> tenez un tableau simple de vos conventions AMC (organisme, opérateur, date de signature, contact de gestion). Quand une DRE revient en erreur, vous savez tout de suite si le centre est bien conventionné. Sinon, il faut facturer la part mutuelle au patient.</p></div><h2 id=\"delais-paiement-centre-sante\">Quel délai de paiement attendre de la caisse et de la mutuelle ?</h2><p>Le premier délai à tenir est le vôtre : en dispense d'avance de frais, la FSE doit être transmise sous 8 jours ouvrés. C'est ce que prévoit l'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783\">article R161-47 du Code de la sécurité sociale</a>. Un lot envoyé en retard décale tout le reste, et un lot oublié n'est pas payé tant qu'il n'est pas transmis.</p><p>Côté complémentaire, le seul repère publié pour les centres est contractuel. Le spécimen du contrat Inter-AMC « Centre de santé » date du 24 août 2022 (version 03). Il prévoit un paiement sous 7 jours ouvrés après réception d'une DRE conforme. Ce délai engage les complémentaires signataires de ce contrat, pas toutes les mutuelles. Il ne vaut pas non plus pour une DRE incomplète ou rejetée.</p><p>Les modalités côté caisse sont décrites par l'Assurance maladie sur sa page dédiée aux <a href=\"https://www.ameli.fr/medecin/exercice-liberal/facturation-remuneration/tiers-payant-modalites-regles-facturation/tiers-payant-modalites-regles-facturation\">modalités et règles de facturation du tiers payant</a>. Rapprochez-les de vos propres retours NOEMIE : c'est votre historique qui vous dira à partir de quand un lot est anormalement long.</p><div class=\"callout callout--warn\"><p><strong>Le piège :</strong> attendre « que ça tombe ». Sans date de relance notée pour chaque lot et chaque DRE, une facture impayée peut passer inaperçue pendant des semaines.</p></div><h2 id=\"rejets-tiers-payant-centre-sante\">Comment traiter les rejets d'un centre de santé ?</h2><p>Un rejet se traite en quatre temps : lire le motif exact, corriger la cause, renvoyer, puis vérifier le paiement. Le motif figure dans le retour NOEMIE pour la caisse, ou dans le retour de l'organisme pour la part mutuelle. C'est ce libellé, pas une supposition, qui dit quoi corriger.</p><p>Voici les causes de rejet à vérifier en premier en centre de santé. Le tableau ci-dessous les classe par endroit à vérifier. Les sigles sont repris dans notre <a href=\"/ressources/glossaire-tiers-payant\">glossaire du tiers payant</a>.</p><div class=\"tbl\"><table><tr><th>Cause</th><th>Où vérifier</th><th>Correction</th></tr><tr><td>Droits AMO fermés ou mal lus</td><td>Carte Vitale ou consultation des droits au moment de la facture</td><td>Mettre à jour les droits, refaire la FSE</td></tr><tr><td>Complémentaire non conventionnée ou carte expirée</td><td>Carte de tiers payant, tableau des conventions</td><td>Corriger l'organisme ou facturer la part au patient</td></tr><tr><td>Acte ou cotation contestée</td><td>Code CCAM ou acte d'orthoptie saisi, praticien rattaché</td><td>Corriger la cotation, renvoyer la facture</td></tr><tr><td>Doublon</td><td>Historique des lots du patient</td><td>Annuler la facture en double, ne rien renvoyer</td></tr></table></div><h3>Une méthode pour ne plus perdre de rejets</h3><ol class=\"steps\"><li><strong>Centraliser les retours.</strong> Une seule liste pour les rejets AMO et AMC, tous sites confondus pour un centre de santé multi-sites.</li><li><strong>Noter le motif exact.</strong> Le libellé du retour, recopié tel quel, avec la date.</li><li><strong>Attribuer chaque rejet.</strong> Un nom et une date limite de correction, pas « l'équipe ».</li><li><strong>Corriger puis renvoyer.</strong> Une facture corrigée est une nouvelle facture : notez sa référence.</li><li><strong>Contrôler le paiement.</strong> Le rejet n'est clos qu'une fois le virement lettré.</li></ol><p>Cette liste unique donne aussi à la direction une vue claire de ce qui reste dehors, par site, par organisme et par ancienneté.</p><h2 id=\"rapprochement-bancaire-centre-sante\">Comment rapprocher les virements et les factures ?</h2><p>Le rapprochement bancaire consiste à relier chaque virement reçu aux factures qu'il paie, puis à marquer ces factures comme réglées : c'est le lettrage. Sans lettrage, un centre sait ce qu'il a encaissé, mais pas ce qui manque.</p><p>La difficulté vient des virements groupés. Un seul virement de la caisse ou d'un organisme complémentaire peut payer plusieurs factures, avec un libellé qui ne cite pas chaque patient. Il faut donc partir du retour NOEMIE ou du relevé de l'organisme, qui détaille le contenu du virement, puis pointer facture par facture. Notre article sur le <a href=\"/ressources/rapprochement-bancaire-tiers-payant\">rapprochement bancaire du tiers payant</a> détaille la méthode de pointage.</p><p>Trois écarts sont à repérer : un virement inférieur au montant attendu, une facture payée sans virement identifiable, un virement sans facture correspondante. Chacun doit finir soit en correction, soit en relance, soit en reste à charge à demander au patient. Pour cette dernière étape, voyez comment <a href=\"/ressources/recouvrement-patient-empathie\">recouvrer un reste à charge auprès du patient</a> sans abîmer la relation.</p><p>Pour un centre de santé multi-sites, fixez une règle commune : même rythme de pointage, même format de liste, même seuil d'ancienneté avant relance. La comparaison entre sites devient alors possible, et un site qui décroche se voit vite.</p><h2 id=\"gestion-tiers-payant-centre-sante\">Qui doit gérer le tiers payant dans un centre ?</h2><p>La responsabilité reste toujours celle du gestionnaire du centre, même quand une partie du travail est confiée à l'extérieur. Le travail, lui, se répartit entre l'accueil, la facturation et la direction.</p><ul><li><strong>L'accueil</strong> vérifie les droits AMO et la carte de tiers payant à chaque passage.</li><li><strong>La facturation</strong> envoie les lots, lit les ARL et les retours, traite les rejets et tient la liste de suivi.</li><li><strong>La direction</strong> suit ce qui reste dehors, par organisme et par ancienneté, et arbitre les relances.</li><li><strong>Le logiciel de facturation du centre de santé</strong> produit les FSE et DRE, mais ne relance personne de lui-même.</li></ul><p>Certains centres associent un logiciel et une société de gestion. Avant de renouveler ce type de contrat, posez trois questions. Qui traite les rejets ? À quelle fréquence la direction reçoit-elle un état des impayés ? Qui relance les complémentaires ? Un récapitulatif trimestriel ne suffit pas à piloter le recouvrement.</p><p>Quand les rejets s'accumulent faute de temps, une partie de ce travail peut être confiée. <a href=\"/metiers\">Granit</a> peut reprendre les rejets Sécurité sociale et mutuelle : lecture du motif, correction, nouvel envoi. Il peut aussi suivre la réponse des complémentaires et rendre compte à l'équipe, qui garde la main sur ses dossiers.</p><h2 id=\"facturation-centre-sante-2027\">Que faut-il préparer pour 2027 ?</h2><p>Deux sujets méritent d'être suivis dès maintenant : la participation de l'assuré et les contrôles de la caisse. Ni l'un ni l'autre ne change la règle du tiers payant sur la part AMO, mais les deux touchent la facturation.</p><p>Le <a href=\"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581\">décret n° 2026-809</a> porte sur la participation de l'assuré en 2027. Ne paramétrez rien tant que le montant applicable à votre centre n'est pas publié. Notre article sur le <a href=\"/ressources/ticket-moderateur-2027-tiers-payant\">ticket modérateur 2027</a> suit ces textes.</p><p>Côté contrôles, les frais demandés aux patients et les cotations font partie des points à vérifier avant tout contrôle de la caisse. Le rappel de l'article L6323-1-7 vaut ici : pas de dépassement, pas de paiement exigé pour des soins non dispensés. Passez en revue vos pratiques à l'aide de la liste des <a href=\"/ressources/frais-interdits-centres-sante-controle-cpam\">frais interdits en centre de santé</a>. Gardez aussi, pour chaque rejet corrigé, la trace de ce qui a été modifié et pourquoi.</p><p>En résumé, un tiers payant tenu en centre de santé repose sur quatre points. Les droits sont vérifiés à l'accueil et les lots partent dans les délais. Les rejets tiennent dans une liste unique, avec un responsable. Les virements sont lettrés chaque semaine. Le reste se pilote à partir de ces quatre points.</p>",
+  "tocItems": [
+    {
+      "id": "loi-tiers-payant-centre-sante",
+      "label": "Ce que dit la loi"
+    },
+    {
+      "id": "circuit-dossier-caisse-mutuelle",
+      "label": "Le circuit d'un dossier"
+    },
+    {
+      "id": "part-mutuelle-centre-sante",
+      "label": "La part mutuelle"
+    },
+    {
+      "id": "delais-paiement-centre-sante",
+      "label": "Les délais de paiement"
+    },
+    {
+      "id": "rejets-tiers-payant-centre-sante",
+      "label": "Traiter les rejets"
+    },
+    {
+      "id": "rapprochement-bancaire-centre-sante",
+      "label": "Rapprocher virements et factures"
+    },
+    {
+      "id": "gestion-tiers-payant-centre-sante",
+      "label": "Qui gère le tiers payant"
+    },
+    {
+      "id": "facturation-centre-sante-2027",
+      "label": "Préparer 2027"
+    }
+  ],
+  "faqItems": [
+    {
+      "question": "Un centre de santé peut-il refuser le tiers payant ?",
+      "answer": "Non, pas sur la part prise en charge par l'Assurance maladie obligatoire. L'article L6323-1-7 du Code de la santé publique impose aux centres de santé le tiers payant sur cette part. La part mutuelle n'est pas visée par cette obligation : elle dépend des conventions signées par le centre avec les complémentaires."
+    },
+    {
+      "question": "Le tiers payant s'applique-t-il avec toutes les mutuelles ?",
+      "answer": "Non. Sur la part complémentaire, le tiers payant dépend des contrats que le centre a signés, directement avec l'organisme ou par un cadre commun comme le contrat Inter-AMC. La carte de tiers payant du patient indique l'organisme, la période de validité et les soins couverts. Sans convention, la part mutuelle reste à régler par le patient."
+    },
+    {
+      "question": "Un centre de santé peut-il facturer des dépassements d'honoraires ?",
+      "answer": "Non. L'article L6323-1-7 du Code de la santé publique interdit les dépassements d'honoraires en centre de santé. Le même article interdit aussi d'exiger le paiement intégral de soins qui n'ont pas encore été dispensés."
+    },
+    {
+      "question": "Quel délai de paiement pour une DRE mutuelle en centre de santé ?",
+      "answer": "Aucune règle légale ne fixe un délai unique pour toutes les mutuelles. Le spécimen du contrat Inter-AMC « Centre de santé », version 03 du 24 août 2022, prévoit un paiement sous 7 jours ouvrés après une DRE conforme. Ce délai vaut pour les complémentaires signataires. Une DRE incomplète ou rejetée n'est pas couverte par ce délai."
+    },
+    {
+      "question": "Qui gère le tiers payant dans un centre de santé ?",
+      "answer": "Le gestionnaire du centre en garde la responsabilité, même s'il confie une partie du travail à un prestataire. En pratique, l'accueil vérifie les droits, et la facturation envoie les lots et traite les rejets. La direction suit les impayés par organisme et par ancienneté. Le logiciel produit les factures mais ne relance pas les organismes."
+    }
+  ],
+  "sources": [
+    {
+      "label": "legifrance.gouv.fr · Article L6323-1-7 du Code de la santé publique",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567936"
+    },
+    {
+      "label": "ameli.fr · Accord national des centres de santé",
+      "url": "https://www.ameli.fr/exercice-coordonne/textes-reference/accord-national/accord-national-centres-sante"
+    },
+    {
+      "label": "legifrance.gouv.fr · Accord national des centres de santé, JO du 15 octobre 2025",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052391780"
+    },
+    {
+      "label": "legifrance.gouv.fr · Agrément ARS des activités d'ophtalmologie, d'orthoptie et dentaire",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567907"
+    },
+    {
+      "label": "legifrance.gouv.fr · Loi du 19 mai 2023",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047561943"
+    },
+    {
+      "label": "tpcomplementaire.fr · Contrat Inter-AMC, spécimen Centre de santé",
+      "url": "https://www.tpcomplementaire.fr/iamcps/telechargerDocument?filename=CSTE-SPECIMEN.pdf"
+    },
+    {
+      "label": "legifrance.gouv.fr · Article R161-47 du Code de la sécurité sociale",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783"
+    },
+    {
+      "label": "ameli.fr · Tiers payant : modalités et règles de facturation",
+      "url": "https://www.ameli.fr/medecin/exercice-liberal/facturation-remuneration/tiers-payant-modalites-regles-facturation/tiers-payant-modalites-regles-facturation"
+    },
+    {
+      "label": "legifrance.gouv.fr · Décret n° 2026-809",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581"
+    }
+  ],
+  "figures": [
+    {
+      "id": "circuit-facture-centre",
+      "type": "flux",
+      "titre": "Le parcours d'une facture en centre de santé",
+      "legende": "Un ARL positif ne vaut pas paiement : seul le retour, puis le lettrage, ferme le dossier.",
+      "colonnes": [],
+      "elements": [
+        {
+          "label": "Accueil",
+          "detail": "Droits AMO et carte de tiers payant vérifiés",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "FSE et DRE",
+          "detail": "Part AMO vers la caisse, part AMC vers la mutuelle",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "ARL",
+          "detail": "Le lot est reçu, rien n'est encore payé",
+          "valeurs": [],
+          "focus": false
+        },
+        {
+          "label": "Retour NOEMIE",
+          "detail": "Paiement ou rejet, facture par facture",
+          "valeurs": [],
+          "focus": true
+        },
+        {
+          "label": "Lettrage",
+          "detail": "Virement relié aux factures qu'il paie",
+          "valeurs": [],
+          "focus": false
+        }
+      ]
+    }
+  ],
+  "couverture": {
+    "scene": "statuts",
+    "titre": "Tiers payant du centre",
+    "repere": "Part AMO et AMC",
+    "elements": [
+      {
+        "label": "FSE caisse",
+        "etat": "fait"
+      },
+      {
+        "label": "DRE mutuelle",
+        "etat": "attente"
+      },
+      {
+        "label": "Rejet NOEMIE",
+        "etat": "alerte"
+      },
+      {
+        "label": "Virement lettré",
+        "etat": "fait"
+      }
+    ],
+    "badge": null,
+    "marque": null,
+    "accroche": {
+      "debut": "Chaque rejet suivi,",
+      "fin": "chaque virement lettré."
+    },
+    "en": {
+      "titre": "Health centre billing",
+      "repere": "Statutory and top-up",
+      "labels": [
+        "Claim to fund",
+        "Top-up claim",
+        "NOEMIE reject",
+        "Payment matched"
+      ],
+      "badge": null
+    }
+  },
+  "internalLinks": [
+    {
+      "id": "T0",
+      "slug": "tiers-payant-professionnels-de-sante",
+      "anchor": "tiers payant des professionnels de santé",
+      "type": "parent"
+    },
+    {
+      "id": "R9",
+      "slug": "recouvrement-patient-empathie",
+      "anchor": "recouvrer un reste à charge auprès du patient",
+      "type": "enfant"
+    },
+    {
+      "id": "R10",
+      "slug": "integration-doctolib-lgo",
+      "anchor": "intégration Doctolib et logiciel métier",
+      "type": "enfant"
+    },
+    {
+      "id": "D0",
+      "slug": "tiers-payant-dentaire",
+      "anchor": "tiers payant dentaire",
+      "type": "sœur"
+    },
+    {
+      "id": "C0",
+      "slug": "rapprochement-bancaire-tiers-payant",
+      "anchor": "rapprochement bancaire du tiers payant",
+      "type": "transverse"
+    },
+    {
+      "id": "C3",
+      "slug": "codes-rejets-noemie",
+      "anchor": "liste des codes rejets NOEMIE",
+      "type": "transverse"
+    }
+  ],
+  "liensEntrants": [],
+  "remplace": [
+    "groupes-multi-sites-pilotage"
+  ],
+  "verticales": [
+    "centres"
+  ],
+  "encart": {
+    "titre": "Vos rejets et vos prises en charge, repris pour vous",
+    "fin": "Les rejets et les demandes de prise en charge du centre, Granit peut s'en occuper.",
+    "texteFin": "Votre équipe garde l'accueil. Granit peut reprendre vos rejets, envoyer vos demandes de prise en charge et suivre les réponses.",
+    "etapes": [
+      "Vous nous montrez ce qui reste dehors",
+      "On regarde ensemble ce qui peut être repris",
+      "Vous décidez de ce que Granit prend en charge"
+    ],
+    "rassure": "Démo de 20 min · sans engagement"
+  },
+  "moteur": {
+    "model": "claude-opus-5-5",
+    "genereLe": "2026-12-31T06:38:33.142Z",
+    "avertissements": [
+      "aucune citation (facultative)",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052391780",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567936",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047561943",
+      "source non vérifiable (403) : https://www.ameli.fr/medecin/exercice-liberal/facturation-remuneration/tiers-payant-modalites-regles-facturation/tiers-payant-modalites-regles-facturation",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006746783",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047567907",
+      "source non vérifiable (403) : https://www.ameli.fr/exercice-coordonne/textes-reference/accord-national/accord-national-centres-sante",
+      "source non vérifiable (403) : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054733581"
+    ],
+    "relecture": {
+      "verdict": "humain",
+      "tours": 2,
+      "model": "claude-opus-5-5",
+      "le": "2026-12-31T06:43:48.620Z"
+    }
+  }
+}
