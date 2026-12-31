@@ -5166,6 +5166,72 @@
     ]
   },
   {
+    "id": "W7",
+    "slug": "lfss-2027-adoptee-delais-facturation-1er-janvier",
+    "category": "conformite",
+    "title": "Budget de la Sécu 2027 adopté : ce qui s'applique au 1er janvier pour votre facturation",
+    "primaryKeyword": "lfss 2027 facturation tiers payant",
+    "keywordCluster": [
+      "budget sécurité sociale 2027 adopté",
+      "lfss 2027 conseil constitutionnel",
+      "délai réclamation tiers payant caisse",
+      "lfss 2027 1er janvier facturation",
+      "décision 2026-918 DC"
+    ],
+    "searchVolume": 0,
+    "status": "pending",
+    "wave": 4,
+    "level": "Fille",
+    "parentSlug": "tiers-payant-professionnels-de-sante",
+    "reader": "Gérant ou responsable administratif d'une officine, d'un magasin d'optique ou d'audio, d'un centre dentaire, d'un centre de santé ou d'une clinique, qui suit la facturation et le tiers payant",
+    "role": "Trafic",
+    "granitData": "—",
+    "cta": "Parlons de votre tiers payant",
+    "toValidate": "Actualité issue de la veille : https://app.notion.com/p/447ba273162f8176b30fd9f51b9d85a9 — source : https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm. Date d'effet : 1er janvier 2027. Ajouté automatiquement (veille, non validé à l'avance) : Paul peut le bloquer en passant la ligne Notion en Écarté. À vérifier : texte publié au JO du 31 décembre, article par article (aucune mesure de facturation n'aurait été censurée, à confirmer) ; délai d'un an pour réclamer un tiers payant à la caisse et reprise des sommes facturées hors délai ; censure de la « taxe lapin » (article 34), des obligations de transparence des groupements d'officines (article 14) et de l'article 54 sur les cliniques ; contribution de 15 % sur les groupements maintenue ; forfait journalier ambulatoire des cliniques validé, date d'application par décret au plus tard le 1er janvier 2028. Complète plfss-2027-senat-taxe-complementaires-groupements, à mettre à jour avec le vote final. Écrire pour le professionnel, une section par métier. Ne rien promettre sur Granit sans validation. Relecture humaine obligatoire.",
+    "primaryKeywordMeasured": false,
+    "faqQuestions": [
+      "Qu'a validé le Conseil constitutionnel dans la loi de financement de la Sécurité sociale pour 2027 ?",
+      "Quelles mesures de facturation s'appliquent au 1er janvier 2027 ?",
+      "Quel délai pour réclamer un tiers payant à la caisse, et que faire des dossiers 2026 en retard ?",
+      "La pénalité pour rendez-vous manqué s'applique-t-elle en centre de santé ou en clinique ?",
+      "Que change la décision pour les groupements d'officines et les cliniques ?"
+    ],
+    "internalLinks": [
+      {
+        "id": "W7a",
+        "slug": "tiers-payant-professionnels-de-sante",
+        "anchor": "tiers payant des professionnels de santé",
+        "type": "parent"
+      },
+      {
+        "id": "W7b",
+        "slug": "plfss-2027-senat-taxe-complementaires-groupements",
+        "anchor": "budget de la Sécu 2027 au Sénat",
+        "type": "sœur"
+      },
+      {
+        "id": "W7c",
+        "slug": "ticket-moderateur-2027-tiers-payant",
+        "anchor": "ticket modérateur 2027",
+        "type": "sœur"
+      },
+      {
+        "id": "W7d",
+        "slug": "amo-amc",
+        "anchor": "part AMO et part AMC",
+        "type": "transverse"
+      }
+    ],
+    "verticales": [
+      "optique",
+      "dentaire",
+      "centres",
+      "pharmacie",
+      "cliniques"
+    ],
+    "unsplashQuery": "government building"
+  },
+  {
     "id": "K0",
     "slug": "tiers-payant-clinique-privee",
     "category": "guide-tiers-payant",
