@@ -274,7 +274,13 @@
       "type": "transverse"
     }
   ],
-  "liensEntrants": [],
+  "liensEntrants": [
+    {
+      "slug": "100-sante-classe-a-b-opticien",
+      "anchor": "100 % Santé et classes A/B : ce que l'opticien vérifie avant la prise en charge",
+      "type": "soeur"
+    }
+  ],
   "remplace": [],
   "verticales": [
     "optique"

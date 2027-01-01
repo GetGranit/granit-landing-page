@@ -5125,7 +5125,7 @@
     ],
     "searchVolume": 6180,
     "unsplashQuery": "optician store",
-    "status": "pending",
+    "status": "published",
     "wave": 2,
     "level": "Fille",
     "parentSlug": "tiers-payant-opticien",
@@ -5163,7 +5163,8 @@
     ],
     "verticales": [
       "optique"
-    ]
+    ],
+    "publishedAt": "2027-01-01"
   },
   {
     "id": "W7",
